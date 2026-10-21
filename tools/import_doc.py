@@ -29,7 +29,8 @@ def main(src):
             continue
         if len(c) == 5 and section:
             n, text, tr, form, func = c
-            pure_form = form if form in FORMS else None
+            base = re.sub(r"\s*\(.*\)$", "", form)  # «PI Indef. Active (оба)» → общая форма
+            pure_form = base if base in FORMS else None
             pure_func = next((f for f in FUNCS if func.lower().startswith(f.lower())), None)
             if pure_func and ";" in func:
                 pure_func = None

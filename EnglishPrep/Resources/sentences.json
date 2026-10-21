@@ -106,7 +106,7 @@
   "translation": "Ион металла, теряющий электроны, уже не является электрически нейтральным, он положителен.",
   "form": "PI Indef. Active (в пособии опечатка, правильно losing)",
   "function": "определение",
-  "formKey": null,
+  "formKey": "PI Indef. Active",
   "functionKey": "определение"
  },
  {
@@ -236,7 +236,7 @@
   "translation": "Так же как тип проводящего материала определяет удельное сопротивление проводника электрическому току, тип изолирующего материала определяет удельное сопротивление потоку поля.",
   "form": "PI Indef. Active (оба)",
   "function": "определение",
-  "formKey": null,
+  "formKey": "PI Indef. Active",
   "functionKey": "определение"
  },
  {
@@ -336,7 +336,7 @@
   "translation": "Умножая массу движущегося тела на его скорость, мы получаем его импульс.",
   "form": "PI Indef. Active (оба)",
   "function": "Multiplying — обстоятельство образа действия; moving — определение",
-  "formKey": null,
+  "formKey": "PI Indef. Active",
   "functionKey": null
  },
  {
@@ -498,5 +498,505 @@
   "function": "обстоятельство времени",
   "formKey": "PI Perfect Active",
   "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)#1",
+  "topic": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)",
+  "text": "It **being** a holiday, the university was closed.",
+  "translation": "Так как был праздник, университет был закрыт.",
+  "form": "PI Indef. Active",
+  "function": "НПО — обстоятельство причины",
+  "formKey": "PI Indef. Active",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)#2",
+  "topic": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)",
+  "text": "The professor **being** ill, the lecture was put off.",
+  "translation": "Так как профессор был болен, лекцию перенесли.",
+  "form": "PI Indef. Active",
+  "function": "НПО — причина",
+  "formKey": "PI Indef. Active",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)#3",
+  "topic": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)",
+  "text": "The oil **having been exhausted**, the engine stopped.",
+  "translation": "Когда масло закончилось, двигатель остановился.",
+  "form": "PI Perfect Passive",
+  "function": "НПО — время (причина)",
+  "formKey": "PI Perfect Passive",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)#4",
+  "topic": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)",
+  "text": "The fluid **increasing** in temperature, its density decreases.",
+  "translation": "Когда температура жидкости повышается, её плотность уменьшается.",
+  "form": "PI Indef. Active",
+  "function": "НПО — время",
+  "formKey": "PI Indef. Active",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)#5",
+  "topic": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)",
+  "text": "The temperature **being raised**, the kinetic energy is increased.",
+  "translation": "Когда температуру повышают, кинетическая энергия увеличивается.",
+  "form": "PI Indef. Passive",
+  "function": "НПО — время",
+  "formKey": "PI Indef. Passive",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)#6",
+  "topic": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)",
+  "text": "The voltage **being increased**, the field becomes strong enough.",
+  "translation": "Если увеличить напряжение, поле становится достаточно сильным.",
+  "form": "PI Indef. Passive",
+  "function": "НПО — условие",
+  "formKey": "PI Indef. Passive",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)#7",
+  "topic": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)",
+  "text": "The resistance **being** very high, the current in the circuit was low.",
+  "translation": "Так как сопротивление было очень высоким, ток в цепи был слабым.",
+  "form": "PI Indef. Active",
+  "function": "НПО — причина",
+  "formKey": "PI Indef. Active",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)#8",
+  "topic": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)",
+  "text": "A gas **cooling** down, the average speed of its molecules decreases.",
+  "translation": "Когда газ охлаждается, средняя скорость его молекул уменьшается.",
+  "form": "PI Indef. Active",
+  "function": "НПО — время",
+  "formKey": "PI Indef. Active",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)#9",
+  "topic": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)",
+  "text": "An electron **leaving** the surface, the metal becomes positively charged.",
+  "translation": "Когда электрон покидает поверхность, металл заряжается положительно.",
+  "form": "PI Indef. Active",
+  "function": "НПО — время",
+  "formKey": "PI Indef. Active",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)#10",
+  "topic": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)",
+  "text": "A magnet **being broken** into two parts, we get two new smaller magnets.",
+  "translation": "Если разломать магнит на две части, получатся два новых магнита меньшего размера.",
+  "form": "PI Indef. Passive",
+  "function": "НПО — условие",
+  "formKey": "PI Indef. Passive",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)#11",
+  "topic": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)",
+  "text": "An object **losing** its potential energy, that energy is turned into kinetic one.",
+  "translation": "Когда тело теряет потенциальную энергию, эта энергия превращается в кинетическую.",
+  "form": "PI Indef. Active",
+  "function": "НПО — время",
+  "formKey": "PI Indef. Active",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)#12",
+  "topic": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)",
+  "text": "The cell **being charged**, a certain quantity of electricity is passed through it.",
+  "translation": "Когда элемент заряжают, через него пропускают определённое количество электричества.",
+  "form": "PI Indef. Passive",
+  "function": "НПО — время",
+  "formKey": "PI Indef. Passive",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)#13",
+  "topic": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)",
+  "text": "The magnetic lines of force **being cut** by the wire, an e.m.f. is induced in that wire.",
+  "translation": "Когда провод пересекает магнитные силовые линии, в нём индуцируется ЭДС.",
+  "form": "PI Indef. Passive",
+  "function": "НПО — время",
+  "formKey": "PI Indef. Passive",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)#14",
+  "topic": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)",
+  "text": "A gas **being heated** at constant pressure, work is done by the gas while **expanding**.",
+  "translation": "Когда газ нагревают при постоянном давлении, он совершает работу при расширении.",
+  "form": "being heated — PI Indef. Passive; expanding — PI Indef. Active",
+  "function": "being heated — НПО, время; while expanding — обстоятельство времени",
+  "formKey": null,
+  "functionKey": null
+ },
+ {
+  "id": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)#15",
+  "topic": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)",
+  "text": "There **being** a lot of spare components at the workshop station, we could repair our car.",
+  "translation": "Так как в мастерской было много запчастей, мы смогли отремонтировать машину.",
+  "form": "PI Indef. Active",
+  "function": "НПО — причина",
+  "formKey": "PI Indef. Active",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)#16",
+  "topic": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)",
+  "text": "The molecules or atoms of gas **being ionized**, an electric current passes through that gas.",
+  "translation": "Если молекулы или атомы газа ионизированы, через этот газ проходит электрический ток.",
+  "form": "PI Indef. Passive",
+  "function": "НПО — условие",
+  "formKey": "PI Indef. Passive",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)#17",
+  "topic": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)",
+  "text": "The flow of the current **being reduced**, the speed of the motor is correspondingly decreased.",
+  "translation": "Когда ток уменьшают, скорость двигателя соответственно снижается.",
+  "form": "PI Indef. Passive",
+  "function": "НПО — время",
+  "formKey": "PI Indef. Passive",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)#18",
+  "topic": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)",
+  "text": "The problem **having excited** a great deal of discussion, a series of tests had to be carried out.",
+  "translation": "Так как проблема вызвала много споров, пришлось провести серию испытаний.",
+  "form": "PI Perfect Active",
+  "function": "НПО — причина",
+  "formKey": "PI Perfect Active",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)#19",
+  "topic": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)",
+  "text": "Copper **being** a good conductor, we were recommended to use it while **carrying on** our work.",
+  "translation": "Так как медь — хороший проводник, нам рекомендовали использовать её в ходе работы.",
+  "form": "being, carrying on — PI Indef. Active",
+  "function": "being — НПО, причина; while carrying on — обстоятельство времени",
+  "formKey": null,
+  "functionKey": null
+ },
+ {
+  "id": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)#20",
+  "topic": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)",
+  "text": "These materials **being** unsuitable for many reasons, some others must be found to replace them.",
+  "translation": "Так как эти материалы по многим причинам не подходят, нужно найти другие им на замену.",
+  "form": "PI Indef. Active",
+  "function": "НПО — причина",
+  "formKey": "PI Indef. Active",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)#21",
+  "topic": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)",
+  "text": "An **alternating** current **flowing** through a conductor, its direction reverses at regular intervals.",
+  "translation": "Когда переменный ток течёт по проводнику, его направление меняется через равные промежутки времени.",
+  "form": "PI Indef. Active (оба)",
+  "function": "flowing — НПО, время; alternating — определение",
+  "formKey": "PI Indef. Active",
+  "functionKey": null
+ },
+ {
+  "id": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)#22",
+  "topic": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)",
+  "text": "An electric current **passing** through a conductor, we generally detect it thanks to its various effects.",
+  "translation": "Когда по проводнику идёт ток, мы обычно обнаруживаем его по различным его действиям.",
+  "form": "PI Indef. Active",
+  "function": "НПО — время",
+  "formKey": "PI Indef. Active",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)#23",
+  "topic": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)",
+  "text": "Someone **having rubbed** certain types of materials together, they mysteriously attracted one another.",
+  "translation": "После того как кто-то потёр друг о друга некоторые материалы, они загадочным образом притянулись друг к другу.",
+  "form": "PI Perfect Active",
+  "function": "НПО — время",
+  "formKey": "PI Perfect Active",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)#24",
+  "topic": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)",
+  "text": "A conductor of any kind **carrying** an electric current, a magnetic field is set up around that conductor.",
+  "translation": "Если по проводнику любого вида идёт ток, вокруг него создаётся магнитное поле.",
+  "form": "PI Indef. Active",
+  "function": "НПО — условие",
+  "formKey": "PI Indef. Active",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)#25",
+  "topic": "Пособие. Тема 2.3. НПО в начале предложения (с. 21–22)",
+  "text": "A voltage **being applied** across the two plates of a capacitor, a concentrated field flux is created between them.",
+  "translation": "Когда к двум пластинам конденсатора прилагается напряжение, между ними создаётся концентрированный поток поля.",
+  "form": "PI Indef. Passive",
+  "function": "НПО — время",
+  "formKey": "PI Indef. Passive",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)#1",
+  "topic": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)",
+  "text": "The Earth revolves around the sun, the sun **moving** relatively to the stars.",
+  "translation": "Земля вращается вокруг Солнца, а Солнце движется относительно звёзд.",
+  "form": "PI Indef. Active",
+  "function": "НПО — сопутствующее обст.",
+  "formKey": "PI Indef. Active",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)#2",
+  "topic": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)",
+  "text": "Metals are the best conductors of electricity, non-metals **being** rather poor ones.",
+  "translation": "Металлы — лучшие проводники электричества, а неметаллы — довольно плохие.",
+  "form": "PI Indef. Active",
+  "function": "НПО — сопутствующее обст.",
+  "formKey": "PI Indef. Active",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)#3",
+  "topic": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)",
+  "text": "The capacitor is **charging**, its electric field **storing** an **increasing** amount of energy.",
+  "translation": "Конденсатор заряжается, при этом его электрическое поле накапливает всё больше энергии.",
+  "form": "PI Indef. Active (все три)",
+  "function": "charging — часть сказуемого (Present Continuous); storing — НПО; increasing — определение",
+  "formKey": "PI Indef. Active",
+  "functionKey": null
+ },
+ {
+  "id": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)#4",
+  "topic": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)",
+  "text": "There is always water vapour in the air, the amount **depending** upon various conditions.",
+  "translation": "В воздухе всегда есть водяной пар, причём его количество зависит от различных условий.",
+  "form": "PI Indef. Active",
+  "function": "НПО — сопутствующее обст.",
+  "formKey": "PI Indef. Active",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)#5",
+  "topic": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)",
+  "text": "A radio transmitter and a radio receiver are not **connected** by electrical wires, radio waves **travelling**.",
+  "translation": "Радиопередатчик и радиоприёмник не соединены проводами, между ними распространяются радиоволны.",
+  "form": "connected — PII; travelling — PI Indef. Active",
+  "function": "connected — часть сказуемого (Passive); travelling — НПО",
+  "formKey": null,
+  "functionKey": null
+ },
+ {
+  "id": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)#6",
+  "topic": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)",
+  "text": "When a liquid boils, evaporation takes place, small bubbles of vapour **forming** within its surface.",
+  "translation": "Когда жидкость кипит, происходит испарение, причём внутри неё образуются маленькие пузырьки пара.",
+  "form": "PI Indef. Active",
+  "function": "НПО — сопутствующее обст.",
+  "formKey": "PI Indef. Active",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)#7",
+  "topic": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)",
+  "text": "The efficiency of the machine is 85%, the rest of the power **being lost** in the resistance to friction.",
+  "translation": "КПД машины составляет 85%, а остальная мощность теряется на преодоление трения.",
+  "form": "PI Indef. Passive",
+  "function": "НПО — сопутствующее обст.",
+  "formKey": "PI Indef. Passive",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)#8",
+  "topic": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)",
+  "text": "Metals are excellent conductors, the best conductors of electricity **being** also the best conductors of heat.",
+  "translation": "Металлы — отличные проводники, причём лучшие проводники электричества являются и лучшими проводниками тепла.",
+  "form": "PI Indef. Active",
+  "function": "НПО — сопутствующее обст.",
+  "formKey": "PI Indef. Active",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)#9",
+  "topic": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)",
+  "text": "Lasers produce intense, directional, pure in colour, light beams, the latter **being focused** by the lens system.",
+  "translation": "Лазеры дают интенсивные, направленные, чистые по цвету световые лучи, причём последние фокусируются системой линз.",
+  "form": "PI Indef. Passive",
+  "function": "НПО — сопутствующее обст.",
+  "formKey": "PI Indef. Passive",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)#10",
+  "topic": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)",
+  "text": "The atoms form combinations **known** as molecules, a molecule **being defined** as the smallest part of a substance.",
+  "translation": "Атомы образуют соединения, известные как молекулы, причём молекула определяется как наименьшая частица вещества.",
+  "form": "known — PII; being defined — PI Indef. Passive",
+  "function": "known — определение; being defined — НПО",
+  "formKey": null,
+  "functionKey": null
+ },
+ {
+  "id": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)#11",
+  "topic": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)",
+  "text": "Electricity is **defined** by several key properties, each **playing** a critical role in how it behaves and interacts with matter.",
+  "translation": "Электричество определяется несколькими ключевыми свойствами, причём каждое играет важнейшую роль в том, как оно ведёт себя и взаимодействует с веществом.",
+  "form": "defined — PII; playing — PI Indef. Active",
+  "function": "defined — часть сказуемого (Passive); playing — НПО",
+  "formKey": null,
+  "functionKey": null
+ },
+ {
+  "id": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)#12",
+  "topic": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)",
+  "text": "Most electricity we receive from electric power plants, portable generators **running** on petrol **being** in use as well.",
+  "translation": "Большую часть электроэнергии мы получаем от электростанций, но используются и переносные генераторы, работающие на бензине.",
+  "form": "PI Indef. Active (оба)",
+  "function": "running — определение; being — НПО",
+  "formKey": "PI Indef. Active",
+  "functionKey": null
+ },
+ {
+  "id": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)#13",
+  "topic": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)",
+  "text": "The lines of force from the first coil induce a current in the circuit of the second coil, this **being** another kind of induction.",
+  "translation": "Силовые линии первой катушки индуцируют ток в цепи второй катушки, и это ещё один вид индукции.",
+  "form": "PI Indef. Active",
+  "function": "НПО — сопутствующее обст.",
+  "formKey": "PI Indef. Active",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)#14",
+  "topic": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)",
+  "text": "**Working** at his new device, the inventor made a number of improvements, the latter **resulting** from his own experiments.",
+  "translation": "Работая над новым устройством, изобретатель внёс ряд усовершенствований, причём они стали результатом его собственных экспериментов.",
+  "form": "PI Indef. Active (оба)",
+  "function": "Working — обстоятельство времени; resulting — НПО",
+  "formKey": "PI Indef. Active",
+  "functionKey": null
+ },
+ {
+  "id": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)#15",
+  "topic": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)",
+  "text": "The electric field is **established** by the **applied** voltage, extra free electrons **being forced** to collect on the negative conductor.",
+  "translation": "Электрическое поле создаётся приложенным напряжением, при этом лишние свободные электроны вынуждены собираться на отрицательном проводнике.",
+  "form": "established, applied — PII; being forced — PI Indef. Passive",
+  "function": "established — часть сказуемого (Passive); applied — определение; being forced — НПО",
+  "formKey": null,
+  "functionKey": null
+ },
+ {
+  "id": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)#16",
+  "topic": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)",
+  "text": "An e.m.f. is **induced** in the coil by the lines of force of its own **changing** magnetic field, this effect **being called** self-induction.",
+  "translation": "В катушке индуцируется ЭДС силовыми линиями её собственного изменяющегося магнитного поля, причём этот эффект называется самоиндукцией.",
+  "form": "induced — PII; changing — PI Indef. Active; being called — PI Indef. Passive",
+  "function": "induced — часть сказуемого (Passive); changing — определение; being called — НПО",
+  "formKey": null,
+  "functionKey": null
+ },
+ {
+  "id": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)#17",
+  "topic": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)",
+  "text": "The molecules always collide and change direction, the speed of the molecular motion greatly **depending** on the temperature.",
+  "translation": "Молекулы постоянно сталкиваются и меняют направление, причём скорость их движения сильно зависит от температуры.",
+  "form": "PI Indef. Active",
+  "function": "НПО — сопутствующее обст.",
+  "formKey": "PI Indef. Active",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)#18",
+  "topic": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)",
+  "text": "In transistor there are two circuits, one of which contains the emitter and the base, the other **containing** the collector and the base.",
+  "translation": "В транзисторе две цепи: одна содержит эмиттер и базу, а другая — коллектор и базу.",
+  "form": "PI Indef. Active",
+  "function": "НПО — сопутствующее обст.",
+  "formKey": "PI Indef. Active",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)#19",
+  "topic": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)",
+  "text": "There are several types of photovoltaic cells, each **employing** different materials and technologies to convert sunlight into electricity.",
+  "translation": "Существует несколько типов фотоэлементов, причём в каждом используются свои материалы и технологии для преобразования солнечного света в электричество.",
+  "form": "PI Indef. Active",
+  "function": "НПО — сопутствующее обст.",
+  "formKey": "PI Indef. Active",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)#20",
+  "topic": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)",
+  "text": "Different molecules have different speeds, the average speed of all molecules **remaining** the same as long as the temperature is constant.",
+  "translation": "Разные молекулы имеют разные скорости, но средняя скорость всех молекул остаётся неизменной, пока температура постоянна.",
+  "form": "PI Indef. Active",
+  "function": "НПО — сопутствующее обст.",
+  "formKey": "PI Indef. Active",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)#21",
+  "topic": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)",
+  "text": "The electric current is the flow of electrons through a metal conductor, these electrons **flowing** along a wire just like water runs through a pipe.",
+  "translation": "Электрический ток — это поток электронов через металлический проводник, причём электроны текут по проводу так же, как вода по трубе.",
+  "form": "PI Indef. Active",
+  "function": "НПО — сопутствующее обст.",
+  "formKey": "PI Indef. Active",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)#22",
+  "topic": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)",
+  "text": "We are quite familiar with two properties of an electric current – resistance and self-inductance, the latter property **having been discovered** by Faraday.",
+  "translation": "Нам хорошо знакомы два свойства электрического тока — сопротивление и самоиндукция, причём последнее было открыто Фарадеем.",
+  "form": "PI Perfect Passive",
+  "function": "НПО — сопутствующее обст.",
+  "formKey": "PI Perfect Passive",
+  "functionKey": "НПО"
+ },
+ {
+  "id": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)#23",
+  "topic": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)",
+  "text": "The unfamiliar at that time substance **exposing** its magnetic properties was **called** Magnus after its discoverer, this name **having come** down to us as \"Magnet\".",
+  "translation": "Неизвестное в то время вещество, проявлявшее магнитные свойства, назвали «Магнус» по имени первооткрывателя, и это название дошло до нас как «магнит».",
+  "form": "exposing — PI Indef. Active; called — PII; having come — PI Perfect Active",
+  "function": "exposing — определение; called — часть сказуемого (Passive); having come — НПО",
+  "formKey": null,
+  "functionKey": null
+ },
+ {
+  "id": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)#24",
+  "topic": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)",
+  "text": "In radio engineering work it is common to use the term «megaohm» instead of large figures **amounting** to millions of ohms, the prefix «mega» **standing** for a million.",
+  "translation": "В радиотехнике принято использовать термин «мегаом» вместо больших чисел, достигающих миллионов ом, причём приставка «мега» означает миллион.",
+  "form": "PI Indef. Active (оба)",
+  "function": "amounting — определение; standing — НПО",
+  "formKey": "PI Indef. Active",
+  "functionKey": null
+ },
+ {
+  "id": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)#25",
+  "topic": "Пособие. Тема 2.4. НПО в конце предложения (с. 22–24)",
+  "text": "The Mathematical Principles of Natural Philosophy were **published** by Newton in 1687, this book **having become** the foundation of a mechanistic view of the solar system.",
+  "translation": "«Математические начала натуральной философии» были опубликованы Ньютоном в 1687 году, и эта книга стала основой механистического взгляда на Солнечную систему.",
+  "form": "published — PII; having become — PI Perfect Active",
+  "function": "published — часть сказуемого (Passive); having become — НПО",
+  "formKey": null,
+  "functionKey": null
  }
 ]

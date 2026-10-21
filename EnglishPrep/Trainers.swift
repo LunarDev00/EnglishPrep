@@ -243,7 +243,7 @@ struct TypingView: View {
     }
 
     private func check(_ w: Word) {
-        let ok = normalize(input) == normalize(w.bare)
+        let ok = w.accepted.map(normalize).contains(normalize(input))
         result = ok
         if ok { correct += 1 }
         store.answer(w.id, correct: ok)

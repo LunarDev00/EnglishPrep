@@ -8,10 +8,16 @@ struct Word: Codable, Identifiable, Hashable {
     let en: String
     let ru: String
 
-    /// Слово без пометки части речи: «relate (v.)» → «relate».
+    /// Слово без пометки части речи: «relate (v.)» → «relate», «refer (to) (v.)» → «refer (to)».
     var bare: String {
-        en.replacingOccurrences(of: #"\s*\([^)]*\)"#, with: "", options: .regularExpression)
+        en.replacingOccurrences(of: #"\s*\((v|n|adj|adv|prep)\.[^)]*\)"#, with: "", options: .regularExpression)
             .trimmingCharacters(in: .whitespaces)
+    }
+
+    /// Допустимые ответы при вводе: со скобками и без них («refer to» и «refer»).
+    var accepted: [String] {
+        [bare.replacingOccurrences(of: #"[()]"#, with: "", options: .regularExpression),
+         bare.replacingOccurrences(of: #"\s*\([^)]*\)"#, with: "", options: .regularExpression)]
     }
 }
 
