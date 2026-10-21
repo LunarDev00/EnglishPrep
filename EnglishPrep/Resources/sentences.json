@@ -1,0 +1,502 @@
+[
+ {
+  "id": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)#1",
+  "topic": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)",
+  "text": "Carbon atoms **bound** together form a chain.",
+  "translation": "Атомы углерода, связанные вместе, образуют цепь.",
+  "form": "PII",
+  "function": "определение",
+  "formKey": "PII",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)#2",
+  "topic": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)",
+  "text": "Forces **influencing** upon the body produce work.",
+  "translation": "Силы, воздействующие на тело, совершают работу.",
+  "form": "PI Indef. Active",
+  "function": "определение",
+  "formKey": "PI Indef. Active",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)#3",
+  "topic": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)",
+  "text": "Each body **possessing** a potential energy can do work.",
+  "translation": "Каждое тело, обладающее потенциальной энергией, может совершать работу.",
+  "form": "PI Indef. Active",
+  "function": "определение",
+  "formKey": "PI Indef. Active",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)#4",
+  "topic": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)",
+  "text": "The kinetic energy **obtained** by the body depends on its mass.",
+  "translation": "Кинетическая энергия, полученная телом, зависит от его массы.",
+  "form": "PII",
+  "function": "определение",
+  "formKey": "PII",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)#5",
+  "topic": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)",
+  "text": "The attention **paid** to the study of fundamental subjects is great.",
+  "translation": "Внимание, уделяемое изучению фундаментальных предметов, велико.",
+  "form": "PII",
+  "function": "определение",
+  "formKey": "PII",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)#6",
+  "topic": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)",
+  "text": "There are many **promising** materials studies **being conducted** now.",
+  "translation": "Сейчас проводится много многообещающих исследований материалов.",
+  "form": "promising — PI Indef. Active; being conducted — PI Indef. Passive",
+  "function": "оба — определение",
+  "formKey": null,
+  "functionKey": null
+ },
+ {
+  "id": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)#7",
+  "topic": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)",
+  "text": "The results of the experiments **discussed** yesterday will be published.",
+  "translation": "Результаты экспериментов, обсуждавшихся вчера, будут опубликованы.",
+  "form": "PII",
+  "function": "определение",
+  "formKey": "PII",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)#8",
+  "topic": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)",
+  "text": "Organic compounds **called** hydrocarbons have only hydrogen and carbon.",
+  "translation": "Органические соединения, называемые углеводородами, содержат только водород и углерод.",
+  "form": "PII",
+  "function": "определение",
+  "formKey": "PII",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)#9",
+  "topic": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)",
+  "text": "Ice in a kettle **placed** over a fire melts, then gets warmer, and finally boils.",
+  "translation": "Лёд в чайнике, поставленном на огонь, тает, затем нагревается и наконец закипает.",
+  "form": "PII",
+  "function": "определение",
+  "formKey": "PII",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)#10",
+  "topic": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)",
+  "text": "An article **discussing** the new system of education appeared in all newspapers.",
+  "translation": "Статья, обсуждающая новую систему образования, появилась во всех газетах.",
+  "form": "PI Indef. Active",
+  "function": "определение",
+  "formKey": "PI Indef. Active",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)#11",
+  "topic": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)",
+  "text": "The ion of metal **loosing** electrons is no longer electrically neutral, it is positive.",
+  "translation": "Ион металла, теряющий электроны, уже не является электрически нейтральным, он положителен.",
+  "form": "PI Indef. Active (в пособии опечатка, правильно losing)",
+  "function": "определение",
+  "formKey": null,
+  "functionKey": "определение"
+ },
+ {
+  "id": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)#12",
+  "topic": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)",
+  "text": "Experimental wires **made** of niobium and titanium could carry a current of 1000 amperes.",
+  "translation": "Экспериментальные провода, сделанные из ниобия и титана, могли проводить ток в 1000 ампер.",
+  "form": "PII",
+  "function": "определение",
+  "formKey": "PII",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)#13",
+  "topic": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)",
+  "text": "A man **weighed** on the moon finds out that his weight is one-sixth of his weight on the Earth.",
+  "translation": "Человек, взвешенный на Луне, обнаруживает, что его вес составляет одну шестую веса на Земле.",
+  "form": "PII",
+  "function": "определение",
+  "formKey": "PII",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)#14",
+  "topic": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)",
+  "text": "The number of specialists **connected** with new branches of science and engineering is **increasing**.",
+  "translation": "Число специалистов, связанных с новыми отраслями науки и техники, растёт.",
+  "form": "connected — PII; increasing — PI Indef. Active",
+  "function": "connected — определение; increasing — часть сказуемого (Present Continuous)",
+  "formKey": null,
+  "functionKey": null
+ },
+ {
+  "id": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)#15",
+  "topic": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)",
+  "text": "For very small capacitors, two circular plates with **insulating** material between them will be sufficient.",
+  "translation": "Для очень маленьких конденсаторов достаточно двух круглых пластин с изолирующим материалом между ними.",
+  "form": "PI Indef. Active",
+  "function": "определение",
+  "formKey": "PI Indef. Active",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)#16",
+  "topic": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)",
+  "text": "The simplest way of heat **being transferred** from one place to another is the motion of the **heated** substance.",
+  "translation": "Простейший способ передачи тепла из одного места в другое — движение нагретого вещества.",
+  "form": "being transferred — PI Indef. Passive (форма совпадает с герундием, переводится существительным); heated — PII",
+  "function": "определение",
+  "formKey": null,
+  "functionKey": "определение"
+ },
+ {
+  "id": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)#17",
+  "topic": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)",
+  "text": "Benjamin Franklin came to the conclusion that there was only one fluid which **rubbed** objects exchanged.",
+  "translation": "Бенджамин Франклин пришёл к выводу, что существует лишь одна жидкость, которой обмениваются натёртые предметы.",
+  "form": "PII",
+  "function": "определение",
+  "formKey": "PII",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)#18",
+  "topic": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)",
+  "text": "Electrical energy **produced** on board of spacecraft from chemical, nuclear or solar energy is not efficient enough.",
+  "translation": "Электроэнергия, вырабатываемая на борту космического корабля из химической, ядерной или солнечной энергии, недостаточно эффективна.",
+  "form": "PII",
+  "function": "определение",
+  "formKey": "PII",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)#19",
+  "topic": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)",
+  "text": "Modern theories of magnetism assume that a magnetic field is **produced** by an electric charge **being** in motion.",
+  "translation": "Современные теории магнетизма предполагают, что магнитное поле создаётся электрическим зарядом, находящимся в движении.",
+  "form": "produced — PII; being — PI Indef. Active",
+  "function": "produced — часть сказуемого (Passive); being — определение",
+  "formKey": null,
+  "functionKey": null
+ },
+ {
+  "id": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)#20",
+  "topic": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)",
+  "text": "The quantity of heat **passing** through the conductor in a given time is in direct proportion to the area of the conductor.",
+  "translation": "Количество теплоты, проходящей через проводник за данное время, прямо пропорционально площади проводника.",
+  "form": "PI Indef. Active",
+  "function": "определение",
+  "formKey": "PI Indef. Active",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)#21",
+  "topic": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)",
+  "text": "An object **pushed** or **pulled** by forces changes its position from the state of rest to the state of motion or from motion to rest.",
+  "translation": "Тело, которое толкают или тянут силы, переходит из состояния покоя в состояние движения или из движения в покой.",
+  "form": "PII",
+  "function": "определение",
+  "formKey": "PII",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)#22",
+  "topic": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)",
+  "text": "The quantity of solar radiation **received** by the Earth's atmosphere on a unit of surface in a unit of time is **called** the solar constant.",
+  "translation": "Количество солнечного излучения, получаемого атмосферой Земли на единицу поверхности за единицу времени, называется солнечной постоянной.",
+  "form": "received, called — PII",
+  "function": "received — определение; called — часть сказуемого (Passive)",
+  "formKey": null,
+  "functionKey": null
+ },
+ {
+  "id": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)#23",
+  "topic": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)",
+  "text": "Maxwell's theory **considering** electric charges and electric magnetic waves is the foundation of the science of electricity and magnetism.",
+  "translation": "Теория Максвелла, рассматривающая электрические заряды и электромагнитные волны, является основой науки об электричестве и магнетизме.",
+  "form": "PI Indef. Active",
+  "function": "определение",
+  "formKey": "PI Indef. Active",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)#24",
+  "topic": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)",
+  "text": "Just as the type of **conducting** material dictates the conductor's specific resistance to electric current, the type of **insulating** material dictates the specific opposition to field flux.",
+  "translation": "Так же как тип проводящего материала определяет удельное сопротивление проводника электрическому току, тип изолирующего материала определяет удельное сопротивление потоку поля.",
+  "form": "PI Indef. Active (оба)",
+  "function": "определение",
+  "formKey": null,
+  "functionKey": "определение"
+ },
+ {
+  "id": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)#25",
+  "topic": "Пособие. Тема 2.1. Причастие в функции определения (с. 17–18)",
+  "text": "A thermodynamic system **defined** as a body or a group of bodies **receiving** or **giving** out heat or other forms of energy is **described** by the pressure, the temperature and the volume.",
+  "translation": "Термодинамическая система, определяемая как тело или группа тел, получающих или отдающих тепло или другие виды энергии, описывается давлением, температурой и объёмом.",
+  "form": "defined, described — PII; receiving, giving — PI Indef. Active",
+  "function": "defined, receiving, giving — определение; described — часть сказуемого (Passive)",
+  "formKey": null,
+  "functionKey": null
+ },
+ {
+  "id": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)#1",
+  "topic": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)",
+  "text": "If **heated** to 100°C, water turns into steam.",
+  "translation": "Если воду нагреть до 100 °C, она превращается в пар.",
+  "form": "PII",
+  "function": "обстоятельство условия",
+  "formKey": "PII",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)#2",
+  "topic": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)",
+  "text": "**Having finished** the test, he put down the results.",
+  "translation": "Закончив испытание, он записал результаты.",
+  "form": "PI Perfect Active",
+  "function": "обстоятельство времени",
+  "formKey": "PI Perfect Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)#3",
+  "topic": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)",
+  "text": "**Using** a computer, you can solve a lot of problems.",
+  "translation": "Используя компьютер, можно решить много задач.",
+  "form": "PI Indef. Active",
+  "function": "обстоятельство образа действия",
+  "formKey": "PI Indef. Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)#4",
+  "topic": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)",
+  "text": "**Having been rubbed**, many substances become electrified.",
+  "translation": "После того как их натёрли, многие вещества электризуются.",
+  "form": "PI Perfect Passive",
+  "function": "обстоятельство времени",
+  "formKey": "PI Perfect Passive",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)#5",
+  "topic": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)",
+  "text": "**Having been carefully tested**, the device was put into operation.",
+  "translation": "После тщательной проверки устройство ввели в эксплуатацию.",
+  "form": "PI Perfect Passive",
+  "function": "обстоятельство времени",
+  "formKey": "PI Perfect Passive",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)#6",
+  "topic": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)",
+  "text": "**Having made** many tests, the experimenter got interesting results.",
+  "translation": "Проведя много испытаний, экспериментатор получил интересные результаты.",
+  "form": "PI Perfect Active",
+  "function": "обстоятельство времени",
+  "formKey": "PI Perfect Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)#7",
+  "topic": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)",
+  "text": "Though **discovered**, Newton's mistake had no influence on his theory.",
+  "translation": "Хотя ошибка Ньютона была обнаружена, она не повлияла на его теорию.",
+  "form": "PII",
+  "function": "обстоятельство уступки",
+  "formKey": "PII",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)#8",
+  "topic": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)",
+  "text": "**Working** at his new device, the inventor made numerous improvements.",
+  "translation": "Работая над своим новым устройством, изобретатель внёс многочисленные усовершенствования.",
+  "form": "PI Indef. Active",
+  "function": "обстоятельство времени",
+  "formKey": "PI Indef. Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)#9",
+  "topic": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)",
+  "text": "**Multiplying** the mass of a **moving** body by its velocity, we can get its momentum.",
+  "translation": "Умножая массу движущегося тела на его скорость, мы получаем его импульс.",
+  "form": "PI Indef. Active (оба)",
+  "function": "Multiplying — обстоятельство образа действия; moving — определение",
+  "formKey": null,
+  "functionKey": null
+ },
+ {
+  "id": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)#10",
+  "topic": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)",
+  "text": "**Having been used** for a long time, the instrument partly lost its former efficiency.",
+  "translation": "Так как прибор долго использовался, он частично утратил прежнюю эффективность.",
+  "form": "PI Perfect Passive",
+  "function": "обстоятельство причины",
+  "formKey": "PI Perfect Passive",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)#11",
+  "topic": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)",
+  "text": "**Having defined** the units for distance and time, we can express through them the velocity.",
+  "translation": "Определив единицы расстояния и времени, мы можем выразить через них скорость.",
+  "form": "PI Perfect Active",
+  "function": "обстоятельство времени",
+  "formKey": "PI Perfect Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)#12",
+  "topic": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)",
+  "text": "**Having stated** the laws of gravity, Newton was able to explain the structure of the Universe.",
+  "translation": "Сформулировав законы тяготения, Ньютон смог объяснить строение Вселенной.",
+  "form": "PI Perfect Active",
+  "function": "обстоятельство времени",
+  "formKey": "PI Perfect Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)#13",
+  "topic": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)",
+  "text": "**Being** a teacher of deaf people, Bell became interested in sound and its transmission.",
+  "translation": "Будучи учителем глухих, Белл заинтересовался звуком и его передачей.",
+  "form": "PI Indef. Active",
+  "function": "обстоятельство причины",
+  "formKey": "PI Indef. Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)#14",
+  "topic": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)",
+  "text": "**Using** superconductivity in thermonuclear installations, it is possible to make any experiments.",
+  "translation": "Используя сверхпроводимость в термоядерных установках, можно проводить любые эксперименты.",
+  "form": "PI Indef. Active",
+  "function": "обстоятельство образа действия",
+  "formKey": "PI Indef. Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)#15",
+  "topic": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)",
+  "text": "**Studying** the nature of that new phenomenon, they were not satisfied with the results **obtained**.",
+  "translation": "Изучая природу этого нового явления, они не были удовлетворены полученными результатами.",
+  "form": "Studying — PI Indef. Active; obtained — PII",
+  "function": "Studying — обстоятельство времени; obtained — определение",
+  "formKey": null,
+  "functionKey": null
+ },
+ {
+  "id": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)#16",
+  "topic": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)",
+  "text": "**Discussing** characteristics of these rays, we are concerned with the problem of identifying them.",
+  "translation": "Обсуждая характеристики этих лучей, мы сталкиваемся с проблемой их идентификации.",
+  "form": "PI Indef. Active",
+  "function": "обстоятельство времени (identifying — герундий после of)",
+  "formKey": "PI Indef. Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)#17",
+  "topic": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)",
+  "text": "**Having been tested** under unfavorable conditions, the machine was successfully put into operation.",
+  "translation": "После испытаний в неблагоприятных условиях машину успешно ввели в эксплуатацию.",
+  "form": "PI Perfect Passive",
+  "function": "обстоятельство времени",
+  "formKey": "PI Perfect Passive",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)#18",
+  "topic": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)",
+  "text": "**Studying** nuclear reactions, we can find out how these radiations interact as they go through matter.",
+  "translation": "Изучая ядерные реакции, мы можем выяснить, как эти излучения взаимодействуют при прохождении через вещество.",
+  "form": "PI Indef. Active",
+  "function": "обстоятельство образа действия",
+  "formKey": "PI Indef. Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)#19",
+  "topic": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)",
+  "text": "**Having published** his book about space exploration in 1895, Tsiolkovsky became known all over the world.",
+  "translation": "Опубликовав в 1895 году книгу об исследовании космоса, Циолковский стал известен во всём мире.",
+  "form": "PI Perfect Active",
+  "function": "обстоятельство времени",
+  "formKey": "PI Perfect Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)#20",
+  "topic": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)",
+  "text": "**Having carried out** many experiments and tests on this subject, the scientist published a great number of articles.",
+  "translation": "Проведя много экспериментов и испытаний по этой теме, учёный опубликовал большое количество статей.",
+  "form": "PI Perfect Active",
+  "function": "обстоятельство времени",
+  "formKey": "PI Perfect Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)#21",
+  "topic": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)",
+  "text": "**Being converted** into heat and **wasted**, a part of energy **delivered** to any motor or a generator is lost within the machine itself.",
+  "translation": "Превращаясь в тепло и рассеиваясь, часть энергии, подводимой к любому двигателю или генератору, теряется в самой машине.",
+  "form": "being converted (and wasted) — PI Indef. Passive; delivered — PII",
+  "function": "being converted — обстоятельство причины; delivered — определение",
+  "formKey": null,
+  "functionKey": null
+ },
+ {
+  "id": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)#22",
+  "topic": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)",
+  "text": "**Being** negatively **charged**, a radio antenna can receive information **transmitted** by a laser instead of applying a special receiver for the light.",
+  "translation": "Будучи отрицательно заряженной, радиоантенна может принимать информацию, передаваемую лазером, без специального приёмника света.",
+  "form": "being charged — PI Indef. Passive; transmitted — PII",
+  "function": "being charged — обстоятельство причины; transmitted — определение",
+  "formKey": null,
+  "functionKey": null
+ },
+ {
+  "id": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)#23",
+  "topic": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)",
+  "text": "**Knowing** the initial temperature of the thermometer and the thermometer calibration, the temperature may be calculated for any time.",
+  "translation": "Зная начальную температуру термометра и его градуировку, можно рассчитать температуру для любого момента времени.",
+  "form": "PI Indef. Active",
+  "function": "обстоятельство условия",
+  "formKey": "PI Indef. Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)#24",
+  "topic": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)",
+  "text": "**Speaking** of hydraulic turbines, it is interesting to point out that there has been a great increase in size, capacity and output of Russian turbines.",
+  "translation": "Говоря о гидравлических турбинах, интересно отметить, что размеры, мощность и производительность российских турбин значительно выросли.",
+  "form": "PI Indef. Active",
+  "function": "обстоятельство сопутствующих обстоятельств",
+  "formKey": "PI Indef. Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)#25",
+  "topic": "Пособие. Тема 2.2. Причастие в функции обстоятельства (с. 19–20)",
+  "text": "**Having studied** the electronic structure of electricity, let's now discuss the quantum structure of light on the basis of the photoelectric effect.",
+  "translation": "Изучив электронную структуру электричества, обсудим теперь квантовую структуру света на основе фотоэффекта.",
+  "form": "PI Perfect Active",
+  "function": "обстоятельство времени",
+  "formKey": "PI Perfect Active",
+  "functionKey": "обстоятельство"
+ }
+]

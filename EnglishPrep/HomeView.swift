@@ -1,0 +1,145 @@
+import SwiftUI
+
+struct HomeView: View {
+    var body: some View {
+        TabView {
+            Tab("Слова", systemImage: "character.book.closed") { WordsHome() }
+            Tab("Причастия", systemImage: "text.word.spacing") { SentencesHome() }
+            Tab("Теория", systemImage: "lightbulb") { TheoryView() }
+        }
+    }
+}
+
+/// Выбор раздела: «Все» или конкретный юнит / тема.
+struct SectionPicker: View {
+    let all: [String]
+    @Binding var selection: String?
+
+    var body: some View {
+        Picker("Раздел", selection: $selection) {
+            Text("Все").tag(String?.none)
+            ForEach(all, id: \.self) { Text($0).tag(String?.some($0)) }
+        }
+    }
+}
+
+struct ProgressRow: View {
+    let learned: Int
+    let total: Int
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            HStack {
+                Text("Выучено")
+                Spacer()
+                Text("\(learned) из \(total)").monospacedDigit().foregroundStyle(.secondary)
+            }
+            ProgressView(value: Double(learned), total: Double(max(total, 1)))
+                .tint(.green)
+        }
+    }
+}
+
+struct WordsHome: View {
+    @Environment(Store.self) private var store
+    @State private var unit: String?
+
+    private var words: [Word] { store.words.filter { unit == nil || $0.unit == unit } }
+
+    var body: some View {
+        NavigationStack {
+            List {
+                Section {
+                    SectionPicker(all: store.units, selection: $unit)
+                    ProgressRow(learned: words.filter { store.isLearned($0.id) }.count, total: words.count)
+                }
+                Section("Тренировка") {
+                    NavigationLink { FlashcardsView(words: words) } label: {
+                        Label("Карточки", systemImage: "rectangle.on.rectangle.angled")
+                    }
+                    NavigationLink { WordQuizView(words: words, enToRu: true) } label: {
+                        Label("Тест EN → RU", systemImage: "checklist")
+                    }
+                    NavigationLink { WordQuizView(words: words, enToRu: false) } label: {
+                        Label("Тест RU → EN", systemImage: "checklist.checked")
+                    }
+                    NavigationLink { TypingView(words: words) } label: {
+                        Label("Написать слово", systemImage: "keyboard")
+                    }
+                }
+                Section("Список") {
+                    ForEach(words) { w in
+                        HStack {
+                            VStack(alignment: .leading) {
+                                Text(w.en).font(.body.weight(.medium))
+                                Text(w.ru).font(.subheadline).foregroundStyle(.secondary)
+                            }
+                            Spacer()
+                            if store.isLearned(w.id) {
+                                Image(systemName: "checkmark.circle.fill").foregroundStyle(.green)
+                            }
+                        }
+                        .contentShape(Rectangle())
+                        .onTapGesture { Speaker.say(w.bare) }
+                    }
+                }
+            }
+            .navigationTitle("Слова")
+        }
+    }
+}
+
+struct SentencesHome: View {
+    @Environment(Store.self) private var store
+    @State private var topic: String?
+
+    private var sentences: [Sentence] { store.sentences.filter { topic == nil || $0.topic == topic } }
+
+    var body: some View {
+        NavigationStack {
+            List {
+                Section {
+                    SectionPicker(all: store.topics, selection: $topic)
+                    ProgressRow(learned: sentences.filter { store.isLearned($0.id) }.count, total: sentences.count)
+                }
+                Section("Тренировка") {
+                    NavigationLink { SentenceCardsView(sentences: sentences) } label: {
+                        Label("Перевод предложений", systemImage: "text.bubble")
+                    }
+                    NavigationLink { GrammarQuizView(sentences: sentences, kind: .form) } label: {
+                        Label("Определи форму причастия", systemImage: "puzzlepiece")
+                    }
+                    NavigationLink { GrammarQuizView(sentences: sentences, kind: .function) } label: {
+                        Label("Определи функцию", systemImage: "arrow.triangle.branch")
+                    }
+                }
+                Section("Все предложения") {
+                    ForEach(sentences) { s in
+                        NavigationLink { SentenceDetail(sentence: s) } label: {
+                            Text(s.attributed).lineLimit(2)
+                        }
+                    }
+                }
+            }
+            .navigationTitle("Причастия")
+        }
+    }
+}
+
+struct SentenceDetail: View {
+    let sentence: Sentence
+
+    var body: some View {
+        List {
+            Section {
+                Text(sentence.attributed).font(.title3)
+                Button("Прослушать", systemImage: "speaker.wave.2") { Speaker.say(sentence.plain) }
+            }
+            Section("Перевод") { Text(sentence.translation) }
+            Section("Форма") { Text(sentence.form) }
+            Section("Функция") { Text(sentence.function) }
+        }
+        .navigationTitle(sentence.topic)
+        .navigationBarTitleDisplayMode(.inline)
+    }
+}
