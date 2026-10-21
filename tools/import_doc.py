@@ -22,6 +22,10 @@ def main(src):
         if line.startswith("### "):
             unit = line[4:].strip()
             continue
+        topic = section
+        if unit and section and section.startswith("Учебник."):
+            ex = re.match(r"Ex\. \d+", unit)
+            topic = f"{section.removeprefix('Учебник. ')} — {ex.group(0) if ex else unit}"
         if " | " not in line or line.startswith("№ |"):
             continue
         c = cells(line)
@@ -35,7 +39,7 @@ def main(src):
             if pure_func and ";" in func:
                 pure_func = None
             sentences.append({
-                "id": f"{section}#{n}", "topic": section, "text": text, "translation": tr,
+                "id": f"{topic}#{n}", "topic": topic, "text": text, "translation": tr,
                 "form": form, "function": func, "formKey": pure_form, "functionKey": pure_func,
             })
         elif len(c) == 3 and unit:

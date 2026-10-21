@@ -998,5 +998,705 @@
   "function": "published — часть сказуемого (Passive); having become — НПО",
   "formKey": null,
   "functionKey": null
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 1#1",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 1",
+  "text": "The article **written** will be sent to the supervisor in a few days.",
+  "translation": "Написанная статья будет отправлена научному руководителю через несколько дней.",
+  "form": "PII",
+  "function": "определение",
+  "formKey": "PII",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 1#2",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 1",
+  "text": "The electric current is the charge **flowing** through the cross-section of the wire per second.",
+  "translation": "Электрический ток — это заряд, протекающий через поперечное сечение провода за секунду.",
+  "form": "PI Indef. Active",
+  "function": "определение",
+  "formKey": "PI Indef. Active",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 1#3",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 1",
+  "text": "I'm **having** some difficulties **connecting** to Wi-Fi here.",
+  "translation": "У меня здесь возникают трудности с подключением к Wi-Fi.",
+  "form": "PI Indef. Active (оба)",
+  "function": "having — часть сказуемого (Present Continuous); connecting — обстоятельство после have difficulties",
+  "formKey": "PI Indef. Active",
+  "functionKey": null
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 1#4",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 1",
+  "text": "**Having been weighed** inaccurately, the substance could not be used in the analysis.",
+  "translation": "Так как вещество взвесили неточно, его нельзя было использовать в анализе.",
+  "form": "PI Perfect Passive",
+  "function": "обстоятельство причины",
+  "formKey": "PI Perfect Passive",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 1#5",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 1",
+  "text": "Now everything depends on the proportion of the substances **being investigated**.",
+  "translation": "Теперь всё зависит от соотношения исследуемых веществ.",
+  "form": "PI Indef. Passive",
+  "function": "определение",
+  "formKey": "PI Indef. Passive",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 1#6",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 1",
+  "text": "You can see a graph **showing** the dependence of pressure on temperature.",
+  "translation": "Вы видите график, показывающий зависимость давления от температуры.",
+  "form": "PI Indef. Active",
+  "function": "определение",
+  "formKey": "PI Indef. Active",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 1#7",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 1",
+  "text": "Phenomena **occurring** during thunderstorms are thoroughly **investigated**.",
+  "translation": "Явления, происходящие во время гроз, тщательно исследуются.",
+  "form": "occurring — PI Indef. Active; investigated — PII",
+  "function": "occurring — определение; investigated — часть сказуемого (Passive)",
+  "formKey": null,
+  "functionKey": null
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 1#8",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 1",
+  "text": "**Being invited** too late, Smirnov could not go to the conference.",
+  "translation": "Так как Смирнова пригласили слишком поздно, он не смог поехать на конференцию.",
+  "form": "PI Indef. Passive",
+  "function": "обстоятельство причины",
+  "formKey": "PI Indef. Passive",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 1#9",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 1",
+  "text": "**Having carried out** the measurements, the students made all necessary calculations.",
+  "translation": "Проведя измерения, студенты сделали все необходимые расчёты.",
+  "form": "PI Perfect Active",
+  "function": "обстоятельство времени",
+  "formKey": "PI Perfect Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 1#10",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 1",
+  "text": "**Having been heated** for half an hour, the liquid began to boil.",
+  "translation": "После того как жидкость нагревали полчаса, она закипела.",
+  "form": "PI Perfect Passive",
+  "function": "обстоятельство времени",
+  "formKey": "PI Perfect Passive",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 1#11",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 1",
+  "text": "**Having finished** his report, the young scientist waited for questions.",
+  "translation": "Закончив доклад, молодой учёный ждал вопросов.",
+  "form": "PI Perfect Active",
+  "function": "обстоятельство времени",
+  "formKey": "PI Perfect Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 1#12",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 1",
+  "text": "They are **having** a very important meeting at the conference hall.",
+  "translation": "У них сейчас очень важное совещание в конференц-зале.",
+  "form": "PI Indef. Active",
+  "function": "часть сказуемого (Present Continuous)",
+  "formKey": "PI Indef. Active",
+  "functionKey": "часть сказуемого"
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 1#13",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 1",
+  "text": "The quantity of the **flowing** electricity is directly proportional to the amount of material **transformed** at the electrodes.",
+  "translation": "Количество протекающего электричества прямо пропорционально количеству вещества, превращённого на электродах.",
+  "form": "flowing — PI Indef. Active; transformed — PII",
+  "function": "оба — определение",
+  "formKey": null,
+  "functionKey": null
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 1#14",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 1",
+  "text": "The investigators were **watching** the **moving** particles.",
+  "translation": "Исследователи наблюдали за движущимися частицами.",
+  "form": "PI Indef. Active (оба)",
+  "function": "watching — часть сказуемого (Past Continuous); moving — определение",
+  "formKey": "PI Indef. Active",
+  "functionKey": null
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 1#15",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 1",
+  "text": "We are **going** to study mechanisms **based** on photosynthesis.",
+  "translation": "Мы собираемся изучать механизмы, основанные на фотосинтезе.",
+  "form": "going — PI Indef. Active; based — PII",
+  "function": "going — часть сказуемого (be going to); based — определение",
+  "formKey": null,
+  "functionKey": null
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 2#1",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 2",
+  "text": "The students took a **conducting** wire and made a coil of several turns out from it.",
+  "translation": "Студенты взяли проводящий провод и сделали из него катушку в несколько витков.",
+  "form": "PI Indef. Active",
+  "function": "определение",
+  "formKey": "PI Indef. Active",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 2#2",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 2",
+  "text": "**Having been tested** at the manufacturing plant, the turbine will be sent to the power station.",
+  "translation": "После испытаний на заводе-изготовителе турбину отправят на электростанцию.",
+  "form": "PI Perfect Passive",
+  "function": "обстоятельство времени",
+  "formKey": "PI Perfect Passive",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 2#3",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 2",
+  "text": "The speaker **having mentioned** the problem has been already working on it for some years.",
+  "translation": "Докладчик, упомянувший эту проблему, уже несколько лет над ней работает.",
+  "form": "PI Perfect Active",
+  "function": "определение",
+  "formKey": "PI Perfect Active",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 2#4",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 2",
+  "text": "Different forms of the magnetic circuits can be employed **depending** on the characteristics of the material **used**.",
+  "translation": "В зависимости от свойств используемого материала можно применять разные формы магнитных цепей.",
+  "form": "depending — PI Indef. Active; used — PII",
+  "function": "depending — обстоятельство условия; used — определение",
+  "formKey": null,
+  "functionKey": null
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 2#5",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 2",
+  "text": "**Having lost** some of its electrons, the atom becomes positively charged.",
+  "translation": "Потеряв часть электронов, атом становится положительно заряженным.",
+  "form": "PI Perfect Active",
+  "function": "обстоятельство времени (причины)",
+  "formKey": "PI Perfect Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 2#6",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 2",
+  "text": "Many electrical devices **having served** mankind for so many years now.",
+  "translation": "Многие электрические устройства, служащие человечеству уже столько лет… (в учебнике предложение без сказуемого)",
+  "form": "PI Perfect Active",
+  "function": "определение",
+  "formKey": "PI Perfect Active",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 2#7",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 2",
+  "text": "**Increasing** the voltage across a resistor, we increase the current which flows through the resistor.",
+  "translation": "Увеличивая напряжение на резисторе, мы увеличиваем ток, протекающий через резистор.",
+  "form": "PI Indef. Active",
+  "function": "обстоятельство образа действия",
+  "formKey": "PI Indef. Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 2#8",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 2",
+  "text": "The properties of the substances **being used** are not clearly understood yet.",
+  "translation": "Свойства используемых веществ ещё не до конца понятны.",
+  "form": "PI Indef. Passive",
+  "function": "определение",
+  "formKey": "PI Indef. Passive",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 2#9",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 2",
+  "text": "**Having been invited** to the conference, the young engineer went to Kazan.",
+  "translation": "Получив приглашение на конференцию, молодой инженер поехал в Казань.",
+  "form": "PI Perfect Passive",
+  "function": "обстоятельство времени (причины)",
+  "formKey": "PI Perfect Passive",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 2#10",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 2",
+  "text": "Friction **reducing** the efficiency of machines is often undesirable.",
+  "translation": "Трение, снижающее КПД машин, часто нежелательно.",
+  "form": "PI Indef. Active",
+  "function": "определение",
+  "formKey": "PI Indef. Active",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 3#1",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 3",
+  "text": "**Trying** to improve the efficiency of the machine, the engineer was studying the properties of the fuel.",
+  "translation": "Пытаясь повысить КПД машины, инженер изучал свойства топлива.",
+  "form": "PI Indef. Active",
+  "function": "обстоятельство сопутствующих обстоятельств",
+  "formKey": "PI Indef. Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 3#2",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 3",
+  "text": "**Having** already **made** great progress, radio and television continue to find wider and wider applications.",
+  "translation": "Добившись уже больших успехов, радио и телевидение находят всё более широкое применение.",
+  "form": "PI Perfect Active",
+  "function": "обстоятельство времени",
+  "formKey": "PI Perfect Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 3#3",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 3",
+  "text": "The students are carrying on their laboratory experiments, **studying** the properties of different substances.",
+  "translation": "Студенты проводят лабораторные опыты, изучая свойства различных веществ.",
+  "form": "PI Indef. Active",
+  "function": "обстоятельство сопутствующих обстоятельств",
+  "formKey": "PI Indef. Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 3#4",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 3",
+  "text": "**Being** a good insulator, rubber is often used in cables.",
+  "translation": "Будучи хорошим изолятором, резина часто используется в кабелях.",
+  "form": "PI Indef. Active",
+  "function": "обстоятельство причины",
+  "formKey": "PI Indef. Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 3#5",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 3",
+  "text": "**Experimenting** in their laboratory, Pierre and Marie Curie discovered a new element – radium.",
+  "translation": "Проводя эксперименты в своей лаборатории, Пьер и Мария Кюри открыли новый элемент — радий.",
+  "form": "PI Indef. Active",
+  "function": "обстоятельство времени",
+  "formKey": "PI Indef. Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 3#6",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 3",
+  "text": "**Using** a transformer, you can increase or decrease the voltage of the alternating current.",
+  "translation": "Используя трансформатор, можно повышать или понижать напряжение переменного тока.",
+  "form": "PI Indef. Active",
+  "function": "обстоятельство образа действия",
+  "formKey": "PI Indef. Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 3#7",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 3",
+  "text": "Resistance can be high or low, **depending** on the type of circuit and the material **employed**.",
+  "translation": "Сопротивление может быть высоким или низким в зависимости от типа цепи и используемого материала.",
+  "form": "depending — PI Indef. Active; employed — PII",
+  "function": "depending — обстоятельство условия; employed — определение",
+  "formKey": null,
+  "functionKey": null
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 3#8",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 3",
+  "text": "The scientist made a discovery while **studying** the gas near absolute zero.",
+  "translation": "Учёный сделал открытие, когда изучал газ вблизи абсолютного нуля. (В учебнике опечатка: scientists … he.)",
+  "form": "PI Indef. Active",
+  "function": "обстоятельство времени",
+  "formKey": "PI Indef. Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 3#9",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 3",
+  "text": "**Having examined** the engine, the operator switched it on.",
+  "translation": "Осмотрев двигатель, оператор включил его.",
+  "form": "PI Perfect Active",
+  "function": "обстоятельство времени",
+  "formKey": "PI Perfect Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Unit 4. Participle I (с. 47–49) — Ex. 3#10",
+  "topic": "Unit 4. Participle I (с. 47–49) — Ex. 3",
+  "text": "**Having finished** the research, the scientists began to analyse the **collected** data.",
+  "translation": "Закончив исследование, учёные начали анализировать собранные данные.",
+  "form": "Having finished — PI Perfect Active; collected — PII",
+  "function": "Having finished — обстоятельство времени; collected — определение",
+  "formKey": null,
+  "functionKey": null
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 1#1",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 1",
+  "text": "The article **written** will be sent to the supervisor in a few days.",
+  "translation": "Написанная статья будет отправлена научному руководителю через несколько дней.",
+  "form": "PII",
+  "function": "определение",
+  "formKey": "PII",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 1#2",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 1",
+  "text": "The example **referred** to in your article certainly needs clarification.",
+  "translation": "Пример, на который вы ссылаетесь в статье, безусловно требует пояснения.",
+  "form": "PII",
+  "function": "определение",
+  "formKey": "PII",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 1#3",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 1",
+  "text": "Each text is **followed** by a number of exercises.",
+  "translation": "За каждым текстом следует ряд упражнений.",
+  "form": "PII",
+  "function": "часть сказуемого (Passive)",
+  "formKey": "PII",
+  "functionKey": "часть сказуемого"
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 1#4",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 1",
+  "text": "The personnel **employed** worked in the new workshop.",
+  "translation": "Нанятый персонал работал в новом цехе.",
+  "form": "PII",
+  "function": "определение",
+  "formKey": "PII",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 1#5",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 1",
+  "text": "The **continued** research helped the scientists make an interesting discovery.",
+  "translation": "Продолженное исследование помогло учёным сделать интересное открытие.",
+  "form": "PII",
+  "function": "определение",
+  "formKey": "PII",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 1#6",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 1",
+  "text": "The laser beam has almost **unlimited** industrial possibilities.",
+  "translation": "Лазерный луч обладает почти неограниченными возможностями в промышленности.",
+  "form": "PII (с приставкой un-)",
+  "function": "определение",
+  "formKey": "PII",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 1#7",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 1",
+  "text": "When **continued**, the research helped the scientists make an interesting discovery.",
+  "translation": "Когда исследование продолжили, оно помогло учёным сделать интересное открытие.",
+  "form": "PII",
+  "function": "обстоятельство времени",
+  "formKey": "PII",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 1#8",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 1",
+  "text": "According to the data **obtained**, it was **reported** that the experiment was successful.",
+  "translation": "Согласно полученным данным, сообщалось, что эксперимент прошёл успешно.",
+  "form": "PII (оба)",
+  "function": "obtained — определение; reported — часть сказуемого (Passive)",
+  "formKey": "PII",
+  "functionKey": null
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 1#9",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 1",
+  "text": "Your instructions were **followed** exactly.",
+  "translation": "Ваши указания были выполнены в точности.",
+  "form": "PII",
+  "function": "часть сказуемого (Passive)",
+  "formKey": "PII",
+  "functionKey": "часть сказуемого"
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 1#10",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 1",
+  "text": "It is well-known that molecules of the **heated** material move faster.",
+  "translation": "Хорошо известно, что молекулы нагретого вещества движутся быстрее.",
+  "form": "PII",
+  "function": "определение",
+  "formKey": "PII",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 1#11",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 1",
+  "text": "If **heated**, an object can be **detected** by its radiation.",
+  "translation": "Если тело нагреть, его можно обнаружить по излучению.",
+  "form": "PII (оба)",
+  "function": "heated — обстоятельство условия; detected — часть сказуемого (Passive)",
+  "formKey": "PII",
+  "functionKey": null
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 1#12",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 1",
+  "text": "The scientist has **finished** the research and later an analysis of the **collected** data will be **made**.",
+  "translation": "Учёный закончил исследование, и позже будет проведён анализ собранных данных.",
+  "form": "PII (все три)",
+  "function": "finished — часть сказуемого (Present Perfect); collected — определение; made — часть сказуемого (Passive)",
+  "formKey": "PII",
+  "functionKey": null
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 1#13",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 1",
+  "text": "Unless properly **tested**, the device cannot be **put** into operation.",
+  "translation": "Если устройство не проверить как следует, его нельзя ввести в эксплуатацию.",
+  "form": "PII (оба)",
+  "function": "tested — обстоятельство условия; put — часть сказуемого (Passive)",
+  "formKey": "PII",
+  "functionKey": null
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 1#14",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 1",
+  "text": "The methods **used** in this research were rather effective.",
+  "translation": "Методы, использованные в этом исследовании, были довольно эффективными.",
+  "form": "PII",
+  "function": "определение",
+  "formKey": "PII",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 1#15",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 1",
+  "text": "The delegation **arrived** some days ago is **having** a meeting with the minister.",
+  "translation": "Делегация, прибывшая несколько дней назад, сейчас встречается с министром.",
+  "form": "arrived — PII; having — PI Indef. Active",
+  "function": "arrived — определение; having — часть сказуемого (Present Continuous)",
+  "formKey": null,
+  "functionKey": null
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 2#1",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 2",
+  "text": "The substances **received** required further investigation.",
+  "translation": "Полученные вещества требовали дальнейшего исследования.",
+  "form": "PII",
+  "function": "определение",
+  "formKey": "PII",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 2#2",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 2",
+  "text": "The article on the new method **published** in this journal was **written** by Smith.",
+  "translation": "Статья о новом методе, опубликованная в этом журнале, была написана Смитом.",
+  "form": "PII (оба)",
+  "function": "published — определение; written — часть сказуемого (Passive)",
+  "formKey": "PII",
+  "functionKey": null
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 2#3",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 2",
+  "text": "Mind the **broken** glass.",
+  "translation": "Осторожно, разбитое стекло.",
+  "form": "PII",
+  "function": "определение",
+  "formKey": "PII",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 2#4",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 2",
+  "text": "I have **brought** a lot of interesting articles from the students' conference.",
+  "translation": "Я привёз много интересных статей со студенческой конференции.",
+  "form": "PII",
+  "function": "часть сказуемого (Present Perfect)",
+  "formKey": "PII",
+  "functionKey": "часть сказуемого"
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 2#5",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 2",
+  "text": "Someone had **drawn** a line under my name.",
+  "translation": "Кто-то провёл линию под моим именем.",
+  "form": "PII",
+  "function": "часть сказуемого (Past Perfect)",
+  "formKey": "PII",
+  "functionKey": "часть сказуемого"
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 2#6",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 2",
+  "text": "Nowadays petrol-**driven** cars are mostly **used**.",
+  "translation": "Сегодня в основном используются автомобили с бензиновым двигателем.",
+  "form": "PII (оба)",
+  "function": "driven — определение; used — часть сказуемого (Passive)",
+  "formKey": "PII",
+  "functionKey": null
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 2#7",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 2",
+  "text": "As you drive as fast as this all the time, the brakes of your car have **worn** out.",
+  "translation": "Так как вы всё время ездите так быстро, тормоза вашей машины износились.",
+  "form": "PII",
+  "function": "часть сказуемого (Present Perfect)",
+  "formKey": "PII",
+  "functionKey": "часть сказуемого"
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 2#8",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 2",
+  "text": "He said that the keys were **kept** in his office.",
+  "translation": "Он сказал, что ключи хранятся в его кабинете.",
+  "form": "PII",
+  "function": "часть сказуемого (Passive)",
+  "formKey": "PII",
+  "functionKey": "часть сказуемого"
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 2#9",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 2",
+  "text": "The wind had **risen** again and it was **starting** to rain.",
+  "translation": "Ветер снова усилился, и начинался дождь.",
+  "form": "risen — PII; starting — PI Indef. Active",
+  "function": "risen — часть сказуемого (Past Perfect); starting — часть сказуемого (Past Continuous)",
+  "formKey": null,
+  "functionKey": null
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 2#10",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 2",
+  "text": "Someone has **forgotten** to switch off the lights in the laboratory.",
+  "translation": "Кто-то забыл выключить свет в лаборатории.",
+  "form": "PII",
+  "function": "часть сказуемого (Present Perfect)",
+  "formKey": "PII",
+  "functionKey": "часть сказуемого"
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 3#1",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 3",
+  "text": "**Having tested** the device under different conditions, we started its production.",
+  "translation": "Испытав устройство в разных условиях, мы начали его производство.",
+  "form": "PI Perfect Active",
+  "function": "обстоятельство времени",
+  "formKey": "PI Perfect Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 3#2",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 3",
+  "text": "The journal deals with electronics but particular attention is **paid** to microelectronics.",
+  "translation": "Журнал посвящён электронике, но особое внимание в нём уделяется микроэлектронике.",
+  "form": "PII",
+  "function": "часть сказуемого (Passive)",
+  "formKey": "PII",
+  "functionKey": "часть сказуемого"
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 3#3",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 3",
+  "text": "When **discovered**, radioactivity helped scientists make great progress in atomic physics.",
+  "translation": "После того как радиоактивность открыли, она помогла учёным добиться больших успехов в атомной физике.",
+  "form": "PII",
+  "function": "обстоятельство времени",
+  "formKey": "PII",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 3#4",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 3",
+  "text": "The molecules themselves are minute magnets **having** a north pole and a south pole.",
+  "translation": "Сами молекулы — это крошечные магниты, имеющие северный и южный полюсы.",
+  "form": "PI Indef. Active",
+  "function": "определение",
+  "formKey": "PI Indef. Active",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 3#5",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 3",
+  "text": "**Having repaired** the device, they continued their work.",
+  "translation": "Отремонтировав устройство, они продолжили работу.",
+  "form": "PI Perfect Active",
+  "function": "обстоятельство времени",
+  "formKey": "PI Perfect Active",
+  "functionKey": "обстоятельство"
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 3#6",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 3",
+  "text": "The materials **utilized** decreased the friction effect.",
+  "translation": "Использованные материалы уменьшили трение.",
+  "form": "PII",
+  "function": "определение",
+  "formKey": "PII",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 3#7",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 3",
+  "text": "Under equal conditions, iron is **oxidized** more rapidly than mercury or silver.",
+  "translation": "При равных условиях железо окисляется быстрее, чем ртуть или серебро.",
+  "form": "PII",
+  "function": "часть сказуемого (Passive)",
+  "formKey": "PII",
+  "functionKey": "часть сказуемого"
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 3#8",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 3",
+  "text": "The plant **supplied** with good raw materials will produce better goods.",
+  "translation": "Завод, снабжаемый хорошим сырьём, будет выпускать более качественную продукцию.",
+  "form": "PII",
+  "function": "определение",
+  "formKey": "PII",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 3#9",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 3",
+  "text": "Probably the first metals **used** by man were gold, silver, and copper.",
+  "translation": "Вероятно, первыми металлами, которые использовал человек, были золото, серебро и медь.",
+  "form": "PII",
+  "function": "определение",
+  "formKey": "PII",
+  "functionKey": "определение"
+ },
+ {
+  "id": "Unit 5. Participle II (с. 57–59) — Ex. 3#10",
+  "topic": "Unit 5. Participle II (с. 57–59) — Ex. 3",
+  "text": "**Written** by hand, the letter is absolutely unreadable.",
+  "translation": "Так как письмо написано от руки, его совершенно невозможно прочитать.",
+  "form": "PII",
+  "function": "обстоятельство причины",
+  "formKey": "PII",
+  "functionKey": "обстоятельство"
  }
 ]
