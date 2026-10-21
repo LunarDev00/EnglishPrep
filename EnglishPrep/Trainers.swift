@@ -59,6 +59,7 @@ struct OptionButton: View {
                 .background(color, in: RoundedRectangle(cornerRadius: 14))
         }
         .buttonStyle(.plain)
+        .accessibilityIdentifier("option")
     }
 }
 
@@ -73,7 +74,7 @@ struct FlashcardsView: View {
     @State private var known = 0
 
     var body: some View {
-        Group {
+        ZStack {
             if words.isEmpty { EmptyHint() }
             else if index >= queue.count && !queue.isEmpty {
                 SessionDone(correct: known, total: queue.count, restart: start)
@@ -130,7 +131,7 @@ struct WordQuizView: View {
     @State private var correct = 0
 
     var body: some View {
-        Group {
+        ZStack {
             if words.count < 2 { EmptyHint() }
             else if index >= queue.count && !queue.isEmpty {
                 SessionDone(correct: correct, total: queue.count, restart: start)
@@ -202,7 +203,7 @@ struct TypingView: View {
     @FocusState private var focused: Bool
 
     var body: some View {
-        Group {
+        ZStack {
             if words.isEmpty { EmptyHint() }
             else if index >= queue.count && !queue.isEmpty {
                 SessionDone(correct: correct, total: queue.count, restart: start)
@@ -213,6 +214,7 @@ struct TypingView: View {
                     Text(w.ru).font(.title.bold()).multilineTextAlignment(.center).padding(.horizontal)
                     TextField("Слово по-английски", text: $input)
                         .textFieldStyle(.roundedBorder)
+                        .keyboardType(.asciiCapable)
                         .textInputAutocapitalization(.never)
                         .autocorrectionDisabled()
                         .focused($focused)
@@ -270,7 +272,7 @@ struct SentenceCardsView: View {
     @State private var known = 0
 
     var body: some View {
-        Group {
+        ZStack {
             if sentences.isEmpty { EmptyHint() }
             else if index >= queue.count && !queue.isEmpty {
                 SessionDone(correct: known, total: queue.count, restart: start)
@@ -335,7 +337,7 @@ struct GrammarQuizView: View {
     private func key(_ s: Sentence) -> String? { kind == .form ? s.formKey : s.functionKey }
 
     var body: some View {
-        Group {
+        ZStack {
             if pool.isEmpty { EmptyHint() }
             else if index >= queue.count && !queue.isEmpty {
                 SessionDone(correct: correct, total: queue.count, restart: start)

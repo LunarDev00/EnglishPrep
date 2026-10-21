@@ -95,6 +95,9 @@ enum Speaker {
     private static let synth = AVSpeechSynthesizer()
 
     static func say(_ text: String) {
+        // Без .playback синтез молчит при включённом беззвучном режиме
+        try? AVAudioSession.sharedInstance().setCategory(.playback, mode: .spokenAudio, options: .duckOthers)
+        try? AVAudioSession.sharedInstance().setActive(true)
         let u = AVSpeechUtterance(string: text)
         u.voice = AVSpeechSynthesisVoice(language: "en-US")
         u.rate = 0.45

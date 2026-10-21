@@ -2,6 +2,17 @@ import SwiftUI
 
 struct HomeView: View {
     var body: some View {
+        #if DEBUG
+        // Для проверки на симуляторе: simctl launch … -screen form|function|cards|quiz|typing|sentences
+        if let screen = UserDefaults.standard.string(forKey: "screen") {
+            NavigationStack { DebugScreen(name: screen) }
+        } else { tabs }
+        #else
+        tabs
+        #endif
+    }
+
+    private var tabs: some View {
         TabView {
             Tab("Слова", systemImage: "character.book.closed") { WordsHome() }
             Tab("Причастия", systemImage: "text.word.spacing") { SentencesHome() }
@@ -143,3 +154,21 @@ struct SentenceDetail: View {
         .navigationBarTitleDisplayMode(.inline)
     }
 }
+
+#if DEBUG
+private struct DebugScreen: View {
+    @Environment(Store.self) private var store
+    let name: String
+
+    var body: some View {
+        switch name {
+        case "cards": FlashcardsView(words: store.words)
+        case "quiz": WordQuizView(words: store.words, enToRu: true)
+        case "typing": TypingView(words: store.words)
+        case "sentences": SentenceCardsView(sentences: store.sentences)
+        case "function": GrammarQuizView(sentences: store.sentences, kind: .function)
+        default: GrammarQuizView(sentences: store.sentences, kind: .form)
+        }
+    }
+}
+#endif
