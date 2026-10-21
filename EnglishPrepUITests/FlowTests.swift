@@ -1,40 +1,89 @@
 import XCTest
 
 final class FlowTests: XCTestCase {
-    @MainActor
-    func testTrainersRespondToTaps() {
-        let app = XCUIApplication()
+    private var app: XCUIApplication!
+    private var next: XCUIElement { app.buttons["Дальше"] }
+
+    override func setUp() {
+        continueAfterFailure = false
+        app = XCUIApplication()
         app.launch()
+    }
 
-        // Слова → карточки
+    private func back() { app.navigationBars.buttons.firstMatch.tap() }
+
+    private func answerOption(_ screen: String) {
+        app.buttons[screen].tap()
+        let option = app.buttons.matching(identifier: "option").element(boundBy: 1)
+        XCTAssertTrue(option.waitForExistence(timeout: 3), "\(screen): пусто")
+        option.tap()
+        XCTAssertTrue(next.isHittable, "\(screen): после ответа нет «Дальше»")
+        next.tap()
+        XCTAssertTrue(app.buttons.matching(identifier: "option").firstMatch.waitForExistence(timeout: 2), "\(screen): нет следующего вопроса")
+        back()
+    }
+
+    @MainActor
+    func testWords() {
+        // Карточки: переворот, ответы, озвучка
         app.buttons["Карточки"].tap()
-        XCTAssertTrue(app.buttons["Знаю"].waitForExistence(timeout: 3), "карточки пустые")
-        app.buttons["Знаю"].tap()
+        XCTAssertTrue(app.staticTexts["нажми, чтобы перевернуть"].waitForExistence(timeout: 3), "карточки пустые")
+        app.staticTexts["нажми, чтобы перевернуть"].tap()
+        XCTAssertFalse(app.staticTexts["нажми, чтобы перевернуть"].exists, "карточка не переворачивается")
         app.buttons["Прослушать"].tap()
-        app.navigationBars.buttons.firstMatch.tap()
+        app.buttons["Знаю"].tap()
+        app.buttons["Не знаю"].tap()
+        back()
 
-        // Тест EN → RU: выбор варианта показывает «Дальше»
-        app.buttons["Тест EN → RU"].tap()
-        let next = app.buttons["Дальше"]
-        XCTAssertTrue(app.buttons["Прослушать"].waitForExistence(timeout: 3), "тест пустой")
-        app.buttons.matching(identifier: "option").element(boundBy: 2).tap()
-        XCTAssertTrue(next.isHittable, "после ответа нет «Дальше»")
+        answerOption("Тест EN → RU")
+        answerOption("Тест RU → EN")
+
+        // Ввод слова: ответ проверяется, «Дальше» ведёт к следующему
+        app.buttons["Написать слово"].tap()
+        let field = app.textFields["Слово по-английски"]
+        XCTAssertTrue(field.waitForExistence(timeout: 3), "ввод пустой")
+        field.tap()
+        field.typeText("xyz")
+        app.buttons["Проверить"].tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(format: "label BEGINSWITH 'Правильно:'")).firstMatch.waitForExistence(timeout: 2), "нет проверки ответа")
         next.tap()
-        app.navigationBars.buttons.firstMatch.tap()
+        XCTAssertTrue(app.buttons["Проверить"].waitForExistence(timeout: 2))
+        back()
 
-        // Причастия → форма
+        // Прогресс обновился после верного ответа в карточках
+        XCTAssertTrue(app.staticTexts["Выучено"].exists)
+    }
+
+    @MainActor
+    func testParticiples() {
         app.tabBars.buttons["Причастия"].tap()
-        app.buttons["Определи форму причастия"].tap()
-        XCTAssertTrue(app.buttons["PII"].waitForExistence(timeout: 3), "тест формы пустой")
-        app.buttons["PII"].tap()
-        XCTAssertTrue(next.isHittable)
-        next.tap()
-        app.navigationBars.buttons.firstMatch.tap()
+        answerOption("Определи форму причастия")
+        answerOption("Определи функцию")
 
-        // Перевод предложений
         app.buttons["Перевод предложений"].tap()
         XCTAssertTrue(app.buttons["Показать перевод"].waitForExistence(timeout: 3), "перевод пустой")
         app.buttons["Показать перевод"].tap()
-        XCTAssertTrue(app.buttons["Перевёл"].waitForExistence(timeout: 2))
+        app.buttons["Перевёл"].tap()
+        XCTAssertTrue(app.buttons["Показать перевод"].waitForExistence(timeout: 2), "нет следующего предложения")
+        back()
+
+        // Разбор отдельного предложения
+        let row = app.buttons.matching(NSPredicate(format: "label CONTAINS 'Carbon atoms'")).firstMatch
+        for _ in 0..<5 where !row.isHittable { app.swipeUp() }
+        row.tap()
+        XCTAssertTrue(app.staticTexts["Атомы углерода, связанные вместе, образуют цепь."].waitForExistence(timeout: 2), "разбор не открылся")
+    }
+
+    @MainActor
+    func testSectionPickerAndTheory() {
+        app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Раздел'")).firstMatch.tap()
+        app.buttons["Unit 6. Electromechanical Relays (с. 69–70)"].tap()
+        XCTAssertTrue(app.staticTexts["из 20"].exists || app.staticTexts.containing(NSPredicate(format: "label ENDSWITH 'из 20'")).firstMatch.exists, "фильтр по юниту не работает")
+
+        app.tabBars.buttons["Теория"].tap()
+        XCTAssertTrue(app.staticTexts["PI Perfect Passive"].exists)
+        app.swipeUp()
+        app.buttons["Сбросить прогресс"].tap()
+        app.buttons["Сбросить"].tap()
     }
 }
