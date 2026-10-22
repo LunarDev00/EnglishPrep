@@ -1,8 +1,6 @@
 import SwiftUI
 
 struct HomeView: View {
-    @Environment(Store.self) private var store
-
     var body: some View {
         #if DEBUG
         // Для проверки на симуляторе: simctl launch … -screen form|function|cards|quiz|typing|sentences
@@ -17,19 +15,8 @@ struct HomeView: View {
     private var tabs: some View {
         TabView {
             Tab("Слова", systemImage: "character.book.closed") { WordsHome() }
-            Tab(store.module.grammar, systemImage: "text.word.spacing") { SentencesHome() }
+            Tab("Герундий", systemImage: "text.word.spacing") { SentencesHome() }
             Tab("Теория", systemImage: "lightbulb") { TheoryView() }
-        }
-    }
-}
-
-/// Выбор модуля учебника: слова, предложения и теория переключаются вместе.
-struct ModulePicker: View {
-    @Environment(Store.self) private var store
-
-    var body: some View {
-        Picker("Модуль", selection: Binding(get: { store.moduleID }, set: { store.select(module: $0) })) {
-            ForEach(store.modules) { Text($0.title).tag($0.id) }
         }
     }
 }
@@ -74,7 +61,6 @@ struct WordsHome: View {
         NavigationStack {
             List {
                 Section {
-                    ModulePicker()
                     SectionPicker(all: store.units, selection: $unit)
                     ProgressRow(learned: words.filter { store.isLearned($0.id) }.count, total: words.count)
                 }
@@ -110,7 +96,6 @@ struct WordsHome: View {
                 }
             }
             .navigationTitle("Слова")
-            .onChange(of: store.moduleID) { unit = nil }
         }
     }
 }
@@ -125,7 +110,6 @@ struct SentencesHome: View {
         NavigationStack {
             List {
                 Section {
-                    ModulePicker()
                     SectionPicker(all: store.topics, selection: $topic)
                     ProgressRow(learned: sentences.filter { store.isLearned($0.id) }.count, total: sentences.count)
                 }
@@ -134,7 +118,7 @@ struct SentencesHome: View {
                         Label("Перевод предложений", systemImage: "text.bubble")
                     }
                     NavigationLink { GrammarQuizView(sentences: sentences, kind: .form) } label: {
-                        Label(store.module.formQuiz, systemImage: "puzzlepiece")
+                        Label("Определи форму герундия", systemImage: "puzzlepiece")
                     }
                     NavigationLink { GrammarQuizView(sentences: sentences, kind: .function) } label: {
                         Label("Определи функцию", systemImage: "arrow.triangle.branch")
@@ -148,8 +132,7 @@ struct SentencesHome: View {
                     }
                 }
             }
-            .navigationTitle(store.module.grammar)
-            .onChange(of: store.moduleID) { topic = nil }
+            .navigationTitle("Герундий")
         }
     }
 }

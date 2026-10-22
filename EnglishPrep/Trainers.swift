@@ -318,7 +318,7 @@ struct SentenceCardsView: View {
     }
 }
 
-// MARK: - Форма / функция причастия или герундия
+// MARK: - Форма / функция герундия
 
 struct GrammarQuizView: View {
     enum Kind { case form, function }
@@ -332,7 +332,7 @@ struct GrammarQuizView: View {
     @State private var correct = 0
 
     private var pool: [Sentence] { sentences.filter { key($0) != nil } }
-    private var options: [String] { kind == .form ? store.module.forms : store.module.functions }
+    private var options: [String] { kind == .form ? Grammar.forms : Grammar.functions }
 
     private func key(_ s: Sentence) -> String? { kind == .form ? s.formKey : s.functionKey }
 
@@ -346,7 +346,7 @@ struct GrammarQuizView: View {
                     CounterBar(index: index, total: queue.count)
                     ScrollView {
                         VStack(alignment: .leading, spacing: 12) {
-                            Text(kind == .form ? "Какая форма у выделенного \(store.module.subject)?" : "Какая функция у выделенного \(store.module.subject)?")
+                            Text(kind == .form ? "Какая форма у выделенного слова?" : "Какая функция у выделенного слова?")
                                 .font(.subheadline).foregroundStyle(.secondary)
                             Text(s.attributed).font(.title3)
                             if picked != nil {

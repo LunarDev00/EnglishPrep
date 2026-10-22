@@ -34,71 +34,56 @@ struct Sentence: Codable, Identifiable, Hashable {
     let note: String?
 
     var attributed: AttributedString {
-        (try? AttributedString(markdown: text)) ?? AttributedString(text)
+        markdown(text)
     }
     var plain: String { text.replacingOccurrences(of: "**", with: "") }
     /// Разбор одной строкой: форма · функция · пометка (пустые пропускаются).
     var analysis: String { [form, function, note ?? ""].filter { !$0.isEmpty }.joined(separator: " · ") }
 }
 
-/// Модуль учебника: свои слова, предложения и грамматика.
-struct Module: Identifiable {
-    let id: Int
-    /// Тема грамматики: «Причастия», «Герундий».
-    let grammar: String
-    /// Что выделено в предложении, в родительном падеже: «причастия», «слова».
-    let subject: String
-    /// Название теста на форму: «Определи форму причастия».
-    let formQuiz: String
-    let forms: [String]
-    let functions: [String]
-    var words: [Word] = []
-    var sentences: [Sentence] = []
+enum Grammar {
+    // В разборе герундия встречаются и причастия, и отглагольные существительные
+    static let forms = ["G Indef. Active", "G Indef. Passive", "G Perfect Active", "G Perfect Passive", "VN", "PI Indef. Active"]
+    static let functions = ["подлежащее", "часть сказуемого", "прямое дополнение", "предложное дополнение", "определение", "обстоятельство"]
+}
 
-    var title: String { "Модуль \(id). \(grammar)" }
+/// Глава теории из документа: абзацы, пункты списка и таблицы.
+struct TheoryChapter: Codable, Identifiable, Hashable {
+    let id: String
+    let title: String
+    let blocks: [TheoryBlock]
+}
 
-    static let all = [
-        Module(id: 2, grammar: "Причастия", subject: "причастия", formQuiz: "Определи форму причастия",
-               forms: ["PI Indef. Active", "PI Indef. Passive", "PI Perfect Active", "PI Perfect Passive", "PII"],
-               functions: ["определение", "обстоятельство", "часть сказуемого", "НПО"]),
-        // В разборе герундия встречаются и причастия, и отглагольные существительные
-        Module(id: 3, grammar: "Герундий", subject: "слова", formQuiz: "Определи форму герундия",
-               forms: ["G Indef. Active", "G Indef. Passive", "G Perfect Active", "G Perfect Passive", "VN", "PI Indef. Active"],
-               functions: ["подлежащее", "часть сказуемого", "прямое дополнение", "предложное дополнение", "определение", "обстоятельство"]),
-    ]
+struct TheoryBlock: Codable, Hashable {
+    enum Kind: String, Codable { case text, bullet, table }
+
+    let kind: Kind
+    let text: String?
+    let header: [String]?
+    let rows: [[String]]?
+}
+
+/// Текст с **жирным** выделением из документа.
+func markdown(_ s: String) -> AttributedString {
+    (try? AttributedString(markdown: s)) ?? AttributedString(s)
 }
 
 @MainActor @Observable
 final class Store {
-    let modules: [Module]
-    /// Номер выбранного модуля, запоминается между запусками.
-    private(set) var moduleID: Int
+    let words: [Word]
+    let sentences: [Sentence]
+    let theory: [TheoryChapter]
     /// id → счёт подряд верных ответов; 3 и больше = выучено.
     private(set) var scores: [String: Int]
 
     private let key = "scores"
 
     init() {
-        let modules = Module.all.map { m in
-            var m = m
-            m.words = Self.load("words\(m.id)")
-            m.sentences = Self.load("sentences\(m.id)")
-            return m
-        }
-        let saved = UserDefaults.standard.integer(forKey: "module")
-        self.modules = modules
-        moduleID = modules.contains { $0.id == saved } ? saved : modules[modules.count - 1].id
+        words = Self.load("words")
+        sentences = Self.load("sentences")
+        theory = Self.load("theory")
         scores = (UserDefaults.standard.dictionary(forKey: key) as? [String: Int]) ?? [:]
     }
-
-    var module: Module { modules.first { $0.id == moduleID } ?? modules[0] }
-
-    func select(module id: Int) {
-        moduleID = id
-        UserDefaults.standard.set(id, forKey: "module")
-    }
-    var words: [Word] { module.words }
-    var sentences: [Sentence] { module.sentences }
 
     private static func load<T: Decodable>(_ name: String) -> [T] {
         guard let url = Bundle.main.url(forResource: name, withExtension: "json"),

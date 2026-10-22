@@ -20,6 +20,7 @@ def walk(e, out):
         if c.tag == "gap":
             continue
         if c.tag == "table":
+            out.append("")  # пустая строка разделяет соседние таблицы
             out += [" | ".join(txt(cell) for cell in row) for row in c if row.tag == "row"]
         elif c.tag == "paragraph":
             h = c.get("heading")
