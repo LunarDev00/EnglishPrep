@@ -1,0 +1,458 @@
+[
+ {
+  "id": "Unit 7. Thermoelectric power generator (с. 83–84)#1",
+  "unit": "Unit 7. Thermoelectric power generator (с. 83–84)",
+  "en": "thermoelectric (adj.)",
+  "ru": "термоэлектрический"
+ },
+ {
+  "id": "Unit 7. Thermoelectric power generator (с. 83–84)#2",
+  "unit": "Unit 7. Thermoelectric power generator (с. 83–84)",
+  "en": "power generator (n.)",
+  "ru": "электрогенератор"
+ },
+ {
+  "id": "Unit 7. Thermoelectric power generator (с. 83–84)#3",
+  "unit": "Unit 7. Thermoelectric power generator (с. 83–84)",
+  "en": "solid-state device (n.)",
+  "ru": "полупроводниковый прибор; твердотельный прибор"
+ },
+ {
+  "id": "Unit 7. Thermoelectric power generator (с. 83–84)#4",
+  "unit": "Unit 7. Thermoelectric power generator (с. 83–84)",
+  "en": "heat sink (heatsink) (n.)",
+  "ru": "теплоотвод; система охлаждения; радиатор"
+ },
+ {
+  "id": "Unit 7. Thermoelectric power generator (с. 83–84)#5",
+  "unit": "Unit 7. Thermoelectric power generator (с. 83–84)",
+  "en": "maintain at (v.)",
+  "ru": "сохраняться, поддерживаться (на уровне)"
+ },
+ {
+  "id": "Unit 7. Thermoelectric power generator (с. 83–84)#6",
+  "unit": "Unit 7. Thermoelectric power generator (с. 83–84)",
+  "en": "temperature differential (n.)",
+  "ru": "разность температур; перепад температур"
+ },
+ {
+  "id": "Unit 7. Thermoelectric power generator (с. 83–84)#7",
+  "unit": "Unit 7. Thermoelectric power generator (с. 83–84)",
+  "en": "terminal (n.)",
+  "ru": "клемма; ввод/вывод"
+ },
+ {
+  "id": "Unit 7. Thermoelectric power generator (с. 83–84)#8",
+  "unit": "Unit 7. Thermoelectric power generator (с. 83–84)",
+  "en": "invoke (v.)",
+  "ru": "вызывать, запускать"
+ },
+ {
+  "id": "Unit 7. Thermoelectric power generator (с. 83–84)#9",
+  "unit": "Unit 7. Thermoelectric power generator (с. 83–84)",
+  "en": "pump (v.)",
+  "ru": "качать, перекачивать"
+ },
+ {
+  "id": "Unit 7. Thermoelectric power generator (с. 83–84)#10",
+  "unit": "Unit 7. Thermoelectric power generator (с. 83–84)",
+  "en": "refrigeration (n.)",
+  "ru": "охлаждение"
+ },
+ {
+  "id": "Unit 7. Thermoelectric power generator (с. 83–84)#11",
+  "unit": "Unit 7. Thermoelectric power generator (с. 83–84)",
+  "en": "decay product (n.)",
+  "ru": "продукт распада"
+ },
+ {
+  "id": "Unit 7. Thermoelectric power generator (с. 83–84)#12",
+  "unit": "Unit 7. Thermoelectric power generator (с. 83–84)",
+  "en": "unattended (adj.)",
+  "ru": "автономный, автоматический"
+ },
+ {
+  "id": "Unit 7. Thermoelectric power generator (с. 83–84)#13",
+  "unit": "Unit 7. Thermoelectric power generator (с. 83–84)",
+  "en": "data collection (n.)",
+  "ru": "сбор данных"
+ },
+ {
+  "id": "Unit 7. Thermoelectric power generator (с. 83–84)#14",
+  "unit": "Unit 7. Thermoelectric power generator (с. 83–84)",
+  "en": "spacecraft (n.)",
+  "ru": "космический корабль"
+ },
+ {
+  "id": "Unit 7. Thermoelectric power generator (с. 83–84)#15",
+  "unit": "Unit 7. Thermoelectric power generator (с. 83–84)",
+  "en": "power range (n.)",
+  "ru": "диапазон мощности"
+ },
+ {
+  "id": "Unit 7. Thermoelectric power generator (с. 83–84)#17",
+  "unit": "Unit 7. Thermoelectric power generator (с. 83–84)",
+  "en": "conversion (n.)",
+  "ru": "конверсия, превращение"
+ },
+ {
+  "id": "Unit 8. Cogeneration (с. 93–95)#1",
+  "unit": "Unit 8. Cogeneration (с. 93–95)",
+  "en": "cogeneration (= cogen = combined heat and power, CHP) (n.)",
+  "ru": "когенерация (совместное производство электроэнергии и тепла)"
+ },
+ {
+  "id": "Unit 8. Cogeneration (с. 93–95)#2",
+  "unit": "Unit 8. Cogeneration (с. 93–95)",
+  "en": "steam (n.)",
+  "ru": "пар"
+ },
+ {
+  "id": "Unit 8. Cogeneration (с. 93–95)#3",
+  "unit": "Unit 8. Cogeneration (с. 93–95)",
+  "en": "concept (n.)",
+  "ru": "концепция, понятие, идея"
+ },
+ {
+  "id": "Unit 8. Cogeneration (с. 93–95)#4",
+  "unit": "Unit 8. Cogeneration (с. 93–95)",
+  "en": "electric utility (n.)",
+  "ru": "электроэнергетическая компания (энергопредприятие)"
+ },
+ {
+  "id": "Unit 8. Cogeneration (с. 93–95)#5",
+  "unit": "Unit 8. Cogeneration (с. 93–95)",
+  "en": "utility company (n.)",
+  "ru": "коммунальная компания; коммунальная служба"
+ },
+ {
+  "id": "Unit 8. Cogeneration (с. 93–95)#6",
+  "unit": "Unit 8. Cogeneration (с. 93–95)",
+  "en": "reliable (adj.)",
+  "ru": "надёжный"
+ },
+ {
+  "id": "Unit 8. Cogeneration (с. 93–95)#7",
+  "unit": "Unit 8. Cogeneration (с. 93–95)",
+  "en": "waste heat (n.)",
+  "ru": "отработанное тепло"
+ },
+ {
+  "id": "Unit 8. Cogeneration (с. 93–95)#8",
+  "unit": "Unit 8. Cogeneration (с. 93–95)",
+  "en": "facilities (n.)",
+  "ru": "оборудование, средства; возможности, аппаратура"
+ },
+ {
+  "id": "Unit 8. Cogeneration (с. 93–95)#9",
+  "unit": "Unit 8. Cogeneration (с. 93–95)",
+  "en": "capture (v., n.)",
+  "ru": "захватывать, улавливать; захват, улавливание"
+ },
+ {
+  "id": "Unit 8. Cogeneration (с. 93–95)#10",
+  "unit": "Unit 8. Cogeneration (с. 93–95)",
+  "en": "end-use (n.)",
+  "ru": "конечное использование (потребление)"
+ },
+ {
+  "id": "Unit 8. Cogeneration (с. 93–95)#11",
+  "unit": "Unit 8. Cogeneration (с. 93–95)",
+  "en": "beneficial (adj.)",
+  "ru": "полезный, выгодный, положительный"
+ },
+ {
+  "id": "Unit 8. Cogeneration (с. 93–95)#12",
+  "unit": "Unit 8. Cogeneration (с. 93–95)",
+  "en": "environmental impact (n.)",
+  "ru": "воздействие на окружающую среду"
+ },
+ {
+  "id": "Unit 8. Cogeneration (с. 93–95)#13",
+  "unit": "Unit 8. Cogeneration (с. 93–95)",
+  "en": "operating costs (n., usually pl.)",
+  "ru": "эксплуатационные расходы, эксплуатационные затраты"
+ },
+ {
+  "id": "Unit 8. Cogeneration (с. 93–95)#14",
+  "unit": "Unit 8. Cogeneration (с. 93–95)",
+  "en": "off-the-shelf (adj.)",
+  "ru": "готовый, серийный"
+ },
+ {
+  "id": "Unit 8. Cogeneration (с. 93–95)#15",
+  "unit": "Unit 8. Cogeneration (с. 93–95)",
+  "en": "proven technology (n.)",
+  "ru": "апробированная, отработанная, проверенная технология"
+ },
+ {
+  "id": "Unit 8. Cogeneration (с. 93–95)#16",
+  "unit": "Unit 8. Cogeneration (с. 93–95)",
+  "en": "large-scale (adj.)",
+  "ru": "крупномасштабный, массовый, широкий"
+ },
+ {
+  "id": "Unit 8. Cogeneration (с. 93–95)#17",
+  "unit": "Unit 8. Cogeneration (с. 93–95)",
+  "en": "implementation (n.)",
+  "ru": "осуществление, внедрение; применение"
+ },
+ {
+  "id": "Unit 9. Nuclear Energy (с. 105–106)#1",
+  "unit": "Unit 9. Nuclear Energy (с. 105–106)",
+  "en": "nuclear (adj.)",
+  "ru": "ядерный, атомный"
+ },
+ {
+  "id": "Unit 9. Nuclear Energy (с. 105–106)#2",
+  "unit": "Unit 9. Nuclear Energy (с. 105–106)",
+  "en": "release (v.)",
+  "ru": "освобождать, высвобождать"
+ },
+ {
+  "id": "Unit 9. Nuclear Energy (с. 105–106)#3",
+  "unit": "Unit 9. Nuclear Energy (с. 105–106)",
+  "en": "nucleus (n.) (pl. nuclei)",
+  "ru": "ядро"
+ },
+ {
+  "id": "Unit 9. Nuclear Energy (с. 105–106)#4",
+  "unit": "Unit 9. Nuclear Energy (с. 105–106)",
+  "en": "fission (n.)",
+  "ru": "деление, расщепление"
+ },
+ {
+  "id": "Unit 9. Nuclear Energy (с. 105–106)#5",
+  "unit": "Unit 9. Nuclear Energy (с. 105–106)",
+  "en": "fusion (n.)",
+  "ru": "слияние, сплав, объединение (термоядерный синтез)"
+ },
+ {
+  "id": "Unit 9. Nuclear Energy (с. 105–106)#6",
+  "unit": "Unit 9. Nuclear Energy (с. 105–106)",
+  "en": "split (apart) (v.)",
+  "ru": "расщеплять, раскалывать; разделять"
+ },
+ {
+  "id": "Unit 9. Nuclear Energy (с. 105–106)#7",
+  "unit": "Unit 9. Nuclear Energy (с. 105–106)",
+  "en": "neutron (n.)",
+  "ru": "нейтрон"
+ },
+ {
+  "id": "Unit 9. Nuclear Energy (с. 105–106)#8",
+  "unit": "Unit 9. Nuclear Energy (с. 105–106)",
+  "en": "positively charged (adj.)",
+  "ru": "положительно заряженный"
+ },
+ {
+  "id": "Unit 9. Nuclear Energy (с. 105–106)#9",
+  "unit": "Unit 9. Nuclear Energy (с. 105–106)",
+  "en": "explosion (n.)",
+  "ru": "взрыв"
+ },
+ {
+  "id": "Unit 9. Nuclear Energy (с. 105–106)#10",
+  "unit": "Unit 9. Nuclear Energy (с. 105–106)",
+  "en": "chain reaction (nuclear reaction) (n.)",
+  "ru": "цепная реакция"
+ },
+ {
+  "id": "Unit 9. Nuclear Energy (с. 105–106)#11",
+  "unit": "Unit 9. Nuclear Energy (с. 105–106)",
+  "en": "hydrogen (n.)",
+  "ru": "водород"
+ },
+ {
+  "id": "Unit 9. Nuclear Energy (с. 105–106)#12",
+  "unit": "Unit 9. Nuclear Energy (с. 105–106)",
+  "en": "uranium (n., adj.)",
+  "ru": "уран, урановый"
+ },
+ {
+  "id": "Unit 9. Nuclear Energy (с. 105–106)#13",
+  "unit": "Unit 9. Nuclear Energy (с. 105–106)",
+  "en": "isotope (n.)",
+  "ru": "изотоп"
+ },
+ {
+  "id": "Unit 9. Nuclear Energy (с. 105–106)#14",
+  "unit": "Unit 9. Nuclear Energy (с. 105–106)",
+  "en": "species (n.)",
+  "ru": "вид, разновидность, класс"
+ },
+ {
+  "id": "Unit 9. Nuclear Energy (с. 105–106)#15",
+  "unit": "Unit 9. Nuclear Energy (с. 105–106)",
+  "en": "break apart (v.)",
+  "ru": "разбить на составляющие; разъединить"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#as a matter of fact (in fact)",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "as a matter of fact (in fact)",
+  "ru": "на самом деле, фактически"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#(in) so far",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "(in) so far",
+  "ru": "на данный момент, пока"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#no matter what",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "no matter what",
+  "ru": "независимо от того, что"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#just as",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "just as",
+  "ru": "точно так же, как; подобно тому, как"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#according to",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "according to",
+  "ru": "согласно, в соответствии с"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#at the expense of",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "at the expense of",
+  "ru": "за счёт, ценой"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#compared with",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "compared with",
+  "ru": "по сравнению с"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#in spite of",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "in spite of",
+  "ru": "несмотря на"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#in case",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "in case",
+  "ru": "в случае"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#on the contrary",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "on the contrary",
+  "ru": "напротив, в отличие от"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#excluding",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "excluding",
+  "ru": "исключая, за исключением"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#instead of",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "instead of",
+  "ru": "вместо (того чтобы)"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#in (one's) turn",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "in (one's) turn",
+  "ru": "в свою очередь"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#in addition to",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "in addition to",
+  "ru": "в дополнение к, вдобавок к"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#owing to",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "owing to",
+  "ru": "вследствие, благодаря"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#notwithstanding",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "notwithstanding",
+  "ru": "несмотря на, вопреки"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#the rest of",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "the rest of",
+  "ru": "остаток, остальная часть"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#at any rate",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "at any rate",
+  "ru": "в любом случае, так или иначе"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#to deal with",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "to deal with",
+  "ru": "иметь дело с, рассматривать"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#at least",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "at least",
+  "ru": "по крайней мере"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#vice versa",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "vice versa",
+  "ru": "и наоборот"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#as a result",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "as a result",
+  "ru": "в итоге, в результате"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#as a rule",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "as a rule",
+  "ru": "обычно, как правило"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#a great many",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "a great many",
+  "ru": "очень много"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#a number of",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "a number of",
+  "ru": "ряд, много"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#for all we know",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "for all we know",
+  "ru": "насколько нам известно"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#in a sense",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "in a sense",
+  "ru": "в некотором смысле"
+ },
+ {
+  "id": "Unit 9. Устойчивые выражения#nevertheless",
+  "unit": "Unit 9. Устойчивые выражения",
+  "en": "nevertheless",
+  "ru": "тем не менее"
+ }
+]

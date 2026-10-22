@@ -7,6 +7,8 @@ final class FlowTests: XCTestCase {
     override func setUp() {
         continueAfterFailure = false
         app = XCUIApplication()
+        // Проверки ниже написаны по материалу Модуля 2; модуль 3 — в testGerund
+        app.launchArguments = ["-module", "2"]
         app.launch()
     }
 
@@ -72,6 +74,29 @@ final class FlowTests: XCTestCase {
         for _ in 0..<5 where !row.isHittable { app.swipeUp() }
         row.tap()
         XCTAssertTrue(app.staticTexts["Атомы углерода, связанные вместе, образуют цепь."].waitForExistence(timeout: 2), "разбор не открылся")
+    }
+
+    @MainActor
+    func testGerund() {
+        app.terminate()
+        app.launchArguments = ["-module", "3"]
+        app.launch()
+
+        app.tabBars.buttons["Герундий"].tap()
+        answerOption("Определи форму герундия")
+        answerOption("Определи функцию")
+
+        let row = app.buttons.matching(NSPredicate(format: "label CONTAINS 'taking away'")).firstMatch
+        for _ in 0..<5 where !row.isHittable { app.swipeUp() }
+        row.tap()
+        XCTAssertTrue(app.staticTexts["Отнимая тепло, мы превращаем воду в лёд."].waitForExistence(timeout: 2), "разбор не открылся")
+        back()
+
+        app.tabBars.buttons["Слова"].tap()
+        answerOption("Тест EN → RU")
+
+        app.tabBars.buttons["Теория"].tap()
+        XCTAssertTrue(app.staticTexts["G Perfect Passive"].exists)
     }
 
     @MainActor
