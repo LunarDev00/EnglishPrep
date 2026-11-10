@@ -1,0 +1,2671 @@
+[
+ {
+  "id": "Пособие. Тема 1.1. Активный залог (с. 5–7)#1",
+  "topic": "Пособие. Тема 1.1. Активный залог (с. 5–7)",
+  "module": 1,
+  "text": "Computers have successfully been converting speech into text.",
+  "translation": "Компьютеры успешно преобразуют речь в текст уже некоторое время.",
+  "note": "have been converting — Present Perfect Continuous Active: длительный процесс до настоящего.",
+  "form": "Present Perfect Continuous Active",
+  "formKey": "Present Perfect Continuous Active"
+ },
+ {
+  "id": "Пособие. Тема 1.1. Активный залог (с. 5–7)#2",
+  "topic": "Пособие. Тема 1.1. Активный залог (с. 5–7)",
+  "module": 1,
+  "text": "We are sure that the engine cooling system was working properly.",
+  "translation": "Мы уверены, что система охлаждения двигателя работала исправно.",
+  "note": "are — Present Simple (be); was working — Past Continuous Active.",
+  "form": "Present Simple Active",
+  "formKey": "Present Simple Active"
+ },
+ {
+  "id": "Пособие. Тема 1.1. Активный залог (с. 5–7)#3",
+  "topic": "Пособие. Тема 1.1. Активный залог (с. 5–7)",
+  "module": 1,
+  "text": "The advanced generator replaced the batteries that students had used before.",
+  "translation": "Усовершенствованный генератор заменил батареи, которыми студенты пользовались раньше.",
+  "note": "replaced — Past Simple; had used — Past Perfect: использование предшествовало замене.",
+  "form": "Past Simple Active",
+  "formKey": "Past Simple Active"
+ },
+ {
+  "id": "Пособие. Тема 1.1. Активный залог (с. 5–7)#4",
+  "topic": "Пособие. Тема 1.1. Активный залог (с. 5–7)",
+  "module": 1,
+  "text": "The electronic data transfer will require an agreement on common standards.",
+  "translation": "Электронная передача данных потребует соглашения об общих стандартах.",
+  "note": "will require — Future Simple Active.",
+  "form": "Future Simple Active",
+  "formKey": "Future Simple Active"
+ },
+ {
+  "id": "Пособие. Тема 1.1. Активный залог (с. 5–7)#5",
+  "topic": "Пособие. Тема 1.1. Активный залог (с. 5–7)",
+  "module": 1,
+  "text": "The scientists state that in future computers will have human-level intelligence.",
+  "translation": "Учёные утверждают, что в будущем компьютеры будут обладать интеллектом человеческого уровня.",
+  "note": "state — Present Simple; will have — Future Simple, have — смысловой глагол, не Perfect.",
+  "form": "Present Simple Active",
+  "formKey": "Present Simple Active"
+ },
+ {
+  "id": "Пособие. Тема 1.1. Активный залог (с. 5–7)#6",
+  "topic": "Пособие. Тема 1.1. Активный залог (с. 5–7)",
+  "module": 1,
+  "text": "Both experiments have uncovered interesting properties of conducting liquids.",
+  "translation": "Оба эксперимента выявили интересные свойства проводящих жидкостей.",
+  "note": "have uncovered — Present Perfect Active; conducting — определение, не Continuous.",
+  "form": "Present Perfect Active",
+  "formKey": "Present Perfect Active"
+ },
+ {
+  "id": "Пособие. Тема 1.1. Активный залог (с. 5–7)#7",
+  "topic": "Пособие. Тема 1.1. Активный залог (с. 5–7)",
+  "module": 1,
+  "text": "They will not have finished the power plant reconstruction by the end of the year.",
+  "translation": "Они не завершат реконструкцию электростанции к концу года.",
+  "note": "will not have finished — Future Perfect Active, отрицание; by — предельный срок.",
+  "form": "Future Perfect Active",
+  "formKey": "Future Perfect Active"
+ },
+ {
+  "id": "Пособие. Тема 1.1. Активный залог (с. 5–7)#8",
+  "topic": "Пособие. Тема 1.1. Активный залог (с. 5–7)",
+  "module": 1,
+  "text": "Now an electric field line is defining locations where the electric potential is the same.",
+  "translation": "Сейчас линия электрического поля определяет точки, в которых электрический потенциал одинаков.",
+  "note": "is defining — Present Continuous; is — Present Simple. Физическая неточность: одинаковый потенциал характеризует эквипотенциальную линию, не силовую.",
+  "form": "Present Continuous Active",
+  "formKey": "Present Continuous Active"
+ },
+ {
+  "id": "Пособие. Тема 1.1. Активный залог (с. 5–7)#9",
+  "topic": "Пособие. Тема 1.1. Активный залог (с. 5–7)",
+  "module": 1,
+  "text": "Electromagnetic force has caused charged particles to either attract or repel each other.",
+  "translation": "Электромагнитная сила вызвала взаимное притяжение или отталкивание заряженных частиц.",
+  "note": "has caused — Present Perfect; to attract / repel — инфинитивы, не личные формы.",
+  "form": "Present Perfect Active",
+  "formKey": "Present Perfect Active"
+ },
+ {
+  "id": "Пособие. Тема 1.1. Активный залог (с. 5–7)#10",
+  "topic": "Пособие. Тема 1.1. Активный залог (с. 5–7)",
+  "module": 1,
+  "text": "Knowledge in the field of AI (Artificial Intelligence) has been developing very rapidly.",
+  "translation": "Знания в области ИИ (искусственного интеллекта) развиваются очень быстро.",
+  "note": "has been developing — Present Perfect Continuous Active.",
+  "form": "Present Perfect Continuous Active",
+  "formKey": "Present Perfect Continuous Active"
+ },
+ {
+  "id": "Пособие. Тема 1.1. Активный залог (с. 5–7)#11",
+  "topic": "Пособие. Тема 1.1. Активный залог (с. 5–7)",
+  "module": 1,
+  "text": "Today scientific studies have shown that this substance has certain useful properties.",
+  "translation": "На сегодняшний день научные исследования показали, что это вещество обладает определёнными полезными свойствами.",
+  "note": "have shown — Present Perfect; has — Present Simple, смысловой have.",
+  "form": "Present Perfect Active",
+  "formKey": "Present Perfect Active"
+ },
+ {
+  "id": "Пособие. Тема 1.1. Активный залог (с. 5–7)#12",
+  "topic": "Пособие. Тема 1.1. Активный залог (с. 5–7)",
+  "module": 1,
+  "text": "Before he came to a similar conclusion, he had carried out a series of dangerous experiments.",
+  "translation": "Прежде чем прийти к подобному выводу, он провёл серию опасных экспериментов.",
+  "note": "came — Past Simple; had carried out — Past Perfect: более раннее действие.",
+  "form": "Past Simple Active",
+  "formKey": "Past Simple Active"
+ },
+ {
+  "id": "Пособие. Тема 1.1. Активный залог (с. 5–7)#13",
+  "topic": "Пособие. Тема 1.1. Активный залог (с. 5–7)",
+  "module": 1,
+  "text": "The electrical device was not working during our last experiment because of the power failure.",
+  "translation": "Электрический прибор не работал во время нашего последнего эксперимента из-за отключения питания.",
+  "note": "was not working — Past Continuous Active, отрицание.",
+  "form": "Past Continuous Active",
+  "formKey": "Past Continuous Active"
+ },
+ {
+  "id": "Пособие. Тема 1.1. Активный залог (с. 5–7)#14",
+  "topic": "Пособие. Тема 1.1. Активный залог (с. 5–7)",
+  "module": 1,
+  "text": "Franklin was the first person to announce that electricity has both positive and negative charge.",
+  "translation": "Франклин первым объявил, что электрические заряды бывают положительными и отрицательными.",
+  "note": "was — Past Simple; has — Present Simple: общее утверждение; to announce — инфинитив-определение.",
+  "form": "Past Simple Active",
+  "formKey": "Past Simple Active"
+ },
+ {
+  "id": "Пособие. Тема 1.1. Активный залог (с. 5–7)#15",
+  "topic": "Пособие. Тема 1.1. Активный залог (с. 5–7)",
+  "module": 1,
+  "text": "Technologies for manufacturing films and flexible packaging materials will be developing too.",
+  "translation": "Технологии изготовления плёнок и гибких упаковочных материалов также будут развиваться.",
+  "note": "will be developing — Future Continuous Active; manufacturing — герундий после for.",
+  "form": "Future Continuous Active",
+  "formKey": "Future Continuous Active"
+ },
+ {
+  "id": "Пособие. Тема 1.1. Активный залог (с. 5–7)#16",
+  "topic": "Пособие. Тема 1.1. Активный залог (с. 5–7)",
+  "module": 1,
+  "text": "Now our engineers are using advanced speed control methods for the regulation of wind generators.",
+  "translation": "Сейчас наши инженеры применяют передовые методы управления скоростью для регулирования работы ветрогенераторов.",
+  "note": "are using — Present Continuous Active.",
+  "form": "Present Continuous Active",
+  "formKey": "Present Continuous Active"
+ },
+ {
+  "id": "Пособие. Тема 1.1. Активный залог (с. 5–7)#17",
+  "topic": "Пособие. Тема 1.1. Активный залог (с. 5–7)",
+  "module": 1,
+  "text": "Voltage exists between two points when one point has an excess of electrons in relation to the other point.",
+  "translation": "Напряжение существует между двумя точками, когда в одной из них имеется избыток электронов по отношению к другой.",
+  "note": "exists, has — Present Simple Active; has не вспомогательный.",
+  "form": "Present Simple Active",
+  "formKey": "Present Simple Active"
+ },
+ {
+  "id": "Пособие. Тема 1.1. Активный залог (с. 5–7)#18",
+  "topic": "Пособие. Тема 1.1. Активный залог (с. 5–7)",
+  "module": 1,
+  "text": "Electricity will only flow when there is a difference of electrical pressure, technically known as a potential difference.",
+  "translation": "Электрический ток будет протекать только при наличии разности электрических потенциалов, технически называемой разностью потенциалов.",
+  "note": "will flow — Future Simple; is — Present Simple после when; known — Participle II, определение.",
+  "form": "Future Simple Active",
+  "formKey": "Future Simple Active"
+ },
+ {
+  "id": "Пособие. Тема 1.1. Активный залог (с. 5–7)#19",
+  "topic": "Пособие. Тема 1.1. Активный залог (с. 5–7)",
+  "module": 1,
+  "text": "The working principle of a photovoltaic (PV) cell involves the conversion of sunlight into electricity through the photovoltaic effect.",
+  "translation": "Принцип работы фотоэлектрического элемента заключается в преобразовании солнечного света в электричество за счёт фотоэлектрического эффекта.",
+  "note": "involves — Present Simple Active.",
+  "form": "Present Simple Active",
+  "formKey": "Present Simple Active"
+ },
+ {
+  "id": "Пособие. Тема 1.1. Активный залог (с. 5–7)#20",
+  "topic": "Пособие. Тема 1.1. Активный залог (с. 5–7)",
+  "module": 1,
+  "text": "In order to create an electronic device, you need semiconductor material which allows the movement of both negative and positive charges.",
+  "translation": "Для создания электронного устройства необходим полупроводниковый материал, допускающий движение как отрицательных, так и положительных зарядов.",
+  "note": "need, allows — Present Simple; to create — инфинитив цели; both ... and — как ... так и.",
+  "form": "Present Simple Active",
+  "formKey": "Present Simple Active"
+ },
+ {
+  "id": "Пособие. Тема 1.1. Активный залог (с. 5–7)#21",
+  "topic": "Пособие. Тема 1.1. Активный залог (с. 5–7)",
+  "module": 1,
+  "text": "On any electrically charged particle placed in an electric field a force under which the particle will move in the direction of the power lines will act.",
+  "translation": "На любую электрически заряженную частицу, помещённую в электрическое поле, будет действовать сила, под действием которой частица будет двигаться в направлении силовых линий.",
+  "note": "will act, will move — Future Simple; placed — Participle II. Физическое уточнение: направление силы зависит от знака заряда; движение зависит также от начальной скорости.",
+  "form": "Future Simple Active",
+  "formKey": "Future Simple Active"
+ },
+ {
+  "id": "Пособие. Тема 1.1. Активный залог (с. 5–7)#22",
+  "topic": "Пособие. Тема 1.1. Активный залог (с. 5–7)",
+  "module": 1,
+  "text": "When a body moves away from the surface of the earth, the force of attraction decreases as the distance between the Earth and the body increases.",
+  "translation": "Когда тело удаляется от поверхности Земли, сила притяжения уменьшается по мере увеличения расстояния между Землёй и телом.",
+  "note": "moves, decreases, increases — Present Simple Active: общая закономерность.",
+  "form": "Present Simple Active",
+  "formKey": "Present Simple Active"
+ },
+ {
+  "id": "Пособие. Тема 1.1. Активный залог (с. 5–7)#23",
+  "topic": "Пособие. Тема 1.1. Активный залог (с. 5–7)",
+  "module": 1,
+  "text": "The plant has installed more technologically advanced generators and high-tension power cables, which resulted in a reduction in generator fuel consumption.",
+  "translation": "На предприятии установили более технологически совершенные генераторы и высоковольтные силовые кабели, что привело к снижению расхода топлива генераторами.",
+  "note": "has installed — Present Perfect; resulted — Past Simple; сочетание времён сохранено по исходнику.",
+  "form": "Present Perfect Active",
+  "formKey": "Present Perfect Active"
+ },
+ {
+  "id": "Пособие. Тема 1.1. Активный залог (с. 5–7)#24",
+  "topic": "Пособие. Тема 1.1. Активный залог (с. 5–7)",
+  "module": 1,
+  "text": "For some time, engineers have been trying to develop anti-reflection films to increase efficiencies for solar panels, to lower battery consumption for smartphone displays.",
+  "translation": "Уже некоторое время инженеры пытаются разработать антибликовые плёнки, чтобы повысить КПД солнечных панелей и снизить расход энергии аккумуляторов при работе дисплеев смартфонов.",
+  "note": "have been trying — Present Perfect Continuous; to develop — дополнение; to increase / lower — инфинитивы цели.",
+  "form": "Present Perfect Continuous Active",
+  "formKey": "Present Perfect Continuous Active"
+ },
+ {
+  "id": "Пособие. Тема 1.1. Активный залог (с. 5–7)#25",
+  "topic": "Пособие. Тема 1.1. Активный залог (с. 5–7)",
+  "module": 1,
+  "text": "Direct current (DC) transmission lines generate both static electric and magnetic fields and are economical means of power distribution where long distances are involved.",
+  "translation": "Линии передачи постоянного тока создают как статические электрические, так и магнитные поля и являются экономичным средством передачи электроэнергии на большие расстояния.",
+  "note": "generate, are — Present Simple; are involved — Present Simple Passive. Не всё предложение имеет только активный залог.",
+  "form": "Present Simple Active",
+  "formKey": "Present Simple Active"
+ },
+ {
+  "id": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)#1",
+  "topic": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)",
+  "module": 1,
+  "text": "Any flying vehicle is acted upon by aerodynamic forces.",
+  "translation": "На любой летательный аппарат действуют аэродинамические силы.",
+  "note": "is acted upon — Present Simple Passive; act upon — действовать на; by вводит силу, вызывающую действие.",
+  "form": "Present Simple Passive",
+  "formKey": "Present Simple Passive"
+ },
+ {
+  "id": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)#2",
+  "topic": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)",
+  "module": 1,
+  "text": "When the delegation arrived, the team of designers was sent for.",
+  "translation": "Когда делегация прибыла, за группой конструкторов послали.",
+  "note": "arrived — Past Simple Active; was sent for — Past Simple Passive; send for — послать за.",
+  "form": "Past Simple Active",
+  "formKey": "Past Simple Active"
+ },
+ {
+  "id": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)#3",
+  "topic": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)",
+  "module": 1,
+  "text": "A wire’s resistance is determined by the material it is constructed of.",
+  "translation": "Сопротивление провода определяется материалом, из которого он изготовлен.",
+  "note": "is determined, is constructed of — Present Simple Passive; of относится к материалу.",
+  "form": "Present Simple Passive",
+  "formKey": "Present Simple Passive"
+ },
+ {
+  "id": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)#4",
+  "topic": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)",
+  "module": 1,
+  "text": "The number of cycles per second is called the frequency of the current.",
+  "translation": "Число периодов в секунду называется частотой тока.",
+  "note": "is called — Present Simple Passive.",
+  "form": "Present Simple Passive",
+  "formKey": "Present Simple Passive"
+ },
+ {
+  "id": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)#5",
+  "topic": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)",
+  "module": 1,
+  "text": "The original design of the device has been referred to in some journals.",
+  "translation": "В некоторых журналах ссылались на первоначальную конструкцию прибора.",
+  "note": "has been referred to — Present Perfect Passive; refer to — ссылаться на.",
+  "form": "Present Perfect Passive",
+  "formKey": "Present Perfect Passive"
+ },
+ {
+  "id": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)#6",
+  "topic": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)",
+  "module": 1,
+  "text": "The negative pole is being characterized by a permanent excess of electrons.",
+  "translation": "Отрицательный полюс характеризуется постоянным избытком электронов.",
+  "note": "is being characterized — Present Continuous Passive по форме. Для постоянного свойства естественнее is characterized.",
+  "form": "Present Continuous Passive",
+  "formKey": "Present Continuous Passive"
+ },
+ {
+  "id": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)#7",
+  "topic": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)",
+  "module": 1,
+  "text": "The current flow is detected and measured by any of the effects that it produces.",
+  "translation": "Протекание тока обнаруживают и измеряют по любому из вызываемых им эффектов.",
+  "note": "is detected and measured — Present Simple Passive; produces — Present Simple Active.",
+  "form": "Present Simple Passive",
+  "formKey": "Present Simple Passive"
+ },
+ {
+  "id": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)#8",
+  "topic": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)",
+  "module": 1,
+  "text": "The experimental model will be followed by mass production of the mechanisms.",
+  "translation": "За созданием экспериментальной модели последует массовое производство механизмов.",
+  "note": "will be followed — Future Simple Passive; be followed by — за чем-либо следует что-либо.",
+  "form": "Future Simple Passive",
+  "formKey": "Future Simple Passive"
+ },
+ {
+  "id": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)#9",
+  "topic": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)",
+  "module": 1,
+  "text": "Chemical substances possessing a positive charge have been added to water in this experiment.",
+  "translation": "В этом эксперименте в воду добавили химические вещества, обладающие положительным зарядом.",
+  "note": "have been added — Present Perfect Passive; possessing — Participle I, определение.",
+  "form": "Present Perfect Passive",
+  "formKey": "Present Perfect Passive"
+ },
+ {
+  "id": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)#10",
+  "topic": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)",
+  "module": 1,
+  "text": "Just as they are influenced by falling light, semiconductors are also influenced by all radiation.",
+  "translation": "Подобно тому как на полупроводники воздействует падающий свет, на них воздействуют и все виды излучения.",
+  "note": "are influenced (дважды) — Present Simple Passive; falling — Participle I.",
+  "form": "Present Simple Passive",
+  "formKey": "Present Simple Passive"
+ },
+ {
+  "id": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)#11",
+  "topic": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)",
+  "module": 1,
+  "text": "In the dry cell, the cathode is surrounded by a powdered manganese dioxide and carbon combination.",
+  "translation": "В сухом гальваническом элементе катод окружён порошкообразной смесью диоксида марганца и углерода.",
+  "note": "is surrounded — Present Simple Passive / описание состояния; powdered — определение.",
+  "form": "Present Simple Passive",
+  "formKey": "Present Simple Passive"
+ },
+ {
+  "id": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)#12",
+  "topic": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)",
+  "module": 1,
+  "text": "The works of Tsiolkovsky were followed by a number of very important works in the field of astronautics.",
+  "translation": "За трудами Циолковского последовал ряд очень важных работ в области космонавтики.",
+  "note": "were followed — Past Simple Passive; by вводит то, что последовало.",
+  "form": "Past Simple Passive",
+  "formKey": "Past Simple Passive"
+ },
+ {
+  "id": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)#13",
+  "topic": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)",
+  "module": 1,
+  "text": "It is evident that much is being done in the world today for the development of non-traditional sources of energy.",
+  "translation": "Очевидно, что сегодня в мире многое делается для развития нетрадиционных источников энергии.",
+  "note": "is being done — Present Continuous Passive; is evident — именное сказуемое.",
+  "form": "Present Continuous Passive",
+  "formKey": "Present Continuous Passive"
+ },
+ {
+  "id": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)#14",
+  "topic": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)",
+  "module": 1,
+  "text": "At first, small electric stations were built and all the customers were situated within a short distance of the power station.",
+  "translation": "Сначала строились небольшие электростанции, и все потребители находились недалеко от электростанции.",
+  "note": "were built — Past Simple Passive; were situated — форма be + причастие со значением расположения.",
+  "form": "Past Simple Passive",
+  "formKey": "Past Simple Passive"
+ },
+ {
+  "id": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)#15",
+  "topic": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)",
+  "module": 1,
+  "text": "A dynamo is called a generator when mechanical energy supplied in the form of rotation is converted into electrical energy.",
+  "translation": "Динамо-машину называют генератором, когда механическая энергия, подводимая в виде вращения, преобразуется в электрическую.",
+  "note": "is called, is converted — Present Simple Passive; supplied — Participle II, определение.",
+  "form": "Present Simple Passive",
+  "formKey": "Present Simple Passive"
+ },
+ {
+  "id": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)#16",
+  "topic": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)",
+  "module": 1,
+  "text": "The Earth is usually taken as an arbitrary zero of potential and the potentials of other bodies are given with reference to it.",
+  "translation": "Землю обычно принимают за условный нулевой уровень потенциала, а потенциалы других тел задают относительно неё.",
+  "note": "is taken, are given — Present Simple Passive.",
+  "form": "Present Simple Passive",
+  "formKey": "Present Simple Passive"
+ },
+ {
+  "id": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)#17",
+  "topic": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)",
+  "module": 1,
+  "text": "The difference between the terms “conductors” and “insulators” is expressed by what is called electrical conductivity of the body.",
+  "translation": "Различие между понятиями «проводники» и «изоляторы» выражается величиной, называемой электропроводностью тела.",
+  "note": "is expressed, is called — Present Simple Passive.",
+  "form": "Present Simple Passive",
+  "formKey": "Present Simple Passive"
+ },
+ {
+  "id": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)#18",
+  "topic": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)",
+  "module": 1,
+  "text": "In practice the starting of single-phase induction motors is accomplished by three general methods applicable to small-sized motors only.",
+  "translation": "На практике пуск однофазных асинхронных двигателей осуществляется тремя основными способами, применимыми только к малогабаритным двигателям.",
+  "note": "is accomplished — Present Simple Passive; the starting — отглагольное существительное.",
+  "form": "Present Simple Passive",
+  "formKey": "Present Simple Passive"
+ },
+ {
+  "id": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)#19",
+  "topic": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)",
+  "module": 1,
+  "text": "In addition to the electromotive force and the potential difference, electrical flow is influenced by another important factor, namely, resistance.",
+  "translation": "Помимо электродвижущей силы и разности потенциалов, на электрический ток влияет ещё один важный фактор — сопротивление.",
+  "note": "is influenced — Present Simple Passive; перевод начинается с «на».",
+  "form": "Present Simple Passive",
+  "formKey": "Present Simple Passive"
+ },
+ {
+  "id": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)#20",
+  "topic": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)",
+  "module": 1,
+  "text": "Lead-acid batteries and lithium-ion batteries are a few common examples of secondary batteries and are applied in robots, solar lighting, luxury toys, etc.",
+  "translation": "Свинцово-кислотные и литийионные аккумуляторы — распространённые примеры перезаряжаемых батарей; их применяют в роботах, солнечных осветительных установках, дорогих игрушках и т. д.",
+  "note": "are applied — Present Simple Passive; are examples — составное именное сказуемое, не Passive.",
+  "form": "Present Simple Passive",
+  "formKey": "Present Simple Passive"
+ },
+ {
+  "id": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)#21",
+  "topic": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)",
+  "module": 1,
+  "text": "One coulomb is the amount of electric charge that is pushed or pulled with a force of 9×10⁹ newtons when another equal charge is placed 1 meter away from it.",
+  "translation": "Один кулон — величина электрического заряда, который отталкивается или притягивается с силой 9×10⁹ ньютонов, когда другой равный заряд помещён на расстоянии 1 метра от него.",
+  "note": "is pushed / pulled, is placed — Present Simple Passive. Это иллюстрация закона Кулона, не современное определение единицы; требуется оговорка о вакууме.",
+  "form": "Present Simple Passive",
+  "formKey": "Present Simple Passive"
+ },
+ {
+  "id": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)#22",
+  "topic": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)",
+  "module": 1,
+  "text": "By 2030 every electronic product will have either utilize AI (Artificial Intelligence) itself or will have been developed and manufactured with its help.",
+  "translation": "К 2030 году каждое электронное изделие либо само будет использовать ИИ, либо будет разработано и изготовлено с его помощью.",
+  "note": "В исходнике ошибка will have ... utilize. Возможное исправление: will either utilize AI itself or will have been developed and manufactured with its help. will utilize — Future Simple Active; will have been developed / manufactured — Future Perfect Passive. Прогноз исходника, не установленный факт.",
+  "form": "Future Simple Active",
+  "formKey": "Future Simple Active"
+ },
+ {
+  "id": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)#23",
+  "topic": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)",
+  "module": 1,
+  "text": "Capacitors are used to filter out unwanted noise or voltage spikes, to store energy in power supplies, or to tune resonant circuits in radios and other electronic devices.",
+  "translation": "Конденсаторы используются для фильтрации нежелательных помех и скачков напряжения, накопления энергии в источниках питания и настройки резонансных контуров в радиоприёмниках и других электронных устройствах.",
+  "note": "are used — Present Simple Passive; to filter / store / tune — инфинитивы цели.",
+  "form": "Present Simple Passive",
+  "formKey": "Present Simple Passive"
+ },
+ {
+  "id": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)#24",
+  "topic": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)",
+  "module": 1,
+  "text": "The ability of a capacitor to store electrical energy is determined by its capacitance, which is a measure of the amount of charge that can be stored per unit of the voltage applied.",
+  "translation": "Способность конденсатора накапливать электрическую энергию определяется его ёмкостью — мерой заряда, который может быть накоплен на единицу приложенного напряжения.",
+  "note": "is determined — Present Simple Passive; can be stored — модальное can + пассивный инфинитив; applied — Participle II. Энергия зависит и от напряжения, а не только от ёмкости.",
+  "form": "Present Simple Passive",
+  "formKey": "Present Simple Passive"
+ },
+ {
+  "id": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)#25",
+  "topic": "Пособие. Тема 1.2. Пассивный залог (с. 9–10)",
+  "module": 1,
+  "text": "Since air is a poor conductor of electricity, a very high voltage will be required to overcome the resistance of the gap as well as the resistance of the system itself and all its components.",
+  "translation": "Поскольку воздух плохо проводит электричество, потребуется очень высокое напряжение, чтобы преодолеть сопротивление промежутка, самой системы и всех её компонентов.",
+  "note": "will be required — Future Simple Passive; is — Present Simple; to overcome — инфинитив цели.",
+  "form": "Future Simple Passive",
+  "formKey": "Future Simple Passive"
+ },
+ {
+  "id": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)#1",
+  "topic": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)",
+  "module": 1,
+  "text": "On receiving wrong results, one must repeat the experiment.",
+  "translation": "При получении неверных результатов необходимо повторить эксперимент.",
+  "note": "must repeat — необходимость + Simple Active Infinitive; on receiving — герундий, обстоятельство времени.",
+  "form": "Simple Active Infinitive",
+  "formKey": "Simple Active Infinitive"
+ },
+ {
+  "id": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)#2",
+  "topic": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)",
+  "module": 1,
+  "text": "These data must have been processed by the digital computer.",
+  "translation": "Эти данные, должно быть, были обработаны цифровым компьютером.",
+  "note": "must + have been processed — уверенное предположение о прошлом; Perfect Passive Infinitive.",
+  "form": "Perfect Passive Infinitive",
+  "formKey": "Perfect Passive Infinitive"
+ },
+ {
+  "id": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)#3",
+  "topic": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)",
+  "module": 1,
+  "text": "They should have calculated the distance travelled more accurately.",
+  "translation": "Им следовало точнее рассчитать пройденное расстояние.",
+  "note": "should + have calculated — упрёк / неисполненное должное действие в прошлом; Perfect Active Infinitive; travelled — определение.",
+  "form": "Perfect Active Infinitive",
+  "formKey": "Perfect Active Infinitive"
+ },
+ {
+  "id": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)#4",
+  "topic": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)",
+  "module": 1,
+  "text": "The results of the test were to be recorded whether successful or not.",
+  "translation": "Результаты испытания должны были быть записаны независимо от того, было оно успешным или нет.",
+  "note": "were to — предписание в прошлом; be recorded — Simple Passive Infinitive.",
+  "form": "Simple Passive Infinitive",
+  "formKey": "Simple Passive Infinitive"
+ },
+ {
+  "id": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)#5",
+  "topic": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)",
+  "module": 1,
+  "text": "The engineer will have to improve the accuracy of this machine-tool.",
+  "translation": "Инженеру придётся повысить точность этого станка.",
+  "note": "will have to improve — необходимость в будущем; не Future Perfect: have to — эквивалент must.",
+  "form": "Future Perfect Active",
+  "formKey": "Future Perfect Active"
+ },
+ {
+  "id": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)#6",
+  "topic": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)",
+  "module": 1,
+  "text": "This design was to be worked out by somebody from your laboratory.",
+  "translation": "Этот проект должен был разработать кто-то из вашей лаборатории.",
+  "note": "was to — запланированная обязанность в прошлом; be worked out — пассивный инфинитив."
+ },
+ {
+  "id": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)#7",
+  "topic": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)",
+  "module": 1,
+  "text": "A gas laser is to perform numerous jobs in various spheres of our life.",
+  "translation": "Газовый лазер должен выполнять множество задач в различных сферах нашей жизни.",
+  "note": "is to perform — предусмотренное назначение / план; Simple Active Infinitive.",
+  "form": "Simple Active Infinitive",
+  "formKey": "Simple Active Infinitive"
+ },
+ {
+  "id": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)#8",
+  "topic": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)",
+  "module": 1,
+  "text": "This power station was to supply the town with all the necessary energy.",
+  "translation": "Эта электростанция должна была снабжать город всей необходимой энергией.",
+  "note": "was to supply — запланированное действие в прошлом; само по себе не гарантирует выполнения."
+ },
+ {
+  "id": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)#9",
+  "topic": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)",
+  "module": 1,
+  "text": "The pressure in the chamber must remain constant throughout the experiment.",
+  "translation": "Давление в камере должно оставаться постоянным на протяжении всего эксперимента.",
+  "note": "must remain — требование / необходимость; Simple Active Infinitive.",
+  "form": "Simple Active Infinitive",
+  "formKey": "Simple Active Infinitive"
+ },
+ {
+  "id": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)#10",
+  "topic": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)",
+  "module": 1,
+  "text": "Before switching on current for a test, the circuit should be thoroughly checked.",
+  "translation": "Перед включением тока для испытания цепь следует тщательно проверить.",
+  "note": "should + be checked — инструкция; Simple Passive Infinitive; switching — герундий после before.",
+  "form": "Simple Passive Infinitive",
+  "formKey": "Simple Passive Infinitive"
+ },
+ {
+  "id": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)#11",
+  "topic": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)",
+  "module": 1,
+  "text": "The control system had to be provided with the most perfect automatic devices.",
+  "translation": "Систему управления пришлось оснастить самыми совершенными автоматическими устройствами.",
+  "note": "had to — необходимость в прошлом; be provided — Simple Passive Infinitive.",
+  "form": "Simple Passive Infinitive",
+  "formKey": "Simple Passive Infinitive"
+ },
+ {
+  "id": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)#12",
+  "topic": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)",
+  "module": 1,
+  "text": "A helium-neon laser must find wide application in medicine, biology and science.",
+  "translation": "Гелий-неоновый лазер должен найти широкое применение в медицине, биологии и науке.",
+  "note": "must find — ожидаемая необходимость / убеждённое утверждение; не прошедшее время."
+ },
+ {
+  "id": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)#13",
+  "topic": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)",
+  "module": 1,
+  "text": "Man-made satellites and spaceships are to investigate various types of radiations in space.",
+  "translation": "Искусственные спутники и космические корабли должны исследовать различные виды излучения в космосе.",
+  "note": "are to investigate — предусмотренная задача; Simple Active Infinitive.",
+  "form": "Simple Active Infinitive",
+  "formKey": "Simple Active Infinitive"
+ },
+ {
+  "id": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)#14",
+  "topic": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)",
+  "module": 1,
+  "text": "Scientists and engineers had to make lots of experiments to develop a laser for medicine.",
+  "translation": "Учёным и инженерам пришлось провести множество экспериментов, чтобы разработать лазер для медицины.",
+  "note": "had to make — вынужденная необходимость в прошлом; to develop — инфинитив цели."
+ },
+ {
+  "id": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)#15",
+  "topic": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)",
+  "module": 1,
+  "text": "The operator thinks that the moving parts of the machine must have been lubricated well.",
+  "translation": "Оператор считает, что движущиеся части машины, должно быть, были хорошо смазаны.",
+  "note": "thinks — Present Simple; must + have been lubricated — уверенный вывод о прошлом, Perfect Passive Infinitive.",
+  "form": "Perfect Passive Infinitive",
+  "formKey": "Perfect Passive Infinitive"
+ },
+ {
+  "id": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)#16",
+  "topic": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)",
+  "module": 1,
+  "text": "No doubt that the laser has numerous advantages of other applications which we are still to discover.",
+  "translation": "Несомненно, у лазера есть многочисленные преимущества и другие возможности применения, которые нам ещё предстоит открыть.",
+  "note": "are still to discover — ещё предстоит сделать; has — Present Simple. advantages of other applications — неудачная формулировка исходника; перевод передаёт предполагаемый смысл.",
+  "form": "Present Simple Active",
+  "formKey": "Present Simple Active"
+ },
+ {
+  "id": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)#17",
+  "topic": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)",
+  "module": 1,
+  "text": "The circuit in which the current is to be measured and the ammeter are both permanently linked in series.",
+  "translation": "Цепь, в которой нужно измерить ток, и амперметр постоянно соединены последовательно.",
+  "note": "is to be measured — be to + Simple Passive Infinitive; are linked — Present Simple Passive / состояние.",
+  "form": "Simple Passive Infinitive",
+  "formKey": "Simple Passive Infinitive"
+ },
+ {
+  "id": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)#18",
+  "topic": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)",
+  "module": 1,
+  "text": "The technician should have repaired the computing equipment two days ago, but it yields wrong information again.",
+  "translation": "Технику следовало отремонтировать вычислительное оборудование два дня назад, но оно снова выдаёт неверную информацию.",
+  "note": "should have repaired — упрёк о прошлом, Perfect Active Infinitive; yields — Present Simple. Не доказывает, что ремонта вовсе не было: он мог быть некачественным.",
+  "form": "Perfect Active Infinitive",
+  "formKey": "Perfect Active Infinitive"
+ },
+ {
+  "id": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)#19",
+  "topic": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)",
+  "module": 1,
+  "text": "It should be noticed that every atom of matter is charged with minute negative particles which are called electrons.",
+  "translation": "Следует отметить, что каждый атом вещества содержит мельчайшие отрицательные частицы, называемые электронами.",
+  "note": "should be noticed — should + Simple Passive Infinitive; are called — Present Simple Passive. is charged with здесь передано как «содержит», а не как утверждение о суммарном заряде атома.",
+  "form": "Simple Passive Infinitive",
+  "formKey": "Simple Passive Infinitive"
+ },
+ {
+  "id": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)#20",
+  "topic": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)",
+  "module": 1,
+  "text": "The experiment must have been done in a wrong way because of the data obtained being in contradiction with Lenz’s law.",
+  "translation": "Эксперимент, должно быть, был проведён неправильно, поскольку полученные данные противоречат закону Ленца.",
+  "note": "must have been done — уверенный вывод о прошлом, Perfect Passive Infinitive; obtained — причастие; data ... being — герундиальная конструкция после because of.",
+  "form": "Perfect Passive Infinitive",
+  "formKey": "Perfect Passive Infinitive"
+ },
+ {
+  "id": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)#21",
+  "topic": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)",
+  "module": 1,
+  "text": "The units in which these quantities are expressed have to be defined in terms of their observable effects obtained in experimental work.",
+  "translation": "Единицы, в которых выражаются эти величины, необходимо определять через наблюдаемые эффекты, полученные в экспериментальной работе.",
+  "note": "have to be defined — необходимость + пассивный инфинитив; are expressed — Present Simple Passive; obtained — определение.",
+  "form": "Present Simple Passive",
+  "formKey": "Present Simple Passive"
+ },
+ {
+  "id": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)#22",
+  "topic": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)",
+  "module": 1,
+  "text": "The potential difference must be maintained by some electric source such as electrostatic generator or a battery or a direct current generator.",
+  "translation": "Разность потенциалов должна поддерживаться каким-либо электрическим источником, например электростатическим генератором, батареей или генератором постоянного тока.",
+  "note": "must be maintained — необходимость; Simple Passive Infinitive.",
+  "form": "Simple Passive Infinitive",
+  "formKey": "Simple Passive Infinitive"
+ },
+ {
+  "id": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)#23",
+  "topic": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)",
+  "module": 1,
+  "text": "A motor with a single-phase winding is not self-starting but must be provided with an auxiliary device of some kind to enable the motor to develop a starting torque.",
+  "translation": "Двигатель с однофазной обмоткой не является самозапускающимся, поэтому его необходимо оснастить каким-либо вспомогательным устройством для создания пускового момента.",
+  "note": "must be provided — необходимость + пассивный инфинитив; is not self-starting — именное сказуемое."
+ },
+ {
+  "id": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)#24",
+  "topic": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)",
+  "module": 1,
+  "text": "The photons that strike the metal’s surface must have enough energy to overcome the attractive forces that bind the electrons to the nuclei in order for the photoelectric effect to occur.",
+  "translation": "Для возникновения фотоэлектрического эффекта фотоны, падающие на поверхность металла, должны обладать достаточной энергией, чтобы преодолеть силы притяжения, связывающие электроны с ядрами.",
+  "note": "must have — must + смысловой have: «должны обладать», не Perfect; strike, bind — Present Simple; to overcome — инфинитив.",
+  "form": "Present Simple Active",
+  "formKey": "Present Simple Active"
+ },
+ {
+  "id": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)#25",
+  "topic": "Пособие. Тема 1.3. Must, should и эквиваленты (с. 12–13)",
+  "module": 1,
+  "text": "First, we should consider the arrangements of atoms in metals, i.e. in substances having high thermal and electrical conductivities, then we should discuss semiconductors.",
+  "translation": "Сначала следует рассмотреть расположение атомов в металлах, то есть веществах с высокой тепло- и электропроводностью, а затем обсудить полупроводники.",
+  "note": "should consider, should discuss — порядок рассмотрения / рекомендация; having — Participle I, не Perfect."
+ },
+ {
+  "id": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)#1",
+  "topic": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)",
+  "module": 1,
+  "text": "The reaction could not proceed under such conditions.",
+  "translation": "Реакция не могла протекать в таких условиях.",
+  "note": "could not proceed — невозможность в прошлом; Simple Active Infinitive.",
+  "form": "Simple Active Infinitive",
+  "formKey": "Simple Active Infinitive"
+ },
+ {
+  "id": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)#2",
+  "topic": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)",
+  "module": 1,
+  "text": "Nobody was able to understand this mysterious phenomenon.",
+  "translation": "Никто не смог понять это загадочное явление.",
+  "note": "was able to understand с nobody — отсутствие способности / результата в прошлом."
+ },
+ {
+  "id": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)#3",
+  "topic": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)",
+  "module": 1,
+  "text": "He won’t be able to complete his research in time as he works very slowly.",
+  "translation": "Он не сможет завершить исследование вовремя, поскольку работает очень медленно.",
+  "note": "won’t be able to complete — невозможность в будущем; works — Present Simple.",
+  "form": "Present Simple Active",
+  "formKey": "Present Simple Active"
+ },
+ {
+  "id": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)#4",
+  "topic": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)",
+  "module": 1,
+  "text": "The operator could not state the exact moment that phenomenon occurred.",
+  "translation": "Оператор не смог указать точный момент возникновения этого явления.",
+  "note": "could not state — невозможность в прошлом; occurred — Past Simple. В исходнике пропущено связующее слово; естественно: the exact moment when the phenomenon occurred.",
+  "form": "Past Simple Active",
+  "formKey": "Past Simple Active"
+ },
+ {
+  "id": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)#5",
+  "topic": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)",
+  "module": 1,
+  "text": "Hardness may be defined as the ability of a substance to resist penetration.",
+  "translation": "Твёрдость можно определить как способность вещества сопротивляться проникновению.",
+  "note": "may be defined — возможность формулировки; Simple Passive Infinitive.",
+  "form": "Simple Passive Infinitive",
+  "formKey": "Simple Passive Infinitive"
+ },
+ {
+  "id": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)#6",
+  "topic": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)",
+  "module": 1,
+  "text": "There is a little danger that the molecules might be broken at these weak bonds.",
+  "translation": "Существует небольшая опасность, что молекулы могут разрушиться по этим слабым связям.",
+  "note": "might be broken — предположение, Simple Passive Infinitive; a little — небольшая, но существующая опасность.",
+  "form": "Simple Passive Infinitive",
+  "formKey": "Simple Passive Infinitive"
+ },
+ {
+  "id": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)#7",
+  "topic": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)",
+  "module": 1,
+  "text": "He had to work hard before he was able to submit his paper to a scientific journal.",
+  "translation": "Ему пришлось много работать, прежде чем он смог представить свою статью в научный журнал.",
+  "note": "had to work — необходимость в прошлом; was able to submit — достигнутая возможность / результат."
+ },
+ {
+  "id": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)#8",
+  "topic": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)",
+  "module": 1,
+  "text": "In case there is no current in a conductor, there can be no electric field within it.",
+  "translation": "Если в проводнике нет тока, то внутри него не может быть электрического поля.",
+  "note": "can be no — утверждение невозможности; Simple Infinitive of be. Физическое утверждение чрезмерно общее: не является универсальным правилом для всех ситуаций.",
+  "form": "Simple Active Infinitive",
+  "formKey": "Simple Active Infinitive"
+ },
+ {
+  "id": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)#9",
+  "topic": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)",
+  "module": 1,
+  "text": "The nature of the material determines the ease with which electrons are allowed to pass.",
+  "translation": "Природа материала определяет, насколько легко через него проходят электроны.",
+  "note": "are allowed to pass — допускаемая материалом возможность, не разрешение человека; determines — Present Simple.",
+  "form": "Present Simple Active",
+  "formKey": "Present Simple Active"
+ },
+ {
+  "id": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)#10",
+  "topic": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)",
+  "module": 1,
+  "text": "Atomic energy finds such wide applications that our age might be called the age of atom.",
+  "translation": "Атомная энергия находит настолько широкое применение, что нашу эпоху можно было бы назвать атомным веком.",
+  "note": "might be called — осторожная оценка, Simple Passive Infinitive; finds — Present Simple.",
+  "form": "Simple Passive Infinitive",
+  "formKey": "Simple Passive Infinitive"
+ },
+ {
+  "id": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)#11",
+  "topic": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)",
+  "module": 1,
+  "text": "The voltage may have been too high, which resulted in a breakdown of the insulation.",
+  "translation": "Возможно, напряжение было слишком высоким, что привело к пробою изоляции.",
+  "note": "may have been — предположение о прошлом; Perfect Infinitive of be, не пассив; resulted — Past Simple.",
+  "form": "Perfect Active Infinitive",
+  "formKey": "Perfect Active Infinitive"
+ },
+ {
+  "id": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)#12",
+  "topic": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)",
+  "module": 1,
+  "text": "The thermonuclear process of fusion can take place only at extremely high temperatures.",
+  "translation": "Термоядерный синтез может происходить только при чрезвычайно высоких температурах.",
+  "note": "can take place — физическая возможность; Simple Active Infinitive.",
+  "form": "Simple Active Infinitive",
+  "formKey": "Simple Active Infinitive"
+ },
+ {
+  "id": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)#13",
+  "topic": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)",
+  "module": 1,
+  "text": "With the creation of industrial thermonuclear reactors, energy resources may become inexhaustible.",
+  "translation": "С созданием промышленных термоядерных реакторов энергетические ресурсы могут стать неисчерпаемыми.",
+  "note": "may become — предположение о будущем, а не установленный результат."
+ },
+ {
+  "id": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)#14",
+  "topic": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)",
+  "module": 1,
+  "text": "Problems that might have taken years to solve are solved now within a few months or even weeks.",
+  "translation": "Задачи, на решение которых могли бы уйти годы, теперь решаются за несколько месяцев или даже недель.",
+  "note": "might have taken — потенциальная / гипотетическая длительность, Perfect Active Infinitive; are solved — Present Simple Passive.",
+  "form": "Perfect Active Infinitive",
+  "formKey": "Perfect Active Infinitive"
+ },
+ {
+  "id": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)#15",
+  "topic": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)",
+  "module": 1,
+  "text": "International cooperation in the field of space and science may be spoken of as a long-standing tradition.",
+  "translation": "О международном сотрудничестве в области космоса и науки можно говорить как о давней традиции.",
+  "note": "may be spoken of — возможность + Simple Passive Infinitive; speak of — говорить о.",
+  "form": "Simple Passive Infinitive",
+  "formKey": "Simple Passive Infinitive"
+ },
+ {
+  "id": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)#16",
+  "topic": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)",
+  "module": 1,
+  "text": "It is not essential that the surface of the metal should reach its melting point in order that it may be polished.",
+  "translation": "Для полировки поверхности металла необязательно доводить её до температуры плавления.",
+  "note": "should reach — конструкция с should после оценки необходимости, не совет; may be polished — целевое придаточное, пассивный инфинитив."
+ },
+ {
+  "id": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)#17",
+  "topic": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)",
+  "module": 1,
+  "text": "One may say that the relative motion of both the flux and the conductor determines the e.m.f. induced.",
+  "translation": "Можно сказать, что относительное движение магнитного потока и проводника определяет индуцируемую ЭДС.",
+  "note": "may say — возможность утверждения; determines — Present Simple; induced — Participle II.",
+  "form": "Present Simple Active",
+  "formKey": "Present Simple Active"
+ },
+ {
+  "id": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)#18",
+  "topic": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)",
+  "module": 1,
+  "text": "The engineer might have overlooked something that may turn out to be important in carrying out this experiment.",
+  "translation": "Возможно, инженер упустил что-то, что может оказаться важным при проведении этого эксперимента.",
+  "note": "might have overlooked — предположение о прошлом, Perfect Active Infinitive; may turn out — возможность; carrying out — герундий.",
+  "form": "Perfect Active Infinitive",
+  "formKey": "Perfect Active Infinitive"
+ },
+ {
+  "id": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)#19",
+  "topic": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)",
+  "module": 1,
+  "text": "Having determined the number of amperes and the number of volts, we can find the resistance of the coil by using Ohm’s law.",
+  "translation": "Определив силу тока в амперах и напряжение в вольтах, мы можем найти сопротивление катушки с помощью закона Ома.",
+  "note": "can find — возможность; Having determined — Perfect Participle Active, обстоятельство предшествования; by using — герундий."
+ },
+ {
+  "id": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)#20",
+  "topic": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)",
+  "module": 1,
+  "text": "Could the experiment on the determination of the molecular weight of the compound be of any importance for our work?",
+  "translation": "Может ли эксперимент по определению молекулярной массы соединения иметь какое-либо значение для нашей работы?",
+  "note": "Could ... be — вопрос о возможности / потенциальной значимости; could не обязательно указывает на прошлое."
+ },
+ {
+  "id": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)#21",
+  "topic": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)",
+  "module": 1,
+  "text": "The magnetic field or magnetism can be represented mathematically as a vector field that can be displayed as various sets on a grid.",
+  "translation": "Магнитное поле, или магнетизм, можно математически представить как векторное поле, которое можно отобразить в виде различных наборов на сетке.",
+  "note": "can be represented, can be displayed — возможность + Simple Passive Infinitive; sets — формулировка исходника.",
+  "form": "Simple Passive Infinitive",
+  "formKey": "Simple Passive Infinitive"
+ },
+ {
+  "id": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)#22",
+  "topic": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)",
+  "module": 1,
+  "text": "Multilayers of different substances may be deposited above one another and their inter diffusion might be followed with the help of X-rays.",
+  "translation": "Слои различных веществ можно наносить друг на друга, а за их взаимной диффузией можно следить с помощью рентгеновских лучей.",
+  "note": "may be deposited, might be followed — возможность + Simple Passive Infinitive; follow — отслеживать.",
+  "form": "Simple Passive Infinitive",
+  "formKey": "Simple Passive Infinitive"
+ },
+ {
+  "id": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)#23",
+  "topic": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)",
+  "module": 1,
+  "text": "Through contact, friction, or induction, we can move objects close to one another without really touching them to transfer charge from one to the other.",
+  "translation": "Посредством контакта, трения или индукции мы можем сближать предметы, фактически не касаясь ими друг друга, чтобы перенести заряд с одного на другой.",
+  "note": "can move — возможность; without touching — герундий; to transfer — цель. Физически исходник смешивает контактные и бесконтактные способы; перевод сохраняет его логику."
+ },
+ {
+  "id": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)#24",
+  "topic": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)",
+  "module": 1,
+  "text": "A transformer is used to transfer energy, and, due to the transformer, electric power may be transferred at a high voltage and reduced at the point where it must be used to any value.",
+  "translation": "Трансформатор используется для передачи энергии; благодаря ему электроэнергию можно передавать при высоком напряжении, а в месте потребления понижать напряжение до нужного значения.",
+  "note": "is used — Present Simple Passive; may be transferred / reduced, must be used — модальные сочетания с пассивным инфинитивом. В исходнике reduced формально отнесено к power; по смыслу понижают напряжение.",
+  "form": "Present Simple Passive",
+  "formKey": "Present Simple Passive"
+ },
+ {
+  "id": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)#25",
+  "topic": "Пособие. Тема 1.4. Can, may и эквиваленты (с. 15–16)",
+  "module": 1,
+  "text": "Insulators are the materials which have highest energy gap between conduction and valence band so even by applying some amount of energy electron cannot be moved from valence to conduction band, so conduction of electricity is not possible in these materials according to band gap theory.",
+  "translation": "Изоляторы — материалы с наибольшей шириной запрещённой зоны между зоной проводимости и валентной зоной; поэтому, согласно зонной теории, при подведении некоторого количества энергии электрон нельзя перевести из валентной зоны в зону проводимости и электропроводность в таких материалах невозможна.",
+  "note": "cannot be moved — невозможность + Simple Passive Infinitive; are, have, is — Present Simple; by applying — герундий. Исходник чрезмерно категоричен: при достаточной энергии возможны возбуждение носителей и пробой.",
+  "form": "Simple Passive Infinitive",
+  "formKey": "Simple Passive Infinitive"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1#1",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1",
+  "module": 1,
+  "text": "We have already come to certain conclusions on the subject.",
+  "translation": "Мы уже пришли к определённым выводам по этому вопросу.",
+  "note": "have come — Present Perfect.",
+  "form": "Present Perfect Active",
+  "formKey": "Present Perfect Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1#2",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1",
+  "module": 1,
+  "text": "Mendeleyev was sure that new elements would be discovered and find their proper place in his table.",
+  "translation": "Менделеев был уверен, что новые элементы будут открыты и найдут надлежащее место в его таблице.",
+  "note": "was — Past Simple; would be discovered — Future Simple-in-the-Past Passive; (would) find — Active.",
+  "form": "Past Simple Active",
+  "formKey": "Past Simple Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1#3",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1",
+  "module": 1,
+  "text": "The English teacher said that the only suitable course for such a student would be a corrective course.",
+  "translation": "Преподаватель английского сказал, что единственный подходящий курс для такого студента — коррекционный.",
+  "note": "said — Past Simple; would be — Future-in-the-Past, составное именное сказуемое.",
+  "form": "Past Simple Active",
+  "formKey": "Past Simple Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1#4",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1",
+  "module": 1,
+  "text": "He did not in fact believe that such a model was possible.",
+  "translation": "На самом деле он не верил, что такая модель возможна.",
+  "note": "did not believe, was — Past Simple.",
+  "form": "Past Simple Active",
+  "formKey": "Past Simple Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1#5",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1",
+  "module": 1,
+  "text": "Have you found a quiet place where you will study?",
+  "translation": "Ты нашёл тихое место, где будешь заниматься?",
+  "note": "Have ... found — Present Perfect; will study — Future Simple.",
+  "form": "Present Perfect Active",
+  "formKey": "Present Perfect Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1#6",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1",
+  "module": 1,
+  "text": "You will have completed your preparation for the exam by the end of the term.",
+  "translation": "К концу семестра вы завершите подготовку к экзамену.",
+  "note": "will have completed — Future Perfect.",
+  "form": "Future Perfect Active",
+  "formKey": "Future Perfect Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1#7",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1",
+  "module": 1,
+  "text": "The teacher asked the student whether he would be able to translate the text.",
+  "translation": "Преподаватель спросил студента, сможет ли он перевести текст.",
+  "note": "asked — Past Simple; would be able to — будущая способность с точки зрения прошлого.",
+  "form": "Past Simple Active",
+  "formKey": "Past Simple Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1#8",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1",
+  "module": 1,
+  "text": "The more you try to make yourself concentrate, the more difficult you find it.",
+  "translation": "Чем больше стараешься заставить себя сосредоточиться, тем труднее это оказывается.",
+  "note": "try, find — Present Simple; the ... the — чем ... тем.",
+  "form": "Present Simple Active",
+  "formKey": "Present Simple Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1#9",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1",
+  "module": 1,
+  "text": "She said that she would have studied English before graduating from the university.",
+  "translation": "Она сказала, что к окончанию университета уже изучит английский язык.",
+  "note": "said — Past Simple; would have studied — Future Perfect-in-the-Past; before graduating — герундий.",
+  "form": "Past Simple Active",
+  "formKey": "Past Simple Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1#10",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1",
+  "module": 1,
+  "text": "Even though he has prepared for the discussion, he doesn't want to take part in it.",
+  "translation": "Хотя он подготовился к обсуждению, он не хочет участвовать в нём.",
+  "note": "has prepared — Present Perfect; doesn’t want — Present Simple.",
+  "form": "Present Perfect Active",
+  "formKey": "Present Perfect Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1#11",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1",
+  "module": 1,
+  "text": "At the beginning of your study ask yourself: What do I want to achieve?",
+  "translation": "В начале учёбы спросите себя: чего я хочу достичь?",
+  "note": "ask — повелительное наклонение; do ... want — Present Simple.",
+  "form": "Present Simple Active",
+  "formKey": "Present Simple Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1#12",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1",
+  "module": 1,
+  "text": "Did the test really find out whether the students had understood the main idea of the text?",
+  "translation": "Действительно ли тест позволил выяснить, поняли ли студенты основную мысль текста?",
+  "note": "did ... find out — Past Simple; had understood — Past Perfect.",
+  "form": "Past Simple Active",
+  "formKey": "Past Simple Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1#13",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1",
+  "module": 1,
+  "text": "We did not believe that she had been working long enough to take the qualification test.",
+  "translation": "Мы не верили, что она проработала достаточно долго, чтобы сдавать квалификационный экзамен.",
+  "note": "did not believe — Past Simple; had been working — Past Perfect Continuous.",
+  "form": "Past Simple Active",
+  "formKey": "Past Simple Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1#14",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1",
+  "module": 1,
+  "text": "They have been talking only about their future speciality.",
+  "translation": "Они всё это время говорят только о своей будущей специальности.",
+  "note": "have been talking — Present Perfect Continuous.",
+  "form": "Present Perfect Continuous Active",
+  "formKey": "Present Perfect Continuous Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1#15",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 1",
+  "module": 1,
+  "text": "I knew that he would have been working all day long.",
+  "translation": "Я знал, что он будет работать весь день.",
+  "note": "knew — Past Simple; would have been working — Future Perfect Continuous-in-the-Past по форме. Конечная точка отсчёта в исходнике не названа; буквальное значение: к некоторому моменту он будет работать уже весь день.",
+  "form": "Past Simple Active",
+  "formKey": "Past Simple Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 2#1",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 2",
+  "module": 1,
+  "text": "The students were translating the text the whole evening yesterday.",
+  "translation": "Студенты переводили текст вчера весь вечер.",
+  "note": "Past Continuous.",
+  "form": "Past Continuous Active",
+  "formKey": "Past Continuous Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 2#2",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 2",
+  "module": 1,
+  "text": "I was having English classes from 11.00 to 12.30 yesterday.",
+  "translation": "Вчера с 11:00 до 12:30 у меня были занятия английским.",
+  "note": "Past Continuous; have a class — действие, Continuous допустим.",
+  "form": "Past Continuous Active",
+  "formKey": "Past Continuous Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 2#3",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 2",
+  "module": 1,
+  "text": "Mike said he would be preparing his report the whole morning the next day.",
+  "translation": "Майк сказал, что всё следующее утро будет готовить доклад.",
+  "note": "Future Continuous-in-the-Past. Tomorrow в косвенной речи обычно меняется на the next day.",
+  "form": "Future Continuous-in-the-Past Active",
+  "formKey": "Future Continuous-in-the-Past Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 2#4",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 2",
+  "module": 1,
+  "text": "We were going to the library when we met him.",
+  "translation": "Мы шли в библиотеку, когда встретили его.",
+  "note": "were going — процесс; met — короткое событие."
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 2#5",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 2",
+  "module": 1,
+  "text": "He had written the essay by last Friday.",
+  "translation": "К прошлой пятнице он уже написал эссе.",
+  "note": "Past Perfect.",
+  "form": "Past Perfect Active",
+  "formKey": "Past Perfect Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 2#6",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 2",
+  "module": 1,
+  "text": "Olga has been studying English since she was 5.",
+  "translation": "Ольга изучает английский с пяти лет.",
+  "note": "Present Perfect Continuous; was — Past Simple.",
+  "form": "Present Perfect Continuous Active",
+  "formKey": "Present Perfect Continuous Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 2#7",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 2",
+  "module": 1,
+  "text": "How many exams will you have taken by the end of the year?",
+  "translation": "Сколько экзаменов вы сдадите к концу года?",
+  "note": "Future Perfect, вопрос.",
+  "form": "Future Perfect Active",
+  "formKey": "Future Perfect Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 2#8",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 2",
+  "module": 1,
+  "text": "When I come home tomorrow evening, my brother will be playing computer games.",
+  "translation": "Когда я приду домой завтра вечером, мой брат будет играть в компьютерные игры.",
+  "note": "come — Present Simple после when о будущем; will be playing — Future Continuous.",
+  "form": "Present Simple Active",
+  "formKey": "Present Simple Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 2#9",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 2",
+  "module": 1,
+  "text": "He asked if somebody would help me the next time.",
+  "translation": "Он спросил, поможет ли мне кто-нибудь в следующий раз.",
+  "note": "would help — Future-in-the-Past; косвенный вопрос, прямой порядок слов.",
+  "form": "Future-in-the-Past Active",
+  "formKey": "Future-in-the-Past Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 2#10",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 2",
+  "module": 1,
+  "text": "We had been working on the problem for some years when we realized that we were wasting time.",
+  "translation": "Мы работали над проблемой несколько лет, когда поняли, что тратим время впустую.",
+  "note": "had been working — длительность до прошлого момента; realized — Past Simple; were wasting — процесс тогда. Возможен had been wasting при акценте на предшествующем периоде.",
+  "form": "Past Simple Active",
+  "formKey": "Past Simple Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3#1",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3",
+  "module": 1,
+  "text": "What are the basic concepts of electricity?",
+  "translation": "Каковы основные понятия электричества?",
+  "note": "are — Present Simple, множественное число.",
+  "form": "Present Simple Active",
+  "formKey": "Present Simple Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3#2",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3",
+  "module": 1,
+  "text": "We had been looking for the diagram the whole day and finally discovered it under the notebook.",
+  "translation": "Мы весь день искали схему и наконец обнаружили её под тетрадью.",
+  "note": "had been looking — длительность до discovered. Возможно were looking при последовательном описании процесса."
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3#3",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3",
+  "module": 1,
+  "text": "The researchers hope that the new material will not attract dust.",
+  "translation": "Исследователи надеются, что новый материал не будет притягивать пыль.",
+  "note": "hope — Present Simple; will not attract — Future Simple.",
+  "form": "Present Simple Active",
+  "formKey": "Present Simple Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3#4",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3",
+  "module": 1,
+  "text": "People have known for centuries that certain black, heavy stones have the property of attracting iron.",
+  "translation": "Люди столетиями знают, что некоторые чёрные тяжёлые камни обладают свойством притягивать железо.",
+  "note": "have known — Present Perfect: know — глагол состояния; have — Present Simple.",
+  "form": "Present Perfect Active",
+  "formKey": "Present Perfect Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3#5",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3",
+  "module": 1,
+  "text": "Nowadays any company is trying to find the most effective ways for the production of goods and services.",
+  "translation": "В настоящее время любая компания пытается найти наиболее эффективные способы производства товаров и услуг.",
+  "note": "is trying — Present Continuous; tries также возможен как обобщённый факт.",
+  "form": "Present Continuous Active",
+  "formKey": "Present Continuous Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3#6",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3",
+  "module": 1,
+  "text": "In fact, nobody had associated him with that experiment until he published his famous paper.",
+  "translation": "На самом деле никто не связывал его с тем экспериментом, пока он не опубликовал знаменитую статью.",
+  "note": "had associated — Past Perfect; published — Past Simple. В связном повествовании возможно associated.",
+  "form": "Past Perfect Active",
+  "formKey": "Past Perfect Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3#7",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3",
+  "module": 1,
+  "text": "The student switched on the computer and demonstrated the new program to his friends.",
+  "translation": "Студент включил компьютер и продемонстрировал друзьям новую программу.",
+  "note": "demonstrated — Past Simple, последовательность событий.",
+  "form": "Past Simple Active",
+  "formKey": "Past Simple Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3#8",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3",
+  "module": 1,
+  "text": "We have already passed two exams and we will take an exam in English in two weeks.",
+  "translation": "Мы уже сдали два экзамена и через две недели будем сдавать английский.",
+  "note": "have passed — Present Perfect; will take — Future Simple; are taking допустимо для договорённого события.",
+  "form": "Present Perfect Active",
+  "formKey": "Present Perfect Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3#9",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3",
+  "module": 1,
+  "text": "How have they come to such a conclusion?",
+  "translation": "Как они пришли к такому выводу?",
+  "note": "Present Perfect: результат актуален сейчас; How did they come ...? возможно при прошлом контексте.",
+  "form": "Present Perfect Active",
+  "formKey": "Present Perfect Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3#10",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3",
+  "module": 1,
+  "text": "We were making an experiment when somebody switched the light off.",
+  "translation": "Мы проводили эксперимент, когда кто-то выключил свет.",
+  "note": "were making — Past Continuous, фоновое действие.",
+  "form": "Past Continuous Active",
+  "formKey": "Past Continuous Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3#11",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3",
+  "module": 1,
+  "text": "I will be working at my report all morning next Sunday.",
+  "translation": "В следующее воскресенье я буду работать над докладом всё утро.",
+  "note": "will be working — Future Continuous.",
+  "form": "Future Continuous Active",
+  "formKey": "Future Continuous Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3#12",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3",
+  "module": 1,
+  "text": "We will have a test in two weeks. By that day, we will have studied two more units.",
+  "translation": "Через две недели у нас будет тест. К тому дню мы изучим ещё два раздела.",
+  "note": "will have studied — Future Perfect; will have a test — Future Simple смыслового have.",
+  "form": "Future Perfect Active",
+  "formKey": "Future Perfect Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3#13",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3",
+  "module": 1,
+  "text": "How many texts had the students translated by the end of the last term?",
+  "translation": "Сколько текстов студенты перевели к концу прошлого семестра?",
+  "note": "had ... translated — Past Perfect, вопрос.",
+  "form": "Past Perfect Active",
+  "formKey": "Past Perfect Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3#14",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3",
+  "module": 1,
+  "text": "The experiment was still going on when the teacher asked us to stop it.",
+  "translation": "Эксперимент ещё продолжался, когда преподаватель попросил нас прекратить его.",
+  "note": "was going on — Past Continuous; asked — Past Simple.",
+  "form": "Past Continuous Active",
+  "formKey": "Past Continuous Active"
+ },
+ {
+  "id": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3#15",
+  "topic": "Учебник. Unit 1. Tense System. Active Voice (с. 12–14) — Ex. 3",
+  "module": 1,
+  "text": "I have entered the university this year and my friend will enter it next year.",
+  "translation": "Я поступил в университет в этом году, а мой друг поступит в следующем.",
+  "note": "have entered — Present Perfect при незавершённом this year; will enter — Future Simple.",
+  "form": "Present Perfect Active",
+  "formKey": "Present Perfect Active"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1#1",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1",
+  "module": 1,
+  "text": "It was found that a large force was required to start the motion.",
+  "translation": "Было установлено, что для начала движения требовалась большая сила.",
+  "note": "was found, was required — Past Simple Passive.",
+  "form": "Past Simple Passive",
+  "formKey": "Past Simple Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1#2",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1",
+  "module": 1,
+  "text": "This scientist will be much spoken about.",
+  "translation": "Об этом учёном будут много говорить.",
+  "note": "will be spoken about — Future Simple Passive; speak about — говорить о.",
+  "form": "Future Simple Passive",
+  "formKey": "Future Simple Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1#3",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1",
+  "module": 1,
+  "text": "Many difficulties are often met with when you begin a new scientific project.",
+  "translation": "При начале нового научного проекта часто сталкиваются со многими трудностями.",
+  "note": "are met with — Present Simple Passive; begin — Present Simple Active.",
+  "form": "Present Simple Passive",
+  "formKey": "Present Simple Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1#4",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1",
+  "module": 1,
+  "text": "This device could not be relied on because it was not accurate enough.",
+  "translation": "На этот прибор нельзя было положиться, потому что он был недостаточно точным.",
+  "note": "could not be relied on — could + пассивный инфинитив; was accurate — именное сказуемое."
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1#5",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1",
+  "module": 1,
+  "text": "Gold has been known since earliest times and has always been valuable.",
+  "translation": "Золото известно с древнейших времён и всегда ценилось.",
+  "note": "has been known — Present Perfect Passive; has ... been valuable — Present Perfect глагола be + прилагательное, не Passive.",
+  "form": "Present Perfect Passive",
+  "formKey": "Present Perfect Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1#6",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1",
+  "module": 1,
+  "text": "Through training, you will be taught many special subjects.",
+  "translation": "Во время обучения вам будут преподавать много специальных предметов.",
+  "note": "will be taught — Future Simple Passive; you соответствует косвенному дополнению активной конструкции.",
+  "form": "Future Simple Passive",
+  "formKey": "Future Simple Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1#7",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1",
+  "module": 1,
+  "text": "The growth of industry in the Urals is paid much attention to.",
+  "translation": "Развитию промышленности на Урале уделяется большое внимание.",
+  "note": "is paid ... to — Present Simple Passive; pay attention to — уделять внимание чему-либо.",
+  "form": "Present Simple Passive",
+  "formKey": "Present Simple Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1#8",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1",
+  "module": 1,
+  "text": "For a long time, Mars has been studied by astronomers.",
+  "translation": "Астрономы изучают Марс уже долгое время.",
+  "note": "has been studied — Present Perfect Passive; for a long time — длительность.",
+  "form": "Present Perfect Passive",
+  "formKey": "Present Perfect Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1#9",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1",
+  "module": 1,
+  "text": "If a given amount of energy is put into a machine, that very amount will be developed.",
+  "translation": "Если в машину подать определённое количество энергии, будет выработано именно это количество.",
+  "note": "is put — Present Simple Passive после if; will be developed — Future Simple Passive.",
+  "form": "Present Simple Passive",
+  "formKey": "Present Simple Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1#10",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1",
+  "module": 1,
+  "text": "The electron was discovered more than 100 years ago but has never been seen.",
+  "translation": "Электрон был открыт более 100 лет назад, но его никогда не видели.",
+  "note": "was discovered — Past Simple Passive; has ... been seen — Present Perfect Passive с never.",
+  "form": "Past Simple Passive",
+  "formKey": "Past Simple Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1#11",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1",
+  "module": 1,
+  "text": "The properties of iron are greatly affected by other substances.",
+  "translation": "На свойства железа сильно влияют другие вещества.",
+  "note": "are affected — Present Simple Passive; affect — влиять на, русского предлога в английском нет.",
+  "form": "Present Simple Passive",
+  "formKey": "Present Simple Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1#12",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1",
+  "module": 1,
+  "text": "We were sure that the new method would give good results.",
+  "translation": "Мы были уверены, что новый метод даст хорошие результаты.",
+  "note": "were — Past Simple; would give — Future-in-the-Past Active. Предложение не пассивное.",
+  "form": "Past Simple Active",
+  "formKey": "Past Simple Active"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1#13",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1",
+  "module": 1,
+  "text": "In the seventeenth century, Europeans began to study Greek and Islamic texts which had been forgotten about.",
+  "translation": "В XVII веке европейцы начали изучать греческие и исламские тексты, о которых прежде забыли.",
+  "note": "began — Past Simple; had been forgotten about — Past Perfect Passive.",
+  "form": "Past Simple Active",
+  "formKey": "Past Simple Active"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1#14",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1",
+  "module": 1,
+  "text": "The results of the experiments will be published.",
+  "translation": "Результаты экспериментов будут опубликованы.",
+  "note": "will be published — Future Simple Passive.",
+  "form": "Future Simple Passive",
+  "formKey": "Future Simple Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1#15",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 1",
+  "module": 1,
+  "text": "New experimental equipment is being used in our laboratory.",
+  "translation": "В нашей лаборатории используется новое экспериментальное оборудование.",
+  "note": "is being used — Present Continuous Passive: процесс в настоящее время.",
+  "form": "Present Continuous Passive",
+  "formKey": "Present Continuous Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2#1",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2",
+  "module": 1,
+  "text": "A very interesting experiment is being carried out by the students.",
+  "translation": "Студенты проводят очень интересный эксперимент.",
+  "note": "Present Continuous Passive.",
+  "form": "Present Continuous Passive",
+  "formKey": "Present Continuous Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2#2",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2",
+  "module": 1,
+  "text": "We have not been given a new task by our teacher yet.",
+  "translation": "Преподаватель ещё не дал нам нового задания.",
+  "note": "Present Perfect Passive. Альтернатива: A new task has not been given to us yet.",
+  "form": "Present Perfect Passive",
+  "formKey": "Present Perfect Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2#3",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2",
+  "module": 1,
+  "text": "An exam in English will be taken by the students of our group next week.",
+  "translation": "Студенты нашей группы будут сдавать экзамен по английскому на следующей неделе.",
+  "note": "Future Simple Passive.",
+  "form": "Future Simple Passive",
+  "formKey": "Future Simple Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2#4",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2",
+  "module": 1,
+  "text": "He will not be given such a book.",
+  "translation": "Ему не дадут такую книгу.",
+  "note": "Future Simple Passive; nobody превращается в not, by nobody не требуется.",
+  "form": "Future Simple Passive",
+  "formKey": "Future Simple Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2#5",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2",
+  "module": 1,
+  "text": "By the end of the year, much information about the new material had already been obtained by the scientists.",
+  "translation": "К концу года учёные уже получили много информации о новом материале.",
+  "note": "Past Perfect Passive: исходное had obtained сохраняется.",
+  "form": "Past Perfect Passive",
+  "formKey": "Past Perfect Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2#6",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2",
+  "module": 1,
+  "text": "Many mistakes have been found in my report by the teacher.",
+  "translation": "Преподаватель нашёл в моём докладе много ошибок.",
+  "note": "Present Perfect Passive.",
+  "form": "Present Perfect Passive",
+  "formKey": "Present Perfect Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2#7",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2",
+  "module": 1,
+  "text": "A lecture is being delivered to first-year students by this professor at the moment.",
+  "translation": "Сейчас этот профессор читает лекцию первокурсникам.",
+  "note": "Present Continuous Passive.",
+  "form": "Present Continuous Passive",
+  "formKey": "Present Continuous Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2#8",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2",
+  "module": 1,
+  "text": "A new device was being demonstrated at that time yesterday.",
+  "translation": "Вчера в это время демонстрировался новый прибор.",
+  "note": "Past Continuous Passive.",
+  "form": "Past Continuous Passive",
+  "formKey": "Past Continuous Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2#9",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2",
+  "module": 1,
+  "text": "A laboratory assistant was sent for by the teacher.",
+  "translation": "Преподаватель послал за лаборантом.",
+  "note": "Past Simple Passive; for сохраняется после sent.",
+  "form": "Past Simple Passive",
+  "formKey": "Past Simple Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2#10",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2",
+  "module": 1,
+  "text": "Did you know what data had been given to the students by the teacher?",
+  "translation": "Вы знали, какие данные преподаватель дал студентам?",
+  "note": "Вложенное had given → had been given; внешнее Did you know сохранено."
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2#11",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2",
+  "module": 1,
+  "text": "All the tasks have not been discussed yet.",
+  "translation": "Ещё не все задания обсуждены.",
+  "note": "Present Perfect Passive. Более однозначно: Not all the tasks have been discussed yet.",
+  "form": "Present Perfect Passive",
+  "formKey": "Present Perfect Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2#12",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2",
+  "module": 1,
+  "text": "Was he offered a good job?",
+  "translation": "Ему предложили хорошую работу?",
+  "note": "Past Simple Passive, вопрос.",
+  "form": "Past Simple Passive",
+  "formKey": "Past Simple Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2#13",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2",
+  "module": 1,
+  "text": "A station is being built not far from our university.",
+  "translation": "Недалеко от нашего университета строится станция.",
+  "note": "Present Continuous Passive.",
+  "form": "Present Continuous Passive",
+  "formKey": "Present Continuous Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2#14",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2",
+  "module": 1,
+  "text": "I am sure the exam will be passed with excellent marks by the students of our group.",
+  "translation": "Я уверен, что студенты нашей группы сдадут экзамен на отлично.",
+  "note": "will be passed — Future Simple Passive; am sure — именное сказуемое.",
+  "form": "Future Simple Passive",
+  "formKey": "Future Simple Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2#15",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 2",
+  "module": 1,
+  "text": "Are all lectures on Mathematics attended by students?",
+  "translation": "Посещают ли студенты все лекции по математике?",
+  "note": "Present Simple Passive, вопрос.",
+  "form": "Present Simple Passive",
+  "formKey": "Present Simple Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 3#1",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 3",
+  "module": 1,
+  "text": "Atoms are made up of many fundamental particles.",
+  "translation": "Атомы состоят из множества фундаментальных частиц.",
+  "note": "are made up — Present Simple Passive; be made up of — состоять из.",
+  "form": "Present Simple Passive",
+  "formKey": "Present Simple Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 3#2",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 3",
+  "module": 1,
+  "text": "The new phenomenon has been much written about lately.",
+  "translation": "В последнее время об этом новом явлении много писали.",
+  "note": "has been written about — Present Perfect Passive.",
+  "form": "Present Perfect Passive",
+  "formKey": "Present Perfect Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 3#3",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 3",
+  "module": 1,
+  "text": "The new material will make this device very small but quite reliable.",
+  "translation": "Новый материал позволит сделать этот прибор очень маленьким, но достаточно надёжным.",
+  "note": "will make — Future Simple Active.",
+  "form": "Future Simple Active",
+  "formKey": "Future Simple Active"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 3#4",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 3",
+  "module": 1,
+  "text": "Further human progress is directly connected with scientific and technological progress.",
+  "translation": "Дальнейший прогресс человечества непосредственно связан с научно-техническим прогрессом.",
+  "note": "is connected — Present Simple Passive / состояние.",
+  "form": "Present Simple Passive",
+  "formKey": "Present Simple Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 3#5",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 3",
+  "module": 1,
+  "text": "At present scientists are working on the theory of interaction of all the global atmospheric and oceanic processes.",
+  "translation": "Сейчас учёные работают над теорией взаимодействия всех глобальных атмосферных и океанических процессов.",
+  "note": "are working — Present Continuous Active; work здесь непереходный.",
+  "form": "Present Continuous Active",
+  "formKey": "Present Continuous Active"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 3#6",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 3",
+  "module": 1,
+  "text": "Before Newton no one could explain why the planets moved around the Sun.",
+  "translation": "До Ньютона никто не мог объяснить, почему планеты движутся вокруг Солнца.",
+  "note": "moved — Past Simple Active в прошлом контексте; were moved означало бы «их перемещали».",
+  "form": "Past Simple Active",
+  "formKey": "Past Simple Active"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 3#7",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 3",
+  "module": 1,
+  "text": "By that time, space flight will have become quite usual.",
+  "translation": "К тому времени космические полёты станут вполне обычными.",
+  "note": "will have become — Future Perfect Active.",
+  "form": "Future Perfect Active",
+  "formKey": "Future Perfect Active"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 3#8",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 3",
+  "module": 1,
+  "text": "These devices had been brought to the laboratory before I returned from St. Petersburg.",
+  "translation": "Эти приборы принесли в лабораторию до моего возвращения из Санкт-Петербурга.",
+  "note": "had been brought — Past Perfect Passive.",
+  "form": "Past Perfect Passive",
+  "formKey": "Past Perfect Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 3#9",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 3",
+  "module": 1,
+  "text": "In spite of many experiments no good results have been obtained yet.",
+  "translation": "Несмотря на многочисленные эксперименты, хороших результатов ещё не получено.",
+  "note": "have been obtained — Present Perfect Passive, yet.",
+  "form": "Present Perfect Passive",
+  "formKey": "Present Perfect Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 3#10",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 3",
+  "module": 1,
+  "text": "A course of lectures will be delivered on the subject next year.",
+  "translation": "В следующем году по этому предмету прочитают курс лекций.",
+  "note": "will be delivered — Future Simple Passive.",
+  "form": "Future Simple Passive",
+  "formKey": "Future Simple Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 3#11",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 3",
+  "module": 1,
+  "text": "His experiment is still being discussed.",
+  "translation": "Его эксперимент всё ещё обсуждают.",
+  "note": "is being discussed — Present Continuous Passive.",
+  "form": "Present Continuous Passive",
+  "formKey": "Present Continuous Passive"
+ },
+ {
+  "id": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 3#12",
+  "topic": "Учебник. Unit 2. Passive Voice (с. 23–25) — Ex. 3",
+  "module": 1,
+  "text": "The engineer made us test the device before the experiment.",
+  "translation": "Инженер заставил нас проверить прибор перед экспериментом.",
+  "note": "made — Past Simple Active; make somebody do — заставить кого-либо сделать.",
+  "form": "Past Simple Active",
+  "formKey": "Past Simple Active"
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1a#1",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1a",
+  "module": 1,
+  "text": "The sound might come from an unknown source.",
+  "translation": "Звук, возможно, исходил из неизвестного источника.",
+  "note": "might come — неуверенное предположение; время зависит от контекста, само might не обязательно прошедшее."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1a#2",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1a",
+  "module": 1,
+  "text": "The students could observe how the volume of a given mass of gas decreased as the temperature decreased.",
+  "translation": "Студенты могли наблюдать, как объём данной массы газа уменьшался при понижении температуры.",
+  "note": "could observe — возможность в прошлом; decreased — Past Simple.",
+  "form": "Past Simple Active",
+  "formKey": "Past Simple Active"
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1a#3",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1a",
+  "module": 1,
+  "text": "Students shouldn't be allowed to use phones in the classroom.",
+  "translation": "Студентам не следует разрешать пользоваться телефонами на занятиях.",
+  "note": "shouldn’t be allowed — should + отрицательный пассивный инфинитив; to use — зависимый инфинитив."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1a#4",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1a",
+  "module": 1,
+  "text": "Some people may have strong shocks from the electric wires in their houses.",
+  "translation": "Некоторые люди могут получить сильный удар током от электропроводки в своих домах.",
+  "note": "may have — возможность; have — смысловой, не Perfect."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1a#5",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1a",
+  "module": 1,
+  "text": "You should always check the oil in your car before you go on a long trip.",
+  "translation": "Перед дальней поездкой следует всегда проверять масло в машине.",
+  "note": "should check — рекомендация."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1a#6",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1a",
+  "module": 1,
+  "text": "The oceans can slowly release heat for many months or years.",
+  "translation": "Океаны могут медленно отдавать тепло на протяжении многих месяцев или лет.",
+  "note": "can release — физическая способность / возможность."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1a#7",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1a",
+  "module": 1,
+  "text": "We must establish new methods that will be practical and more reliable.",
+  "translation": "Мы должны разработать новые методы, которые будут практичными и более надёжными.",
+  "note": "must establish — необходимость; will be — Future Simple.",
+  "form": "Future Simple Active",
+  "formKey": "Future Simple Active"
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1a#8",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1a",
+  "module": 1,
+  "text": "The flow of electricity through a wire may be compared to the flow of water through a pipe.",
+  "translation": "Движение электричества по проводу можно сравнить с течением воды по трубе.",
+  "note": "may be compared — возможность + Simple Passive Infinitive.",
+  "form": "Simple Passive Infinitive",
+  "formKey": "Simple Passive Infinitive"
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1a#9",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1a",
+  "module": 1,
+  "text": "\"Should I apologize to him?\" \"Yes, I think you should.\"",
+  "translation": "«Мне следует перед ним извиниться?» — «Да, думаю, следует».",
+  "note": "Should I apologize? — вопрос с should; во втором should инфинитив опущен."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1a#10",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1a",
+  "module": 1,
+  "text": "You needn't worry. I'm not going to tell it to anyone.",
+  "translation": "Тебе не нужно беспокоиться. Я никому не собираюсь об этом говорить.",
+  "note": "needn’t worry — отсутствие необходимости; am going to tell — намерение."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1a#11",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1a",
+  "module": 1,
+  "text": "We must work hard to reduce the weight of the device.",
+  "translation": "Мы должны усердно работать, чтобы уменьшить массу прибора.",
+  "note": "must work — необходимость; to reduce — инфинитив цели."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1b#1",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1b",
+  "module": 1,
+  "text": "He had to work hard to maintain his company's reputation.",
+  "translation": "Ему пришлось много работать, чтобы поддержать репутацию своей компании.",
+  "note": "had to work — необходимость в прошлом."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1b#2",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1b",
+  "module": 1,
+  "text": "We think we will be able to maintain prices at this level for several months more.",
+  "translation": "Мы думаем, что сможем поддерживать цены на этом уровне ещё несколько месяцев.",
+  "note": "will be able to maintain — способность в будущем."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1b#3",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1b",
+  "module": 1,
+  "text": "It's already 3 o'clock. We will have to hurry up!",
+  "translation": "Уже три часа. Нам придётся поторопиться!",
+  "note": "will have to hurry — необходимость в будущем."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1b#4",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1b",
+  "module": 1,
+  "text": "New equipment will be able to store and release heat at tempera­ tures below zero.",
+  "translation": "Новое оборудование сможет накапливать и отдавать тепло при температурах ниже нуля.",
+  "note": "will be able to store and release — будущая способность."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1b#5",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1b",
+  "module": 1,
+  "text": "The laboratory head is to provide proper condi­ tions for experimentation.",
+  "translation": "Руководитель лаборатории должен обеспечить надлежащие условия для экспериментов.",
+  "note": "is to provide — обязанность по плану / роли."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1b#6",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1b",
+  "module": 1,
+  "text": "The students will not be allowed to enter the laboratory without a special uniform.",
+  "translation": "Студентам не разрешат входить в лабораторию без специальной формы.",
+  "note": "will not be allowed to enter — отсутствие разрешения в будущем."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1b#7",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1b",
+  "module": 1,
+  "text": "They hoped that they would be able to pass the exam successfully.",
+  "translation": "Они надеялись, что смогут успешно сдать экзамен.",
+  "note": "would be able to pass — будущая способность с точки зрения прошлого."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1b#8",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1b",
+  "module": 1,
+  "text": "You are not allowed to carry on any experiments without a laboratory assistant.",
+  "translation": "Вам не разрешается проводить какие-либо эксперименты без лаборанта.",
+  "note": "are not allowed to carry on — запрет."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1b#9",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1b",
+  "module": 1,
+  "text": "The method will be used to deal with the problem which is to be solved.",
+  "translation": "Этот метод будет применяться для решения проблемы, которую необходимо решить.",
+  "note": "will be used — Future Simple Passive; is to be solved — be to + пассивный инфинитив.",
+  "form": "Future Simple Passive",
+  "formKey": "Future Simple Passive"
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1b#10",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 1b",
+  "module": 1,
+  "text": "You have to establish a plan for future research.",
+  "translation": "Вам необходимо составить план дальнейших исследований.",
+  "note": "have to establish — необходимость в настоящем."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 2#1",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 2",
+  "module": 1,
+  "text": "You will be allowed to see your friend at the hospital in a few days.",
+  "translation": "Через несколько дней вам разрешат навестить друга в больнице.",
+  "note": "may в значении разрешения → will be allowed to. Если may означает вероятность, механическая замена меняет смысл."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 2#2",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 2",
+  "module": 1,
+  "text": "People will have to establish long-term peace and stability.",
+  "translation": "Людям придётся обеспечить долгосрочный мир и стабильность.",
+  "note": "must → will have to."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 2#3",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 2",
+  "module": 1,
+  "text": "We will not be able to attach a small microphone to the device.",
+  "translation": "Мы не сможем прикрепить небольшой микрофон к прибору.",
+  "note": "could not → will not be able to."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 2#4",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 2",
+  "module": 1,
+  "text": "We will have to maintain high standards.",
+  "translation": "Нам придётся поддерживать высокие стандарты.",
+  "note": "must → will have to."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 2#5",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 2",
+  "module": 1,
+  "text": "Will I be allowed to enter the laboratory?",
+  "translation": "Мне разрешат войти в лабораторию?",
+  "note": "May I ...? → Will I be allowed to ...?"
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 2#6",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 2",
+  "module": 1,
+  "text": "You will not be able to carry out the experiment without a good conductor.",
+  "translation": "Вы не сможете провести эксперимент без хорошего проводника.",
+  "note": "can’t → will not be able to: невозможность, не запрет."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 2#7",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 2",
+  "module": 1,
+  "text": "You will be allowed to use a dictionary at your English exam.",
+  "translation": "На экзамене по английскому вам разрешат пользоваться словарём.",
+  "note": "may → will be allowed to: разрешение."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 2#8",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 2",
+  "module": 1,
+  "text": "We will be able to store the data on a hard or a flash disk.",
+  "translation": "Мы сможем сохранять данные на жёстком диске или флеш-накопителе.",
+  "note": "can → will be able to."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 2#9",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 2",
+  "module": 1,
+  "text": "No one will be allowed to smoke in any part of the building.",
+  "translation": "Никому не будет разрешено курить где-либо в здании.",
+  "note": "is allowed → will be allowed; no one уже содержит отрицание."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 2#10",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 2",
+  "module": 1,
+  "text": "A reader will be allowed to borrow up to six books at any one time.",
+  "translation": "Читателю разрешат брать до шести книг одновременно.",
+  "note": "may → will be allowed to: разрешение."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 3#1",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 3",
+  "module": 1,
+  "text": "must be obtained",
+  "translation": "необходимо получить; must + пассив"
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 3#2",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 3",
+  "module": 1,
+  "text": "is to include",
+  "translation": "должен включать по плану; среди предложенных вариантов is to"
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 3#3",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 3",
+  "module": 1,
+  "text": "be able to start",
+  "translation": "быть в состоянии начать"
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 3#4",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 3",
+  "module": 1,
+  "text": "can’t be cooled down",
+  "translation": "нельзя охлаждать; needn’t означало бы «не нужно»"
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 3#5",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 3",
+  "module": 1,
+  "text": "This method can be used",
+  "translation": "этот метод можно использовать; may также грамматически возможно при разрешении"
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 3#6",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 3",
+  "module": 1,
+  "text": "are to meet at 12",
+  "translation": "должны встретиться в 12 по договорённости"
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 3#7",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 3",
+  "module": 1,
+  "text": "should estimate",
+  "translation": "следует оценить"
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 3#8",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 3",
+  "module": 1,
+  "text": "needn’t produce",
+  "translation": "не нужно производить, отсутствие необходимости"
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 3#9",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 3",
+  "module": 1,
+  "text": "be able to work under such conditions",
+  "translation": "быть в состоянии работать в таких условиях"
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 3#10",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 3",
+  "module": 1,
+  "text": "have to fulfil in time",
+  "translation": "обязан выполнить вовремя; подлежащее определяет have/has"
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 4#1",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 4",
+  "module": 1,
+  "text": "Unemployment should be reduced in the country by the government.",
+  "translation": "Правительству следует сократить безработицу в стране.",
+  "note": "should + be reduced."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 4#2",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 4",
+  "module": 1,
+  "text": "Almost colorless glass must be used in this device.",
+  "translation": "В этом приборе необходимо использовать почти бесцветное стекло.",
+  "note": "must + be used."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 4#3",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 4",
+  "module": 1,
+  "text": "The method must be improved.",
+  "translation": "Метод необходимо улучшить.",
+  "note": "must + be improved."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 4#4",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 4",
+  "module": 1,
+  "text": "Sometimes heat is a waste of useful energy, so it must be cut down.",
+  "translation": "Иногда тепло означает потерю полезной энергии, поэтому эти потери необходимо уменьшить.",
+  "note": "must + be cut down; исходное it относится к heat, перевод уточняет смысл."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 4#5",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 4",
+  "module": 1,
+  "text": "The garage door can be opened only with the help of this device.",
+  "translation": "Дверь гаража можно открыть только с помощью этого устройства.",
+  "note": "can + be opened."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 4#6",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 4",
+  "module": 1,
+  "text": "Work may be started at once.",
+  "translation": "Работу можно начать немедленно.",
+  "note": "may + be started."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 4#7",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 4",
+  "module": 1,
+  "text": "Petrov’s plan might be chosen by the committee.",
+  "translation": "Комитет, возможно, выберет план Петрова.",
+  "note": "might + be chosen."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 4#8",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 4",
+  "module": 1,
+  "text": "Now the temperature can be decreased to −20 °C.",
+  "translation": "Теперь температуру можно снизить до −20 °C.",
+  "note": "can + be decreased."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 4#9",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 4",
+  "module": 1,
+  "text": "The gap between the two details should be made smaller.",
+  "translation": "Зазор между двумя деталями следует уменьшить.",
+  "note": "should + be made; technical details здесь «детали»."
+ },
+ {
+  "id": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 4#10",
+  "topic": "Учебник. Unit 3. Modal Verbs (с. 35–38) — Ex. 4",
+  "module": 1,
+  "text": "Books must be returned to the library on time.",
+  "translation": "Книги необходимо возвращать в библиотеку вовремя.",
+  "note": "must + be returned."
+ },
+ {
+  "id": "Трудности перевода — Unit 1#1",
+  "topic": "Трудности перевода — Unit 1",
+  "module": 1,
+  "text": "The more civilization is developing, the greater the ecological problems are becoming.",
+  "translation": "Чем больше развивается цивилизация, тем серьёзнее становятся экологические проблемы."
+ },
+ {
+  "id": "Трудности перевода — Unit 1#2",
+  "topic": "Трудности перевода — Unit 1",
+  "module": 1,
+  "text": "The sooner you start, the sooner you finish.",
+  "translation": "Чем раньше начнёшь, тем раньше закончишь."
+ },
+ {
+  "id": "Трудности перевода — Unit 1#3",
+  "topic": "Трудности перевода — Unit 1",
+  "module": 1,
+  "text": "The younger you are, the easier it is to learn.",
+  "translation": "Чем ты моложе, тем легче учиться."
+ },
+ {
+  "id": "Трудности перевода — Unit 1#4",
+  "topic": "Трудности перевода — Unit 1",
+  "module": 1,
+  "text": "The more computers and robots we use in industry, the quicker technological progress will be.",
+  "translation": "Чем больше компьютеров и роботов мы используем в промышленности, тем быстрее будет технический прогресс."
+ },
+ {
+  "id": "Трудности перевода — Unit 1#5",
+  "topic": "Трудности перевода — Unit 1",
+  "module": 1,
+  "text": "The harder the test will be, the lower my score will be.",
+  "translation": "Чем труднее будет тест, тем ниже будет мой результат."
+ },
+ {
+  "id": "Трудности перевода — Unit 1#6",
+  "topic": "Трудности перевода — Unit 1",
+  "module": 1,
+  "text": "The more powerful the car was, the more dangerous it was to drive.",
+  "translation": "Чем мощнее была машина, тем опаснее было ею управлять."
+ },
+ {
+  "id": "Трудности перевода — Unit 1#7",
+  "topic": "Трудности перевода — Unit 1",
+  "module": 1,
+  "text": "The higher the level of technology, the more difficult problems electrical engineers have to solve.",
+  "translation": "Чем выше уровень технологий, тем более сложные задачи приходится решать инженерам-электрикам."
+ },
+ {
+  "id": "Трудности перевода — Unit 1#8",
+  "topic": "Трудности перевода — Unit 1",
+  "module": 1,
+  "text": "The more we study nature, the more we know about it.",
+  "translation": "Чем больше мы изучаем природу, тем больше узнаём о ней."
+ },
+ {
+  "id": "Трудности перевода — Unit 1#9",
+  "topic": "Трудности перевода — Unit 1",
+  "module": 1,
+  "text": "The more automobiles appear in the streets, the worse the air in the cities is.",
+  "translation": "Чем больше автомобилей появляется на улицах, тем хуже воздух в городах."
+ },
+ {
+  "id": "Трудности перевода — Unit 1#10",
+  "topic": "Трудности перевода — Unit 1",
+  "module": 1,
+  "text": "The lower the temperature is, the slower the molecules of the gas move.",
+  "translation": "Чем ниже температура, тем медленнее движутся молекулы газа."
+ },
+ {
+  "id": "Трудности перевода — Unit 1#11",
+  "topic": "Трудности перевода — Unit 1",
+  "module": 1,
+  "text": "The bigger the city, the worse the ecology in that city.",
+  "translation": "Чем больше город, тем хуже в нём экологическая обстановка."
+ },
+ {
+  "id": "Трудности перевода — Unit 1#12",
+  "topic": "Трудности перевода — Unit 1",
+  "module": 1,
+  "text": "The more effective is the technology, the quicker is the development of this country.",
+  "translation": "Чем эффективнее технологии, тем быстрее развивается страна."
+ },
+ {
+  "id": "Трудности перевода — Unit 1#13",
+  "topic": "Трудности перевода — Unit 1",
+  "module": 1,
+  "text": "The larger the water pipe, the more water passes through it.",
+  "translation": "Чем больше водопроводная труба, тем больше воды через неё проходит."
+ },
+ {
+  "id": "Трудности перевода — Unit 1#14",
+  "topic": "Трудности перевода — Unit 1",
+  "module": 1,
+  "text": "The more electrons are in the body, the more negative the body is.",
+  "translation": "Чем больше электронов в теле, тем более отрицательно оно заряжено. Физическое уточнение: речь должна идти об избытке электронов относительно положительного заряда."
+ },
+ {
+  "id": "Трудности перевода — Unit 1#15",
+  "topic": "Трудности перевода — Unit 1",
+  "module": 1,
+  "text": "The greater the number of free electrons in a substance, the better that substance conducts electricity.",
+  "translation": "Чем больше свободных электронов в веществе, тем лучше это вещество проводит электричество."
+ },
+ {
+  "id": "Трудности перевода — Unit 2#1",
+  "topic": "Трудности перевода — Unit 2",
+  "module": 1,
+  "text": "Many changes have been caused by electricity both inside and outside our homes.",
+  "translation": "Электричество вызвало множество изменений как внутри, так и за пределами наших домов."
+ },
+ {
+  "id": "Трудности перевода — Unit 2#2",
+  "topic": "Трудности перевода — Unit 2",
+  "module": 1,
+  "text": "Both Lomonosov and professor Rihman studied atmospheric electricity.",
+  "translation": "И Ломоносов, и профессор Рихман изучали атмосферное электричество."
+ },
+ {
+  "id": "Трудности перевода — Unit 2#3",
+  "topic": "Трудности перевода — Unit 2",
+  "module": 1,
+  "text": "Electricity is used both in industry and in everyday life.",
+  "translation": "Электричество используется как в промышленности, так и в повседневной жизни."
+ },
+ {
+  "id": "Трудности перевода — Unit 2#4",
+  "topic": "Трудности перевода — Unit 2",
+  "module": 1,
+  "text": "When а magnet is divided into two parts, each of the two new magnets has both а north pole and а south pole.",
+  "translation": "Когда магнит делят на две части, каждый из двух новых магнитов имеет и северный, и южный полюс."
+ },
+ {
+  "id": "Трудности перевода — Unit 2#5",
+  "topic": "Трудности перевода — Unit 2",
+  "module": 1,
+  "text": "The students of our group speak both English and German.",
+  "translation": "Студенты нашей группы говорят и по-английски, и по-немецки."
+ },
+ {
+  "id": "Трудности перевода — Unit 2#6",
+  "topic": "Трудности перевода — Unit 2",
+  "module": 1,
+  "text": "Many Russian scientists carry out experimental work both in physics and chemistry.",
+  "translation": "Многие российские учёные проводят экспериментальные работы как по физике, так и по химии."
+ },
+ {
+  "id": "Трудности перевода — Unit 2#7",
+  "topic": "Трудности перевода — Unit 2",
+  "module": 1,
+  "text": "We will both read and translate the text.",
+  "translation": "Мы будем и читать, и переводить текст."
+ },
+ {
+  "id": "Трудности перевода — Unit 2#8",
+  "topic": "Трудности перевода — Unit 2",
+  "module": 1,
+  "text": "There are differences between the two materials both in their technology and in their physical properties.",
+  "translation": "Между двумя материалами есть различия как в технологии их изготовления, так и в физических свойствах."
+ },
+ {
+  "id": "Трудности перевода — Unit 2#9",
+  "topic": "Трудности перевода — Unit 2",
+  "module": 1,
+  "text": "Heat produces effects both in plant and in animal life.",
+  "translation": "Тепло оказывает воздействие как на растительную, так и на животную жизнь."
+ },
+ {
+  "id": "Трудности перевода — Unit 2#10",
+  "topic": "Трудности перевода — Unit 2",
+  "module": 1,
+  "text": "Faraday discovered a way both to make electricity and to make use of it.",
+  "translation": "Фарадей открыл способ как получать электричество, так и использовать его."
+ },
+ {
+  "id": "Трудности перевода — Unit 2#11",
+  "topic": "Трудности перевода — Unit 2",
+  "module": 1,
+  "text": "People have greatly affected nature, both positively and negatively.",
+  "translation": "Люди сильно повлияли на природу — как положительно, так и отрицательно."
+ },
+ {
+  "id": "Трудности перевода — Unit 2#12",
+  "topic": "Трудности перевода — Unit 2",
+  "module": 1,
+  "text": "Both Newton and Einstein believed that light was made of particles.",
+  "translation": "И Ньютон, и Эйнштейн считали, что свет состоит из частиц."
+ },
+ {
+  "id": "Трудности перевода — Unit 2#13",
+  "topic": "Трудности перевода — Unit 2",
+  "module": 1,
+  "text": "They bought a car both comfortable and economical.",
+  "translation": "Они купили автомобиль, одновременно удобный и экономичный."
+ },
+ {
+  "id": "Трудности перевода — Unit 2#14",
+  "topic": "Трудности перевода — Unit 2",
+  "module": 1,
+  "text": "Programs on both radio and television are classified into several different categories.",
+  "translation": "Программы как на радио, так и на телевидении подразделяются на несколько различных категорий."
+ },
+ {
+  "id": "Трудности перевода — Unit 2#15",
+  "topic": "Трудности перевода — Unit 2",
+  "module": 1,
+  "text": "The device can both receive and send a message.",
+  "translation": "Устройство может как принимать, так и отправлять сообщение."
+ },
+ {
+  "id": "Трудности перевода — Unit 3#1",
+  "topic": "Трудности перевода — Unit 3",
+  "module": 1,
+  "text": "Of the two possibilities, the former is more preferable.",
+  "translation": "Из двух возможностей первая предпочтительнее."
+ },
+ {
+  "id": "Трудности перевода — Unit 3#2",
+  "topic": "Трудности перевода — Unit 3",
+  "module": 1,
+  "text": "Both the values seemed correct, but I preferred to choose the latter.",
+  "translation": "Оба значения казались правильными, но я предпочёл выбрать второе."
+ },
+ {
+  "id": "Трудности перевода — Unit 3#3",
+  "topic": "Трудности перевода — Unit 3",
+  "module": 1,
+  "text": "Electric cars are easier to start than gasoline-powered ones. But the latter are still faster.",
+  "translation": "Электромобили легче заводить, чем бензиновые автомобили. Но последние всё ещё быстрее."
+ },
+ {
+  "id": "Трудности перевода — Unit 3#4",
+  "topic": "Трудности перевода — Unit 3",
+  "module": 1,
+  "text": "If you heat ice, water can be produced. The latter could be divided into hydrogen and oxygen.",
+  "translation": "Если нагреть лёд, можно получить воду. Воду можно разложить на водород и кислород."
+ },
+ {
+  "id": "Трудности перевода — Unit 3#5",
+  "topic": "Трудности перевода — Unit 3",
+  "module": 1,
+  "text": "Atomic energy is replacing the present sources of energy, the latter will find various new applications.",
+  "translation": "Атомная энергия заменяет нынешние источники энергии; последние найдут различные новые применения."
+ },
+ {
+  "id": "Трудности перевода — Unit 3#6",
+  "topic": "Трудности перевода — Unit 3",
+  "module": 1,
+  "text": "Among fuels one can mention coal and uranium, the latter is used in nuclear reactors.",
+  "translation": "Среди видов топлива можно упомянуть уголь и уран; уран используется в ядерных реакторах."
+ },
+ {
+  "id": "Трудности перевода — Unit 3#7",
+  "topic": "Трудности перевода — Unit 3",
+  "module": 1,
+  "text": "The unit of heat is 44 called а joule or a calorie, the latter may come from the Latin word which means heat.",
+  "translation": "Единица теплоты называется джоулем или калорией; название «калория», возможно, происходит от латинского слова «тепло»."
+ },
+ {
+  "id": "Трудности перевода — Unit 3#8",
+  "topic": "Трудности перевода — Unit 3",
+  "module": 1,
+  "text": "There are two kinds of current: dynamic current and static current. The former changes its direction, the latter does not.",
+  "translation": "Существует два вида тока: динамический и статический. Первый меняет направление, второй — нет. Термины и физическое утверждение исходника некорректны; не следует учить это как определение переменного и постоянного тока."
+ },
+ {
+  "id": "Трудности перевода — Unit 3#9",
+  "topic": "Трудности перевода — Unit 3",
+  "module": 1,
+  "text": "We were given a book on Russian history and a book on Physics. The former is an old one and the latter is rather new.",
+  "translation": "Нам дали книгу по истории России и книгу по физике. Первая старая, а вторая довольно новая."
+ },
+ {
+  "id": "Трудности перевода — Unit 3#10",
+  "topic": "Трудности перевода — Unit 3",
+  "module": 1,
+  "text": "We have to present a report on English grammar and a report on Mechanics. The former must be in English and the latter - in Russian.",
+  "translation": "Мы должны представить доклад по английской грамматике и доклад по механике. Первый должен быть на английском, а второй — на русском."
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 2. Словообразование#1",
+  "topic": "Тест Модуля 1 — Задание 2. Словообразование",
+  "module": 1,
+  "text": "simplify",
+  "translation": "Мы ищем способы упростить процесс."
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 2. Словообразование#2",
+  "topic": "Тест Модуля 1 — Задание 2. Словообразование",
+  "module": 1,
+  "text": "nationalized",
+  "translation": "Образование и здравоохранение, как и земля, были национализированы."
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 2. Словообразование#3",
+  "topic": "Тест Модуля 1 — Задание 2. Словообразование",
+  "module": 1,
+  "text": "motivate",
+  "translation": "Комитет будет мотивировать исследовательскую группу провести исследование."
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 2. Словообразование#4",
+  "topic": "Тест Модуля 1 — Задание 2. Словообразование",
+  "module": 1,
+  "text": "researched",
+  "translation": "В прошлом году она исследовала последствия изменения климата."
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 2. Словообразование#5",
+  "topic": "Тест Модуля 1 — Задание 2. Словообразование",
+  "module": 1,
+  "text": "broadening",
+  "translation": "Сейчас они расширяют мост, чтобы ускорить движение."
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 2. Словообразование#6",
+  "topic": "Тест Модуля 1 — Задание 2. Словообразование",
+  "module": 1,
+  "text": "originated",
+  "translation": "Технология возникла в России и теперь популярна во всём мире."
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 2. Словообразование#7",
+  "topic": "Тест Модуля 1 — Задание 2. Словообразование",
+  "module": 1,
+  "text": "characterizes / characterized",
+  "translation": "Она характеризует / охарактеризовала всю историческую эпоху как период радикальных перемен."
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 2. Словообразование#8",
+  "topic": "Тест Модуля 1 — Задание 2. Словообразование",
+  "module": 1,
+  "text": "locate",
+  "translation": "Компания решила разместить завод в Калуге."
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 2. Словообразование#9",
+  "topic": "Тест Модуля 1 — Задание 2. Словообразование",
+  "module": 1,
+  "text": "charge",
+  "translation": "Она ездила по деревне, пытаясь зарядить автомобильные аккумуляторы."
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 2. Словообразование#10",
+  "topic": "Тест Модуля 1 — Задание 2. Словообразование",
+  "module": 1,
+  "text": "vaccinated",
+  "translation": "Некоторые люди не были вакцинированы, потому что отказались."
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 3. Активный / пассивный залог#1",
+  "topic": "Тест Модуля 1 — Задание 3. Активный / пассивный залог",
+  "module": 1,
+  "text": "I experienced a lot of difficulties on my way home.",
+  "translation": "По дороге домой я столкнулся со множеством трудностей.",
+  "note": "experienced — Past Simple Active: подлежащее само испытывало трудности.",
+  "form": "Past Simple Active",
+  "formKey": "Past Simple Active"
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 3. Активный / пассивный залог#2",
+  "topic": "Тест Модуля 1 — Задание 3. Активный / пассивный залог",
+  "module": 1,
+  "text": "This coat has a special surface that repels water.",
+  "translation": "У этого пальто особая поверхность, отталкивающая воду.",
+  "note": "repels — Present Simple Active: поверхность отталкивает воду.",
+  "form": "Present Simple Active",
+  "formKey": "Present Simple Active"
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 3. Активный / пассивный залог#3",
+  "topic": "Тест Модуля 1 — Задание 3. Активный / пассивный залог",
+  "module": 1,
+  "text": "Very often Russia is associated with cold weather.",
+  "translation": "Очень часто Россию ассоциируют с холодной погодой.",
+  "note": "is associated — Present Simple Passive.",
+  "form": "Present Simple Passive",
+  "formKey": "Present Simple Passive"
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 3. Активный / пассивный залог#4",
+  "topic": "Тест Модуля 1 — Задание 3. Активный / пассивный залог",
+  "module": 1,
+  "text": "The north and south of the country are separated by a desert.",
+  "translation": "Север и юг страны разделены пустыней.",
+  "note": "are separated — Present Simple Passive.",
+  "form": "Present Simple Passive",
+  "formKey": "Present Simple Passive"
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 3. Активный / пассивный залог#5",
+  "topic": "Тест Модуля 1 — Задание 3. Активный / пассивный залог",
+  "module": 1,
+  "text": "This program can translate your e-mail into other languages.",
+  "translation": "Эта программа может переводить ваши электронные письма на другие языки.",
+  "note": "can translate — модальный глагол + активный инфинитив."
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 3. Активный / пассивный залог#6",
+  "topic": "Тест Модуля 1 — Задание 3. Активный / пассивный залог",
+  "module": 1,
+  "text": "Smart houses must accumulate solar energy.",
+  "translation": "Умные дома должны накапливать солнечную энергию.",
+  "note": "must accumulate — без to после must."
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 3. Активный / пассивный залог#7",
+  "topic": "Тест Модуля 1 — Задание 3. Активный / пассивный залог",
+  "module": 1,
+  "text": "The local people opposed the building of a nuclear power plant in their region.",
+  "translation": "Местные жители выступали против строительства АЭС в своём регионе.",
+  "note": "opposed — Past Simple Active; oppose здесь без предлога.",
+  "form": "Past Simple Active",
+  "formKey": "Past Simple Active"
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 3. Активный / пассивный залог#8",
+  "topic": "Тест Модуля 1 — Задание 3. Активный / пассивный залог",
+  "module": 1,
+  "text": "The two lakes are connected by a narrow canal.",
+  "translation": "Два озера соединены узким каналом.",
+  "note": "are connected — Present Simple Passive.",
+  "form": "Present Simple Passive",
+  "formKey": "Present Simple Passive"
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 3. Активный / пассивный залог#9",
+  "topic": "Тест Модуля 1 — Задание 3. Активный / пассивный залог",
+  "module": 1,
+  "text": "Accidents must be reported to a police officer.",
+  "translation": "О несчастных случаях необходимо сообщать сотруднику полиции.",
+  "note": "must be reported — модальный глагол + пассивный инфинитив."
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 3. Активный / пассивный залог#10",
+  "topic": "Тест Модуля 1 — Задание 3. Активный / пассивный залог",
+  "module": 1,
+  "text": "We have to maintain standards.",
+  "translation": "Мы должны поддерживать стандарты.",
+  "note": "have to maintain — эквивалент модального глагола; to сохраняется."
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 4. Both ... and; the former / the latter#1",
+  "topic": "Тест Модуля 1 — Задание 4. Both ... and; the former / the latter",
+  "module": 1,
+  "text": "Silver and copper are good conductors. The former is rather expensive, the latter is cheap.",
+  "translation": "Серебро и медь — хорошие проводники. Первое довольно дорогое, вторая дешёвая."
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 4. Both ... and; the former / the latter#2",
+  "topic": "Тест Модуля 1 — Задание 4. Both ... and; the former / the latter",
+  "module": 1,
+  "text": "The new equipment was both comfortable and economical.",
+  "translation": "Новое оборудование было и удобным, и экономичным."
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 4. Both ... and; the former / the latter#3",
+  "topic": "Тест Модуля 1 — Задание 4. Both ... and; the former / the latter",
+  "module": 1,
+  "text": "The group has investigated both the properties of the substance and its structure.",
+  "translation": "Группа исследовала как свойства вещества, так и его структуру."
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 4. Both ... and; the former / the latter#4",
+  "topic": "Тест Модуля 1 — Задание 4. Both ... and; the former / the latter",
+  "module": 1,
+  "text": "Of the two answers, the former is far better than the latter. / ... the latter is far better than the former.",
+  "translation": "Из двух ответов первый гораздо лучше второго. / Второй гораздо лучше первого. Оба варианта даны в ключах."
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 4. Both ... and; the former / the latter#5",
+  "topic": "Тест Модуля 1 — Задание 4. Both ... and; the former / the latter",
+  "module": 1,
+  "text": "Both Igor and Ivan passed the exam.",
+  "translation": "И Игорь, и Иван сдали экзамен."
+ }
+]

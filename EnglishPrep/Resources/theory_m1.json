@@ -1,0 +1,396 @@
+[
+ {
+  "id": "Модуль 1. Условные обозначения",
+  "title": "Модуль 1. Условные обозначения",
+  "blocks": [
+   {
+    "kind": "table",
+    "header": [
+     "Обозначение",
+     "Значение"
+    ],
+    "rows": [
+     [
+      "V / V1",
+      "Начальная форма: work, go"
+     ],
+     [
+      "V2",
+      "Прошедшая форма: worked, went"
+     ],
+     [
+      "V3 / Participle II",
+      "Причастие II: worked, gone; в формулах учебника иногда обозначено Ved"
+     ],
+     [
+      "V-ing",
+      "Форма на -ing: working"
+     ],
+     [
+      "Simple / Indefinite",
+      "Факт, регулярность или целостное событие"
+     ],
+     [
+      "Continuous",
+      "Процесс в определённый момент / период"
+     ],
+     [
+      "Perfect",
+      "Связь с моментом отсчёта, предшествование; не всегда завершённость"
+     ],
+     [
+      "Perfect Continuous",
+      "Длительность процесса до момента отсчёта"
+     ],
+     [
+      "Active / Passive",
+      "Действительный / страдательный залог"
+     ],
+     [
+      "Future-in-the-Past",
+      "Будущее с точки зрения прошлого: would + V"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "Модуль 1. Теория. Активный залог",
+  "title": "Модуль 1. Теория. Активный залог",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "В Active Voice подлежащее называет участника, который выполняет действие, или носителя состояния. При выборе времени сначала определите момент отсчёта (настоящее, прошлое, будущее), затем характер действия: факт, процесс, связь с результатом или длительность."
+   },
+   {
+    "kind": "table",
+    "header": [
+     "Время",
+     "Simple",
+     "Continuous",
+     "Perfect",
+     "Perfect Continuous"
+    ],
+    "rows": [
+     [
+      "Present",
+      "V / V-s",
+      "am/is/are + V-ing",
+      "have/has + V3",
+      "have/has been + V-ing"
+     ],
+     [
+      "Past",
+      "V2",
+      "was/were + V-ing",
+      "had + V3",
+      "had been + V-ing"
+     ],
+     [
+      "Future",
+      "will + V",
+      "will be + V-ing",
+      "will have + V3",
+      "will have been + V-ing"
+     ]
+    ]
+   },
+   {
+    "kind": "text",
+    "text": "Отрицание и вопрос в Present/Past Simple: do/does/did + V1 (кроме be и модальных глаголов). В остальных формах not ставится после первого вспомогательного глагола; он же выносится перед подлежащим в вопросе. He did not work. Did he work? Has he finished?"
+   },
+   {
+    "kind": "text",
+    "text": "Ориентиры: every day → Simple; now / at 5 yesterday → Continuous; already / yet / by the time → часто Perfect; for / since + процесс → часто Perfect Continuous. Это подсказки, а не жёсткие правила: know обычно не употребляется в Continuous; have known for years — Present Perfect."
+   },
+   {
+    "kind": "text",
+    "text": "Согласование времён: после said/knew будущее часто выражается would: will work → would work; will have finished → would have finished. В придаточных времени и условия о будущем обычно Present Simple: When he comes, we will start."
+   }
+  ]
+ },
+ {
+  "id": "Модуль 1. Теория. Пассивный залог",
+  "title": "Модуль 1. Теория. Пассивный залог",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Passive Voice: подлежащее обозначает того, на кого направлено действие. Формула: be в нужной форме + V3. Время выражают вспомогательные глаголы, смысловое причастие V3 не меняется. The engineer tested the device → The device was tested by the engineer."
+   },
+   {
+    "kind": "table",
+    "header": [
+     "Время",
+     "Simple Passive",
+     "Continuous Passive",
+     "Perfect Passive"
+    ],
+    "rows": [
+     [
+      "Present",
+      "am/is/are + V3",
+      "am/is/are being + V3",
+      "have/has been + V3"
+     ],
+     [
+      "Past",
+      "was/were + V3",
+      "was/were being + V3",
+      "had been + V3"
+     ],
+     [
+      "Future",
+      "will be + V3",
+      "В обычных учебных схемах не используется",
+      "will have been + V3"
+     ]
+    ]
+   },
+   {
+    "kind": "text",
+    "text": "Перевод: 1) краткое причастие — was built → был построен; 2) глагол на -ся — is built → строится; 3) неопределённо-личное предложение — is built → строят. Выбор зависит от контекста, а не только от английской формы."
+   },
+   {
+    "kind": "text",
+    "text": "Предложный пассив: предлог остаётся после английского глагола, но в русском перевод часто начинается с него: He was relied upon → На него полагались; The equipment was sent for → За оборудованием послали; The question was answered → На вопрос ответили. by + исполнитель: by the engineer — инженером; with + инструмент: with a tool — инструментом."
+   },
+   {
+    "kind": "text",
+    "text": "Важно: been + V-ing — Perfect Continuous Active (has been working); been + V3 — Perfect Passive (has been tested); being + V3 с личной формой be — Continuous Passive (is being tested). Отдельное supplied / applied без личной формы be может быть причастием-определением, а не сказуемым в Passive."
+   }
+  ]
+ },
+ {
+  "id": "Модуль 1. Теория. Модальные глаголы и эквиваленты",
+  "title": "Модуль 1. Теория. Модальные глаголы и эквиваленты",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "Модальные глаголы выражают способность, возможность, разрешение, необходимость, совет или предположение. После can, could, may, might, must, should употребляется инфинитив без to. Окончания -s нет; вопросы и отрицания образуются без do: Can he work? He must not enter."
+   },
+   {
+    "kind": "table",
+    "header": [
+     "Конструкция",
+     "Основное значение",
+     "Перевод / пример"
+    ],
+    "rows": [
+     [
+      "must + V",
+      "Необходимость; уверенный вывод о настоящем",
+      "must work — должен работать; must be tired — должно быть, устал"
+     ],
+     [
+      "must have + V3",
+      "Уверенный вывод о прошлом",
+      "must have forgotten — должно быть, забыл"
+     ],
+     [
+      "must not + V",
+      "Запрет",
+      "must not enter — нельзя входить"
+     ],
+     [
+      "need not / do not have to",
+      "Нет необходимости, не запрет",
+      "need not enter — не нужно входить"
+     ],
+     [
+      "should + V",
+      "Совет, требование инструкции, ожидаемое действие",
+      "should check — следует проверить"
+     ],
+     [
+      "should have + V3",
+      "Неисполненное должное действие в прошлом",
+      "should have checked — следовало проверить (но не проверил)"
+     ],
+     [
+      "have to + V",
+      "Необходимость по обстоятельствам",
+      "had to — пришлось; will have to — придётся"
+     ],
+     [
+      "be to + V",
+      "План, договорённость, предписание",
+      "was to come — должен был прийти по договорённости"
+     ],
+     [
+      "can / could + V",
+      "Способность, возможность; просьба",
+      "could run — мог бегать; Could you help? — не могли бы вы помочь?"
+     ],
+     [
+      "be able to + V",
+      "Способность в нужном времени",
+      "will be able to — сможет; was able to — сумел (при единичном успешном действии)"
+     ],
+     [
+      "may / might + V",
+      "Возможность, предположение; may — разрешение",
+      "may know — возможно, знает; may use — можно пользоваться"
+     ],
+     [
+      "may / might have + V3",
+      "Предположение о прошлом",
+      "might have lost — возможно, потерял"
+     ],
+     [
+      "be allowed / permitted to",
+      "Разрешение",
+      "was allowed to — разрешили; will be allowed to — разрешат"
+     ]
+    ]
+   },
+   {
+    "kind": "text",
+    "text": "Исправление общего правила из пособия: утверждение «модальные глаголы не имеют форм прошедшего времени» слишком категорично. Could употребляется, в частности, для способности в прошлом; might — при согласовании may и для вероятности. Для must в значении обязанности в прошлом обычно используется had to. Не всякое could обозначает прошлое: оно может выражать вежливую просьбу или гипотетическую возможность."
+   },
+   {
+    "kind": "table",
+    "header": [
+     "Инфинитив после модального глагола",
+     "Пример",
+     "Смысл"
+    ],
+    "rows": [
+     [
+      "Simple Active: V",
+      "must check",
+      "должен проверить"
+     ],
+     [
+      "Simple Passive: be + V3",
+      "must be checked",
+      "должен быть проверен"
+     ],
+     [
+      "Perfect Active: have + V3",
+      "must have checked",
+      "должно быть, проверил"
+     ],
+     [
+      "Perfect Passive: have been + V3",
+      "must have been checked",
+      "должно быть, был проверен"
+     ]
+    ]
+   },
+   {
+    "kind": "text",
+    "text": "Must have been checked — не Present Perfect Passive личного глагола. Это must + Perfect Passive Infinitive. В сочетании should have repaired перфектный инфинитив переносит действие в прошлое и обычно выражает упрёк. В научном тексте may be defined часто переводится «можно определить», а не «возможно, определяется»."
+   }
+  ]
+ },
+ {
+  "id": "Модуль 1. Трудности перевода из учебника",
+  "title": "Модуль 1. Трудности перевода из учебника",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "The + сравнительная степень ..., the + сравнительная степень ... = «чем ..., тем ...». The здесь — часть сравнительной конструкции, а не обычный определённый артикль. The harder you work, the better the results — Чем усерднее работаешь, тем лучше результаты."
+   }
+  ]
+ },
+ {
+  "id": "Модуль 1. Вопросы для повторения с краткими ответами",
+  "title": "Модуль 1. Вопросы для повторения с краткими ответами",
+  "blocks": [
+   {
+    "kind": "bullet",
+    "text": "1. Как образуется Passive Voice? — Личная форма be + V3; для Perfect — have/has/had been + V3; время определяется всей вспомогательной цепочкой."
+   },
+   {
+    "kind": "bullet",
+    "text": "2. Чем is repairing отличается от is being repaired? — is repairing — сам ремонтирует, Present Continuous Active; is being repaired — его ремонтируют, Present Continuous Passive."
+   },
+   {
+    "kind": "bullet",
+    "text": "3. Как различить has been working и has been repaired? — working: V-ing → Present Perfect Continuous Active; repaired: V3 → Present Perfect Passive."
+   },
+   {
+    "kind": "bullet",
+    "text": "4. Что обозначает Past Perfect? — Действие / состояние, предшествующее другому моменту в прошлом: had finished before he came."
+   },
+   {
+    "kind": "bullet",
+    "text": "5. Почему после when о будущем употребляется come, а не will come? — В придаточном времени обычно Present Simple: When he comes, we will start. Но в придаточном вопросительном это другое правило: I do not know when he will come."
+   },
+   {
+    "kind": "bullet",
+    "text": "6. Что означает will have to repair? — Придётся отремонтировать: will + have to, не Future Perfect."
+   },
+   {
+    "kind": "bullet",
+    "text": "7. Что означает must have repaired? — Должно быть, отремонтировал: must + Perfect Active Infinitive, уверенный вывод о прошлом."
+   },
+   {
+    "kind": "bullet",
+    "text": "8. Как перевести should have checked? — Следовало проверить, но этого, как правило, не сделали или сделали недостаточно хорошо."
+   },
+   {
+    "kind": "bullet",
+    "text": "9. Must not и need not — одно и то же? — Нет: must not — запрещено; need not — нет необходимости."
+   },
+   {
+    "kind": "bullet",
+    "text": "10. Чем could отличается от was able to? — Could часто описывает общую способность в прошлом; was able to подчёркивает конкретный достигнутый результат. В отрицательных предложениях обе формы могут выражать невозможность."
+   },
+   {
+    "kind": "bullet",
+    "text": "11. Как перевести was sent for? — За ним / за ней / за этим послали; send for — послать за."
+   },
+   {
+    "kind": "bullet",
+    "text": "12. Всегда ли may означает разрешение? — Нет: также возможность и предположение. may know — возможно, знает; may use — может пользоваться / разрешено пользоваться."
+   },
+   {
+    "kind": "bullet",
+    "text": "13. Как распознать пассивный инфинитив? — be + V3: can be used. Перфектный пассивный инфинитив — have been + V3: must have been used."
+   },
+   {
+    "kind": "bullet",
+    "text": "14. Что значит the former / the latter? — Первый / второй из двух ранее упомянутых объектов."
+   },
+   {
+    "kind": "bullet",
+    "text": "15. Как перевести both ... and и the ... the? — both ... and — как ... так и, и ... и; the ... the со сравнительными степенями — чем ... тем."
+   }
+  ]
+ },
+ {
+  "id": "Модуль 1. Типичные ловушки первого модуля",
+  "title": "Модуль 1. Типичные ловушки первого модуля",
+  "blocks": [
+   {
+    "kind": "text",
+    "text": "will have intelligence: have — обладать, Future Simple. will have developed: have — вспомогательный, Future Perfect."
+   },
+   {
+    "kind": "text",
+    "text": "must have enough energy: have — обладать. must have calculated: have + V3 — перфектный инфинитив."
+   },
+   {
+    "kind": "text",
+    "text": "has been valuable: valuable — прилагательное, не Passive. has been valued: valued — V3, Passive."
+   },
+   {
+    "kind": "text",
+    "text": "are economical means: именное сказуемое. are applied: пассивная конструкция."
+   },
+   {
+    "kind": "text",
+    "text": "Отрицательный субъект nobody / no one уже делает предложение отрицательным: Nobody was able to ..., без дополнительного not."
+   },
+   {
+    "kind": "text",
+    "text": "Слова by и for многозначны: by the engineer — исполнитель; by Friday — срок; for two hours — длительность; sent for — часть управления глагола."
+   },
+   {
+    "kind": "text",
+    "text": "Технические утверждения учебных упражнений не всегда точны. Грамматическая правильность предложения не подтверждает его физическое содержание. В разборе явно помечены наиболее заметные неточности."
+   }
+  ]
+ }
+]

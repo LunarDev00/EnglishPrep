@@ -2,14 +2,19 @@ import SwiftUI
 
 struct TheoryView: View {
     @Environment(Store.self) private var store
+    @AppStorage("module") private var module = 3
     @State private var confirmReset = false
 
     var body: some View {
         NavigationStack {
             List {
+                Section {
+                    ModulePicker(modules: store.modules, selection: $module)
+                }
                 Section("Разделы") {
-                    if store.theory.isEmpty { EmptyHint() }
-                    ForEach(store.theory) { chapter in
+                    let chapters = store.theory.filter { $0.module == module }
+                    if chapters.isEmpty { EmptyHint() }
+                    ForEach(chapters) { chapter in
                         NavigationLink(chapter.title) { TheoryChapterView(chapter: chapter) }
                     }
                 }

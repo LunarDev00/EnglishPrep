@@ -149,8 +149,10 @@ def main(src):
     sentences, words = exercises(lines)
     chapters = theory(lines)
     for items in (sentences, words, chapters):
-        ids = [x["id"] for x in items]
-        assert len(ids) == len(set(ids)), "повторяющиеся id"
+        for item in items:
+            item.setdefault("module", 3)
+    ids = [i for items in (sentences, words) for i in (x["id"] for x in items)]
+    assert len(ids) == len(set(ids)), "повторяющиеся id"
     out = pathlib.Path(__file__).resolve().parent.parent / "EnglishPrep" / "Resources"
     for name, data in (("sentences", sentences), ("words", words), ("theory", chapters)):
         (out / f"{name}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1))

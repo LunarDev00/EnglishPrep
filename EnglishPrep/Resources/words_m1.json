@@ -1,0 +1,569 @@
+[
+ {
+  "id": "Unit 1. Basic Concepts of Electricity#Basic",
+  "unit": "Unit 1. Basic Concepts of Electricity",
+  "module": 1,
+  "en": "Basic",
+  "ru": "основной"
+ },
+ {
+  "id": "Unit 1. Basic Concepts of Electricity#Concept",
+  "unit": "Unit 1. Basic Concepts of Electricity",
+  "module": 1,
+  "en": "Concept",
+  "ru": "понятие"
+ },
+ {
+  "id": "Unit 1. Basic Concepts of Electricity#Electricity",
+  "unit": "Unit 1. Basic Concepts of Electricity",
+  "module": 1,
+  "en": "Electricity",
+  "ru": "электричество"
+ },
+ {
+  "id": "Unit 1. Basic Concepts of Electricity#Mysteriously",
+  "unit": "Unit 1. Basic Concepts of Electricity",
+  "module": 1,
+  "en": "Mysteriously",
+  "ru": "таинственно; загадочным образом"
+ },
+ {
+  "id": "Unit 1. Basic Concepts of Electricity#Experience",
+  "unit": "Unit 1. Basic Concepts of Electricity",
+  "module": 1,
+  "en": "Experience",
+  "ru": "знать по опыту"
+ },
+ {
+  "id": "Unit 1. Basic Concepts of Electricity#Repel",
+  "unit": "Unit 1. Basic Concepts of Electricity",
+  "module": 1,
+  "en": "Repel",
+  "ru": "отталкивать"
+ },
+ {
+  "id": "Unit 1. Basic Concepts of Electricity#Attract",
+  "unit": "Unit 1. Basic Concepts of Electricity",
+  "module": 1,
+  "en": "Attract",
+  "ru": "притягивать"
+ },
+ {
+  "id": "Unit 1. Basic Concepts of Electricity#Property",
+  "unit": "Unit 1. Basic Concepts of Electricity",
+  "module": 1,
+  "en": "Property",
+  "ru": "свойство"
+ },
+ {
+  "id": "Unit 1. Basic Concepts of Electricity#Distinct",
+  "unit": "Unit 1. Basic Concepts of Electricity",
+  "module": 1,
+  "en": "Distinct",
+  "ru": "отдельный, различный"
+ },
+ {
+  "id": "Unit 1. Basic Concepts of Electricity#Phenomenon",
+  "unit": "Unit 1. Basic Concepts of Electricity",
+  "module": 1,
+  "en": "Phenomenon",
+  "ru": "явление, феномен"
+ },
+ {
+  "id": "Unit 1. Basic Concepts of Electricity#Definitely",
+  "unit": "Unit 1. Basic Concepts of Electricity",
+  "module": 1,
+  "en": "Definitely",
+  "ru": "точно, определенно"
+ },
+ {
+  "id": "Unit 1. Basic Concepts of Electricity#Fluid",
+  "unit": "Unit 1. Basic Concepts of Electricity",
+  "module": 1,
+  "en": "Fluid",
+  "ru": "жидкость"
+ },
+ {
+  "id": "Unit 1. Basic Concepts of Electricity#Object",
+  "unit": "Unit 1. Basic Concepts of Electricity",
+  "module": 1,
+  "en": "Object",
+  "ru": "объект"
+ },
+ {
+  "id": "Unit 1. Basic Concepts of Electricity#Certain",
+  "unit": "Unit 1. Basic Concepts of Electricity",
+  "module": 1,
+  "en": "Certain",
+  "ru": "определенный; некоторый"
+ },
+ {
+  "id": "Unit 1. Basic Concepts of Electricity#Force",
+  "unit": "Unit 1. Basic Concepts of Electricity",
+  "module": 1,
+  "en": "Force",
+  "ru": "сила"
+ },
+ {
+  "id": "Unit 1. Basic Concepts of Electricity#Evident",
+  "unit": "Unit 1. Basic Concepts of Electricity",
+  "module": 1,
+  "en": "Evident",
+  "ru": "очевидный; несомненный"
+ },
+ {
+  "id": "Unit 1. Basic Concepts of Electricity#Charge",
+  "unit": "Unit 1. Basic Concepts of Electricity",
+  "module": 1,
+  "en": "Charge",
+  "ru": "заряд"
+ },
+ {
+  "id": "Unit 1. Basic Concepts of Electricity#Researcher",
+  "unit": "Unit 1. Basic Concepts of Electricity",
+  "module": 1,
+  "en": "Researcher",
+  "ru": "исследователь, учёный"
+ },
+ {
+  "id": "Unit 1. Basic Concepts of Electricity#Transfer",
+  "unit": "Unit 1. Basic Concepts of Electricity",
+  "module": 1,
+  "en": "Transfer",
+  "ru": "перенос, перемещение"
+ },
+ {
+  "id": "Unit 1. Basic Concepts of Electricity#Come to a conclusion",
+  "unit": "Unit 1. Basic Concepts of Electricity",
+  "module": 1,
+  "en": "Come to a conclusion",
+  "ru": "прийти к заключению, сделать вывод"
+ },
+ {
+  "id": "Unit 1. Basic Concepts of Electricity#Exchange",
+  "unit": "Unit 1. Basic Concepts of Electricity",
+  "module": 1,
+  "en": "Exchange",
+  "ru": "обменивать(ся)"
+ },
+ {
+  "id": "Unit 1. Basic Concepts of Electricity#Excess",
+  "unit": "Unit 1. Basic Concepts of Electricity",
+  "module": 1,
+  "en": "Excess",
+  "ru": "избыток, излишнее количество"
+ },
+ {
+  "id": "Unit 1. Basic Concepts of Electricity#Deficiency",
+  "unit": "Unit 1. Basic Concepts of Electricity",
+  "module": 1,
+  "en": "Deficiency",
+  "ru": "недостаток, дефицит"
+ },
+ {
+  "id": "Unit 1. Basic Concepts of Electricity#Associate with",
+  "unit": "Unit 1. Basic Concepts of Electricity",
+  "module": 1,
+  "en": "Associate with",
+  "ru": "ассоциировать, связывать с (кем-л. / чем-л.)"
+ },
+ {
+  "id": "Unit 1. Basic Concepts of Electricity#Negative",
+  "unit": "Unit 1. Basic Concepts of Electricity",
+  "module": 1,
+  "en": "Negative",
+  "ru": "отрицательный"
+ },
+ {
+  "id": "Unit 1. Basic Concepts of Electricity#Positive",
+  "unit": "Unit 1. Basic Concepts of Electricity",
+  "module": 1,
+  "en": "Positive",
+  "ru": "положительный"
+ },
+ {
+  "id": "Unit 2. Electric Fields#Require",
+  "unit": "Unit 2. Electric Fields",
+  "module": 1,
+  "en": "Require",
+  "ru": "требовать, нуждаться"
+ },
+ {
+  "id": "Unit 2. Electric Fields#Separate",
+  "unit": "Unit 2. Electric Fields",
+  "module": 1,
+  "en": "Separate",
+  "ru": "отделять, разделять"
+ },
+ {
+  "id": "Unit 2. Electric Fields#Conductor",
+  "unit": "Unit 2. Electric Fields",
+  "module": 1,
+  "en": "Conductor",
+  "ru": "проводник"
+ },
+ {
+  "id": "Unit 2. Electric Fields#Electric field",
+  "unit": "Unit 2. Electric Fields",
+  "module": 1,
+  "en": "Electric field",
+  "ru": "электрическое поле"
+ },
+ {
+  "id": "Unit 2. Electric Fields#Voltage",
+  "unit": "Unit 2. Electric Fields",
+  "module": 1,
+  "en": "Voltage",
+  "ru": "напряжение"
+ },
+ {
+  "id": "Unit 2. Electric Fields#Current",
+  "unit": "Unit 2. Electric Fields",
+  "module": 1,
+  "en": "Current",
+  "ru": "ток"
+ },
+ {
+  "id": "Unit 2. Electric Fields#Resistance",
+  "unit": "Unit 2. Electric Fields",
+  "module": 1,
+  "en": "Resistance",
+  "ru": "сопротивление"
+ },
+ {
+  "id": "Unit 2. Electric Fields#Path",
+  "unit": "Unit 2. Electric Fields",
+  "module": 1,
+  "en": "Path",
+  "ru": "путь, ветвь"
+ },
+ {
+  "id": "Unit 2. Electric Fields#Circuit",
+  "unit": "Unit 2. Electric Fields",
+  "module": 1,
+  "en": "Circuit",
+  "ru": "цепь, контур электрической цепи."
+ },
+ {
+  "id": "Unit 2. Electric Fields#Particle",
+  "unit": "Unit 2. Electric Fields",
+  "module": 1,
+  "en": "Particle",
+  "ru": "частица"
+ },
+ {
+  "id": "Unit 2. Electric Fields#Matter",
+  "unit": "Unit 2. Electric Fields",
+  "module": 1,
+  "en": "Matter",
+  "ru": "материя"
+ },
+ {
+  "id": "Unit 2. Electric Fields#Relative",
+  "unit": "Unit 2. Electric Fields",
+  "module": 1,
+  "en": "Relative",
+  "ru": "относительный"
+ },
+ {
+  "id": "Unit 2. Electric Fields#Substance",
+  "unit": "Unit 2. Electric Fields",
+  "module": 1,
+  "en": "Substance",
+  "ru": "вещество"
+ },
+ {
+  "id": "Unit 2. Electric Fields#In terms of",
+  "unit": "Unit 2. Electric Fields",
+  "module": 1,
+  "en": "In terms of",
+  "ru": "с точки зрения"
+ },
+ {
+  "id": "Unit 2. Electric Fields#Lines of the field",
+  "unit": "Unit 2. Electric Fields",
+  "module": 1,
+  "en": "Lines of the field",
+  "ru": "силовые линии"
+ },
+ {
+  "id": "Unit 2. Electric Fields#Indicate",
+  "unit": "Unit 2. Electric Fields",
+  "module": 1,
+  "en": "Indicate",
+  "ru": "указывать"
+ },
+ {
+  "id": "Unit 2. Electric Fields#Amount",
+  "unit": "Unit 2. Electric Fields",
+  "module": 1,
+  "en": "Amount",
+  "ru": "величина, количество (чего-либо)"
+ },
+ {
+  "id": "Unit 2. Electric Fields#Quantity",
+  "unit": "Unit 2. Electric Fields",
+  "module": 1,
+  "en": "Quantity",
+  "ru": "количество"
+ },
+ {
+  "id": "Unit 2. Electric Fields#Motion",
+  "unit": "Unit 2. Electric Fields",
+  "module": 1,
+  "en": "Motion",
+  "ru": "движение"
+ },
+ {
+  "id": "Unit 2. Electric Fields#Oppose",
+  "unit": "Unit 2. Electric Fields",
+  "module": 1,
+  "en": "Oppose",
+  "ru": "оказывать сопротивление"
+ },
+ {
+  "id": "Unit 2. Electric Fields#Equal",
+  "unit": "Unit 2. Electric Fields",
+  "module": 1,
+  "en": "Equal",
+  "ru": "равный"
+ },
+ {
+  "id": "Unit 2. Electric Fields#Connect",
+  "unit": "Unit 2. Electric Fields",
+  "module": 1,
+  "en": "Connect",
+  "ru": "соединять; связывать; объединять"
+ },
+ {
+  "id": "Unit 2. Electric Fields#Continuous current",
+  "unit": "Unit 2. Electric Fields",
+  "module": 1,
+  "en": "Continuous current",
+  "ru": "постоянный ток"
+ },
+ {
+  "id": "Unit 2. Electric Fields#Add",
+  "unit": "Unit 2. Electric Fields",
+  "module": 1,
+  "en": "Add",
+  "ru": "добавить"
+ },
+ {
+  "id": "Unit 2. Electric Fields#Directly proportional",
+  "unit": "Unit 2. Electric Fields",
+  "module": 1,
+  "en": "Directly proportional",
+  "ru": "прямо пропорцио нальный"
+ },
+ {
+  "id": "Unit 3. Capacitors#Capacitor^ n.)",
+  "unit": "Unit 3. Capacitors",
+  "module": 1,
+  "en": "Capacitor^ n.)",
+  "ru": "конденсатор"
+ },
+ {
+  "id": "Unit 3. Capacitors#Plate",
+  "unit": "Unit 3. Capacitors",
+  "module": 1,
+  "en": "Plate",
+  "ru": "пластина, анод"
+ },
+ {
+  "id": "Unit 3. Capacitors#Circular",
+  "unit": "Unit 3. Capacitors",
+  "module": 1,
+  "en": "Circular",
+  "ru": "круглый, круговой"
+ },
+ {
+  "id": "Unit 3. Capacitors#Flexible",
+  "unit": "Unit 3. Capacitors",
+  "module": 1,
+  "en": "Flexible",
+  "ru": "гибкий"
+ },
+ {
+  "id": "Unit 3. Capacitors#Value",
+  "unit": "Unit 3. Capacitors",
+  "module": 1,
+  "en": "Value",
+  "ru": "величина, значение"
+ },
+ {
+  "id": "Unit 3. Capacitors#Gap",
+  "unit": "Unit 3. Capacitors",
+  "module": 1,
+  "en": "Gap",
+  "ru": "зазор, промежуток"
+ },
+ {
+  "id": "Unit 3. Capacitors#Wire",
+  "unit": "Unit 3. Capacitors",
+  "module": 1,
+  "en": "Wire",
+  "ru": "провод, проводник"
+ },
+ {
+  "id": "Unit 3. Capacitors#Attach to",
+  "unit": "Unit 3. Capacitors",
+  "module": 1,
+  "en": "Attach to",
+  "ru": "прикреплять к чему-либо"
+ },
+ {
+  "id": "Unit 3. Capacitors#Develop",
+  "unit": "Unit 3. Capacitors",
+  "module": 1,
+  "en": "Develop",
+  "ru": "разрабатывать, развивать"
+ },
+ {
+  "id": "Unit 3. Capacitors#Establish",
+  "unit": "Unit 3. Capacitors",
+  "module": 1,
+  "en": "Establish",
+  "ru": "установить(ся), основывать"
+ },
+ {
+  "id": "Unit 3. Capacitors#Represent",
+  "unit": "Unit 3. Capacitors",
+  "module": 1,
+  "en": "Represent",
+  "ru": "представлять"
+ },
+ {
+  "id": "Unit 3. Capacitors#Store",
+  "unit": "Unit 3. Capacitors",
+  "module": 1,
+  "en": "Store",
+  "ru": "хранить, сохранять"
+ },
+ {
+  "id": "Unit 3. Capacitors#Accumulate",
+  "unit": "Unit 3. Capacitors",
+  "module": 1,
+  "en": "Accumulate",
+  "ru": "накапливать"
+ },
+ {
+  "id": "Unit 3. Capacitors#Resistor",
+  "unit": "Unit 3. Capacitors",
+  "module": 1,
+  "en": "Resistor",
+  "ru": "резистор, сопротивление"
+ },
+ {
+  "id": "Unit 3. Capacitors#Potential difference",
+  "unit": "Unit 3. Capacitors",
+  "module": 1,
+  "en": "Potential difference",
+  "ru": "разность потенциалов"
+ },
+ {
+  "id": "Unit 3. Capacitors#Increase",
+  "unit": "Unit 3. Capacitors",
+  "module": 1,
+  "en": "Increase",
+  "ru": "увеличивать(ся)"
+ },
+ {
+  "id": "Unit 3. Capacitors#Decrease",
+  "unit": "Unit 3. Capacitors",
+  "module": 1,
+  "en": "Decrease",
+  "ru": "снижать(ся), уменьшать(ся)"
+ },
+ {
+  "id": "Unit 3. Capacitors#Supply",
+  "unit": "Unit 3. Capacitors",
+  "module": 1,
+  "en": "Supply",
+  "ru": "подавать, поставлять"
+ },
+ {
+  "id": "Unit 3. Capacitors#Source",
+  "unit": "Unit 3. Capacitors",
+  "module": 1,
+  "en": "Source",
+  "ru": "источник"
+ },
+ {
+  "id": "Unit 3. Capacitors#Result in",
+  "unit": "Unit 3. Capacitors",
+  "module": 1,
+  "en": "Result in",
+  "ru": "приводить к чему-либо, иметь что-либо в ре зультате"
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 1. Слова#attract",
+  "unit": "Тест Модуля 1 — Задание 1. Слова",
+  "module": 1,
+  "en": "attract",
+  "ru": "притягивать"
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 1. Слова#repel",
+  "unit": "Тест Модуля 1 — Задание 1. Слова",
+  "module": 1,
+  "en": "repel",
+  "ru": "отталкивать"
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 1. Слова#connect",
+  "unit": "Тест Модуля 1 — Задание 1. Слова",
+  "module": 1,
+  "en": "connect",
+  "ru": "соединять"
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 1. Слова#develop",
+  "unit": "Тест Модуля 1 — Задание 1. Слова",
+  "module": 1,
+  "en": "develop",
+  "ru": "разрабатывать"
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 1. Слова#store",
+  "unit": "Тест Модуля 1 — Задание 1. Слова",
+  "module": 1,
+  "en": "store",
+  "ru": "хранить, сохранять"
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 1. Слова#maintain",
+  "unit": "Тест Модуля 1 — Задание 1. Слова",
+  "module": 1,
+  "en": "maintain",
+  "ru": "поддерживать"
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 1. Слова#increase",
+  "unit": "Тест Модуля 1 — Задание 1. Слова",
+  "module": 1,
+  "en": "increase",
+  "ru": "увеличивать(ся)"
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 1. Слова#supply",
+  "unit": "Тест Модуля 1 — Задание 1. Слова",
+  "module": 1,
+  "en": "supply",
+  "ru": "подавать, поставлять"
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 1. Слова#result in",
+  "unit": "Тест Модуля 1 — Задание 1. Слова",
+  "module": 1,
+  "en": "result in",
+  "ru": "приводить к"
+ },
+ {
+  "id": "Тест Модуля 1 — Задание 1. Слова#release",
+  "unit": "Тест Модуля 1 — Задание 1. Слова",
+  "module": 1,
+  "en": "release",
+  "ru": "высвобождать"
+ }
+]

@@ -326,13 +326,16 @@ struct GrammarQuizView: View {
     @Environment(Store.self) private var store
     let sentences: [Sentence]
     let kind: Kind
+    var prompt = "Какая форма у выделенного слова?"
+    var navTitle = "Форма"
     @State private var queue: [Sentence] = []
     @State private var index = 0
     @State private var picked: String?
     @State private var correct = 0
 
     private var pool: [Sentence] { sentences.filter { key($0) != nil } }
-    private var options: [String] { kind == .form ? Grammar.forms : Grammar.functions }
+    /// Варианты — все формы (или функции), которые встречаются в выбранном наборе.
+    private var options: [String] { Array(Set(pool.compactMap(key))).sorted() }
 
     private func key(_ s: Sentence) -> String? { kind == .form ? s.formKey : s.functionKey }
 
@@ -346,7 +349,7 @@ struct GrammarQuizView: View {
                     CounterBar(index: index, total: queue.count)
                     ScrollView {
                         VStack(alignment: .leading, spacing: 12) {
-                            Text(kind == .form ? "Какая форма у выделенного слова?" : "Какая функция у выделенного слова?")
+                            Text(prompt)
                                 .font(.subheadline).foregroundStyle(.secondary)
                             Text(s.attributed).font(.title3)
                             if picked != nil {
@@ -372,7 +375,7 @@ struct GrammarQuizView: View {
                 }
             }
         }
-        .navigationTitle(kind == .form ? "Форма" : "Функция")
+        .navigationTitle(navTitle)
         .onAppear { if queue.isEmpty { start() } }
     }
 

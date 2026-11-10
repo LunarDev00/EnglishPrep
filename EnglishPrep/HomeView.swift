@@ -15,8 +15,23 @@ struct HomeView: View {
     private var tabs: some View {
         TabView {
             Tab("Слова", systemImage: "character.book.closed") { WordsHome() }
-            Tab("Герундий", systemImage: "text.word.spacing") { SentencesHome() }
+            Tab("Грамматика", systemImage: "text.word.spacing") { SentencesHome() }
             Tab("Теория", systemImage: "lightbulb") { TheoryView() }
+        }
+    }
+}
+
+/// Переключатель между модулями («Модуль 1», «Модуль 3» и т. д.).
+struct ModulePicker: View {
+    let modules: [Int]
+    @Binding var selection: Int
+
+    var body: some View {
+        if modules.count > 1 {
+            Picker("Модуль", selection: $selection) {
+                ForEach(modules, id: \.self) { Text("Модуль \($0)").tag($0) }
+            }
+            .pickerStyle(.segmented)
         }
     }
 }
@@ -53,15 +68,18 @@ struct ProgressRow: View {
 
 struct WordsHome: View {
     @Environment(Store.self) private var store
+    @AppStorage("module") private var module = 3
     @State private var unit: String?
 
-    private var words: [Word] { store.words.filter { unit == nil || $0.unit == unit } }
+    private var words: [Word] { store.words.filter { $0.module == module && (unit == nil || $0.unit == unit) } }
+    private var units: [String] { store.uniqueUnits(store.words.filter { $0.module == module }) }
 
     var body: some View {
         NavigationStack {
             List {
                 Section {
-                    SectionPicker(all: store.units, selection: $unit)
+                    ModulePicker(modules: store.modules, selection: $module)
+                    SectionPicker(all: units, selection: $unit)
                     ProgressRow(learned: words.filter { store.isLearned($0.id) }.count, total: words.count)
                 }
                 Section("Тренировка") {
@@ -102,26 +120,38 @@ struct WordsHome: View {
 
 struct SentencesHome: View {
     @Environment(Store.self) private var store
+    @AppStorage("module") private var module = 3
     @State private var topic: String?
 
-    private var sentences: [Sentence] { store.sentences.filter { topic == nil || $0.topic == topic } }
+    private var sentences: [Sentence] { store.sentences.filter { $0.module == module && (topic == nil || $0.topic == topic) } }
+    private var isModule1: Bool { module == 1 }
 
     var body: some View {
         NavigationStack {
             List {
                 Section {
-                    SectionPicker(all: store.topics, selection: $topic)
+                    ModulePicker(modules: store.modules, selection: $module)
+                    SectionPicker(all: topics, selection: $topic)
                     ProgressRow(learned: sentences.filter { store.isLearned($0.id) }.count, total: sentences.count)
                 }
                 Section("Тренировка") {
                     NavigationLink { SentenceCardsView(sentences: sentences) } label: {
                         Label("Перевод предложений", systemImage: "text.bubble")
                     }
-                    NavigationLink { GrammarQuizView(sentences: sentences, kind: .form) } label: {
-                        Label("Определи форму герундия", systemImage: "puzzlepiece")
+                    NavigationLink {
+                        isModule1
+                            ? GrammarQuizView(sentences: sentences, kind: .form,
+                                              prompt: "Какие время и залог у сказуемого?",
+                                              navTitle: "Время и залог")
+                            : GrammarQuizView(sentences: sentences, kind: .form)
+                    } label: {
+                        Label(isModule1 ? "Определи время и залог" : "Определи форму герундия",
+                              systemImage: "puzzlepiece")
                     }
-                    NavigationLink { GrammarQuizView(sentences: sentences, kind: .function) } label: {
-                        Label("Определи функцию", systemImage: "arrow.triangle.branch")
+                    if !isModule1 {
+                        NavigationLink { GrammarQuizView(sentences: sentences, kind: .function) } label: {
+                            Label("Определи функцию", systemImage: "arrow.triangle.branch")
+                        }
                     }
                 }
                 Section("Все предложения") {
@@ -132,8 +162,14 @@ struct SentencesHome: View {
                     }
                 }
             }
-            .navigationTitle("Герундий")
+            .navigationTitle("Грамматика")
+            .onChange(of: module) { topic = nil }
         }
+    }
+
+    private var topics: [String] {
+        var seen = Set<String>()
+        return store.sentences.filter { $0.module == module }.map(\.topic).filter { seen.insert($0).inserted }
     }
 }
 

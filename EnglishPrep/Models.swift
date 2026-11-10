@@ -4,6 +4,7 @@ import Observation
 
 struct Word: Codable, Identifiable, Hashable {
     let id: String
+    let module: Int
     let unit: String
     let en: String
     let ru: String
@@ -24,6 +25,7 @@ struct Word: Codable, Identifiable, Hashable {
 struct Sentence: Codable, Identifiable, Hashable {
     let id: String
     let topic: String
+    let module: Int
     let text: String
     let translation: String
     let form: String
@@ -51,6 +53,7 @@ enum Grammar {
 struct TheoryChapter: Codable, Identifiable, Hashable {
     let id: String
     let title: String
+    let module: Int
     let blocks: [TheoryBlock]
 }
 
@@ -79,20 +82,27 @@ final class Store {
     private let key = "scores"
 
     init() {
-        words = Self.load("words")
-        sentences = Self.load("sentences")
-        theory = Self.load("theory")
+        words = Self.load("words", "words_m1")
+        sentences = Self.load("sentences", "sentences_m1")
+        theory = Self.load("theory", "theory_m1")
         scores = (UserDefaults.standard.dictionary(forKey: key) as? [String: Int]) ?? [:]
     }
 
-    private static func load<T: Decodable>(_ name: String) -> [T] {
-        guard let url = Bundle.main.url(forResource: name, withExtension: "json"),
-              let data = try? Data(contentsOf: url) else { return [] }
-        return (try? JSONDecoder().decode([T].self, from: data)) ?? []
+    private static func load<T: Decodable>(_ names: String...) -> [T] {
+        names.flatMap { name -> [T] in
+            guard let url = Bundle.main.url(forResource: name, withExtension: "json"),
+                  let data = try? Data(contentsOf: url) else { return [] }
+            return (try? JSONDecoder().decode([T].self, from: data)) ?? []
+        }
     }
 
     var units: [String] { unique(words.map(\.unit)) }
     var topics: [String] { unique(sentences.map(\.topic)) }
+    /// 1 и 3: модули, по которым есть материал.
+    var modules: [Int] {
+        var seen = Set<Int>()
+        return (words.map(\.module) + sentences.map(\.module) + theory.map(\.module)).sorted().filter { seen.insert($0).inserted }
+    }
 
     func score(_ id: String) -> Int { scores[id] ?? 0 }
     func isLearned(_ id: String) -> Bool { score(id) >= 3 }
@@ -115,6 +125,13 @@ final class Store {
     private func unique(_ a: [String]) -> [String] {
         var seen = Set<String>()
         return a.filter { seen.insert($0).inserted }
+    }
+}
+
+extension Store {
+    func uniqueUnits(_ w: [Word]) -> [String] {
+        var seen = Set<String>()
+        return w.map(\.unit).filter { seen.insert($0).inserted }
     }
 }
 
