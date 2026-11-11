@@ -96,7 +96,7 @@ def sentences_words(lines):
         n = c[0]
         if kind == "sentence":
             s = {"id": f"{topic}#{n}", "topic": topic, "module": MODULE,
-                 "text": c[1], "translation": c[2]}
+                 "text": c[1], "translation": c[2], "form": "", "function": ""}
             if len(c) > 3:
                 s["note"] = c[3]
                 key = form_key(c[3], voice)
@@ -131,7 +131,7 @@ def chapters(lines):
                 title = re.sub(r"^\d+\.\s*", "", section)  # «1. Теория.» → «Теория.»
                 title = re.sub(r"\s*\(.*?\)\s*$", "", title) if "Условные" not in title else title
                 chapter = {"id": f"Модуль {MODULE}. {title}",
-                           "title": f"Модуль {MODULE}. {title}", "blocks": []}
+                           "title": f"Модуль {MODULE}. {title}", "module": MODULE, "blocks": []}
                 out.append(chapter)
             continue
         if chapter is None:
