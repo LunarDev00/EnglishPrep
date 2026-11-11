@@ -357,17 +357,18 @@ struct GrammarQuizView: View {
                                 Text(s.translation)
                                 Text(kind == .form ? s.form : s.function).font(.subheadline).foregroundStyle(.secondary)
                             }
+                            // Вариантов бывает много (времена Модуля 1) — скроллим вместе с разбором
+                            VStack(spacing: 10) {
+                                ForEach(options, id: \.self) { o in
+                                    OptionButton(title: o, state: state(o, answer)) { pick(o, s, answer) }
+                                        .disabled(picked != nil)
+                                }
+                            }
+                            .padding(.top, 8)
                         }
                         .frame(maxWidth: .infinity, alignment: .leading)
                         .padding()
                     }
-                    VStack(spacing: 10) {
-                        ForEach(options, id: \.self) { o in
-                            OptionButton(title: o, state: state(o, answer)) { pick(o, s, answer) }
-                                .disabled(picked != nil)
-                        }
-                    }
-                    .padding(.horizontal)
                     Button("Дальше") { picked = nil; index += 1 }
                         .buttonStyle(.borderedProminent).controlSize(.large)
                         .opacity(picked == nil ? 0 : 1)
