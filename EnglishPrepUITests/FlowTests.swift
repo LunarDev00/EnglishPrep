@@ -12,6 +12,24 @@ final class FlowTests: XCTestCase {
 
     private func back() { app.navigationBars.buttons.firstMatch.tap() }
 
+    /// Выбор модуля в меню «Модуль N · Название».
+    @discardableResult
+    @MainActor
+    private func selectModule(_ n: Int) -> Bool {
+        let name = ["", "Энергетика", "Электротехника", "Теплоэнергетика", "Возобновляемые источники",
+                    "Радиотехника", "Электроника", "Цифровые технологии", "Выдающиеся учёные"][n]
+        let label = "Модуль \(n) · \(name)"
+        guard let picker = app.buttons["modulePicker"].exists ? app.buttons["modulePicker"]
+              : app.buttons.matching(NSPredicate(format: "label CONTAINS 'Модуль'")).firstMatch as XCUIElement?,
+              picker.waitForExistence(timeout: 2) else { return false }
+        if picker.label.contains(label) { return true }  // уже выбран
+        picker.tap()
+        let option = app.buttons[label]
+        guard option.waitForExistence(timeout: 2) else { return false }
+        option.tap()
+        return true
+    }
+
     private func answerOption(_ screen: String) {
         app.buttons[screen].tap()
         let option = app.buttons.matching(identifier: "option").element(boundBy: 1)
@@ -58,8 +76,7 @@ final class FlowTests: XCTestCase {
     func testGerund() {
         app.tabBars.buttons["Грамматика"].tap()
         // Убеждаемся, что выбран Модуль 3
-        let module3 = app.segmentedControls.buttons["Модуль 3"]
-        if module3.waitForExistence(timeout: 2) { module3.tap() }
+        selectModule(3)
         answerOption("Определи форму герундия")
         answerOption("Определи функцию")
 
@@ -80,16 +97,14 @@ final class FlowTests: XCTestCase {
     @MainActor
     func testSectionPickerAndTheory() {
         app.tabBars.buttons["Грамматика"].tap()
-        // Прошлые тесты могли оставить Модуль 1 в UserDefaults
-        let module3 = app.segmentedControls.buttons["Модуль 3"]
-        if module3.waitForExistence(timeout: 2) { module3.tap() }
+        // Прошлые тесты могли оставить другой модуль в UserDefaults
+        selectModule(3)
         app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Раздел'")).firstMatch.tap()
         app.buttons["Unit 9. Set expressions and Prepositions (с. 102–104) — Ex. 1"].tap()
         XCTAssertTrue(app.staticTexts.containing(NSPredicate(format: "label ENDSWITH 'из 15'")).firstMatch.exists, "фильтр по юниту не работает")
 
         app.tabBars.buttons["Теория"].tap()
-        let module3Theory = app.segmentedControls.buttons["Модуль 3"]
-        if module3Theory.waitForExistence(timeout: 2) { module3Theory.tap() }
+        selectModule(3)
         app.buttons["Обозначения и функции"].tap()
         XCTAssertTrue(app.staticTexts["G Perfect Passive"].waitForExistence(timeout: 2), "глава теории пустая")
         back()
@@ -102,12 +117,27 @@ final class FlowTests: XCTestCase {
     }
 
     @MainActor
+    func testModule2() {
+        // Новый модуль из PDF «разбор всех модулей»: причастие, словарь, теория
+        app.tabBars.buttons["Грамматика"].tap()
+        XCTAssertTrue(selectModule(2), "нет переключателя модулей")
+        XCTAssertTrue(app.buttons["Определи форму причастия"].waitForExistence(timeout: 3), "нет теста на причастие")
+        answerOption("Определи форму причастия")
+
+        app.tabBars.buttons["Теория"].tap()
+        selectModule(2)
+        let chapter = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Тема 2.'")).firstMatch
+        XCTAssertTrue(chapter.waitForExistence(timeout: 3), "глав теории Модуля 2 нет")
+        chapter.tap()
+        XCTAssertTrue(app.staticTexts.firstMatch.exists)
+        back()
+    }
+
+    @MainActor
     func testModule1() {
         // Грамматика: переключение на Модуль 1 показывает его предложения и тест
         app.tabBars.buttons["Грамматика"].tap()
-        let module1 = app.segmentedControls.buttons["Модуль 1"]
-        XCTAssertTrue(module1.waitForExistence(timeout: 3), "нет переключателя модулей")
-        module1.tap()
+        XCTAssertTrue(selectModule(1), "нет переключателя модулей")
 
         let row = app.buttons.matching(NSPredicate(format: "label CONTAINS 'Computers have successfully been converting'")).firstMatch
         XCTAssertTrue(row.waitForExistence(timeout: 3), "предложений Модуля 1 нет в списке")
@@ -117,7 +147,7 @@ final class FlowTests: XCTestCase {
 
         // Теория Модуля 1: главы с материалом
         app.tabBars.buttons["Теория"].tap()
-        app.segmentedControls.buttons["Модуль 1"].tap()
+        selectModule(1)
         XCTAssertTrue(app.buttons["Модуль 1. Условные обозначения"].waitForExistence(timeout: 3), "глав теории Модуля 1 нет")
         app.buttons["Модуль 1. Условные обозначения"].tap()
         XCTAssertTrue(app.staticTexts["Начальная форма: work, go"].waitForExistence(timeout: 2), "глава теории пустая")
@@ -125,7 +155,7 @@ final class FlowTests: XCTestCase {
 
         // Слова Модуля 1: свой словарь
         app.tabBars.buttons["Слова"].tap()
-        app.segmentedControls.buttons["Модуль 1"].tap()
+        selectModule(1)
         let word = app.staticTexts.matching(NSPredicate(format: "label CONTAINS 'конденсатор' OR label CONTAINS 'Конденсатор'")).firstMatch
         for _ in 0..<8 where !word.exists { app.swipeUp() }
         XCTAssertTrue(word.waitForExistence(timeout: 2), "слов Модуля 1 нет")

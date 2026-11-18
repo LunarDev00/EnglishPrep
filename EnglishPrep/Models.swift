@@ -8,6 +8,8 @@ struct Word: Codable, Identifiable, Hashable {
     let unit: String
     let en: String
     let ru: String
+    /// Подсказка по употреблению (для «трудных выражений»).
+    let note: String?
 
     /// Слово без пометки части речи: «relate (v.)» → «relate», «refer (to) (v.)» → «refer (to)».
     var bare: String {
@@ -49,6 +51,32 @@ enum Grammar {
     static let functions = ["подлежащее", "часть сказуемого", "прямое дополнение", "предложное дополнение", "определение", "обстоятельство"]
 }
 
+/// Модули учебника: названия и тест «определи …» для грамматики.
+enum Modules {
+    struct Quiz {
+        let label: String    // строка меню тренировок
+        let title: String    // заголовок экрана
+        let prompt: String   // вопрос над предложением
+    }
+
+    static let names = [
+        1: "Энергетика", 2: "Электротехника", 3: "Теплоэнергетика",
+        4: "Возобновляемые источники", 5: "Радиотехника", 6: "Электроника",
+        7: "Цифровые технологии", 8: "Выдающиеся учёные",
+    ]
+
+    static let quizzes = [
+        1: Quiz(label: "Определи время и залог", title: "Время и залог", prompt: "Какие время и залог у сказуемого?"),
+        2: Quiz(label: "Определи форму причастия", title: "Причастие", prompt: "Какая форма у выделенного слова?"),
+        3: Quiz(label: "Определи форму герундия", title: "Форма", prompt: "Какая форма у выделенного слова?"),
+        4: Quiz(label: "Определи конструкцию", title: "Конструкция", prompt: "Какая конструкция в предложении?"),
+        5: Quiz(label: "Определи функцию инфинитива", title: "Функция инфинитива", prompt: "Какая функция у инфинитива?"),
+        6: Quiz(label: "Определи способ выражения определения", title: "Определение", prompt: "Чем выражено определение?"),
+        7: Quiz(label: "Определи тип условия", title: "Тип условия", prompt: "Какой это тип условного предложения?"),
+        8: Quiz(label: "Определи тип придаточного", title: "Тип придаточного", prompt: "Какой это тип придаточного?"),
+    ]
+}
+
 /// Глава теории из документа: абзацы, пункты списка и таблицы.
 struct TheoryChapter: Codable, Identifiable, Hashable {
     let id: String
@@ -82,9 +110,9 @@ final class Store {
     private let key = "scores"
 
     init() {
-        words = Self.load("words", "words_m1")
-        sentences = Self.load("sentences", "sentences_m1")
-        theory = Self.load("theory", "theory_m1")
+        words = Self.load("words", "words_m1", "words_all")
+        sentences = Self.load("sentences", "sentences_m1", "sentences_all")
+        theory = Self.load("theory", "theory_m1", "theory_all")
         scores = (UserDefaults.standard.dictionary(forKey: key) as? [String: Int]) ?? [:]
     }
 

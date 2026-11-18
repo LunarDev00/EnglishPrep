@@ -1,0 +1,2310 @@
+[
+ {
+  "id": "m2:Unit 4:Ohm’s law",
+  "module": 2,
+  "unit": "Unit 4",
+  "en": "Ohm’s law",
+  "ru": "закон Ома"
+ },
+ {
+  "id": "m2:Unit 4:electric circuit",
+  "module": 2,
+  "unit": "Unit 4",
+  "en": "electric circuit",
+  "ru": "электрическая цепь"
+ },
+ {
+  "id": "m2:Unit 4:electromotive force (e.m.f.)",
+  "module": 2,
+  "unit": "Unit 4",
+  "en": "electromotive force (e.m.f.)",
+  "ru": "электродвижущая сила (ЭДС)"
+ },
+ {
+  "id": "m2:Unit 4:amp (ampere)",
+  "module": 2,
+  "unit": "Unit 4",
+  "en": "amp (ampere)",
+  "ru": "ампер"
+ },
+ {
+  "id": "m2:Unit 4:volt",
+  "module": 2,
+  "unit": "Unit 4",
+  "en": "volt",
+  "ru": "вольт"
+ },
+ {
+  "id": "m2:Unit 4:ohm",
+  "module": 2,
+  "unit": "Unit 4",
+  "en": "ohm",
+  "ru": "ом"
+ },
+ {
+  "id": "m2:Unit 4:friction",
+  "module": 2,
+  "unit": "Unit 4",
+  "en": "friction",
+  "ru": "трение"
+ },
+ {
+  "id": "m2:Unit 4:equation",
+  "module": 2,
+  "unit": "Unit 4",
+  "en": "equation",
+  "ru": "уравнение"
+ },
+ {
+  "id": "m2:Unit 4:relate",
+  "module": 2,
+  "unit": "Unit 4",
+  "en": "relate",
+  "ru": "иметь отношение, быть связанным"
+ },
+ {
+  "id": "m2:Unit 4:pipe",
+  "module": 2,
+  "unit": "Unit 4",
+  "en": "pipe",
+  "ru": "труба"
+ },
+ {
+  "id": "m2:Unit 4:exist",
+  "module": 2,
+  "unit": "Unit 4",
+  "en": "exist",
+  "ru": "существовать, иметься в природе"
+ },
+ {
+  "id": "m2:Unit 4:particular",
+  "module": 2,
+  "unit": "Unit 4",
+  "en": "particular",
+  "ru": "особенный, особый"
+ },
+ {
+  "id": "m2:Unit 4:meaning",
+  "module": 2,
+  "unit": "Unit 4",
+  "en": "meaning",
+  "ru": "значение, смысл"
+ },
+ {
+  "id": "m2:Unit 4:degree",
+  "module": 2,
+  "unit": "Unit 4",
+  "en": "degree",
+  "ru": "степень, уровень; градус"
+ },
+ {
+  "id": "m2:Unit 4:properly",
+  "module": 2,
+  "unit": "Unit 4",
+  "en": "properly",
+  "ru": "должным образом, как следует, правильно"
+ },
+ {
+  "id": "m2:Unit 4:For this reason",
+  "module": 2,
+  "unit": "Unit 4",
+  "en": "For this reason",
+  "ru": "поэтому, по этой причине"
+ },
+ {
+  "id": "m2:Unit 4:meaningful",
+  "module": 2,
+  "unit": "Unit 4",
+  "en": "meaningful",
+  "ru": "значительный, значимый, важный"
+ },
+ {
+  "id": "m2:Unit 5:permanent magnet",
+  "module": 2,
+  "unit": "Unit 5",
+  "en": "permanent magnet",
+  "ru": "постоянный магнит"
+ },
+ {
+  "id": "m2:Unit 5:magnetite",
+  "module": 2,
+  "unit": "Unit 5",
+  "en": "magnetite",
+  "ru": "магнетит"
+ },
+ {
+  "id": "m2:Unit 5:iron",
+  "module": 2,
+  "unit": "Unit 5",
+  "en": "iron",
+  "ru": "железо"
+ },
+ {
+  "id": "m2:Unit 5:magnetic pole",
+  "module": 2,
+  "unit": "Unit 5",
+  "en": "magnetic pole",
+  "ru": "магнитный полюс"
+ },
+ {
+  "id": "m2:Unit 5:north pole / south pole",
+  "module": 2,
+  "unit": "Unit 5",
+  "en": "north pole / south pole",
+  "ru": "северный / южный полюс"
+ },
+ {
+  "id": "m2:Unit 5:magnetic field",
+  "module": 2,
+  "unit": "Unit 5",
+  "en": "magnetic field",
+  "ru": "магнитное поле"
+ },
+ {
+  "id": "m2:Unit 5:static electricity",
+  "module": 2,
+  "unit": "Unit 5",
+  "en": "static electricity",
+  "ru": "статическое электричество"
+ },
+ {
+  "id": "m2:Unit 5:magnetize",
+  "module": 2,
+  "unit": "Unit 5",
+  "en": "magnetize",
+  "ru": "намагничивать"
+ },
+ {
+  "id": "m2:Unit 5:possess",
+  "module": 2,
+  "unit": "Unit 5",
+  "en": "possess",
+  "ru": "иметь, обладать, располагать"
+ },
+ {
+  "id": "m2:Unit 5:record",
+  "module": 2,
+  "unit": "Unit 5",
+  "en": "record",
+  "ru": "запись"
+ },
+ {
+  "id": "m2:Unit 5:tend",
+  "module": 2,
+  "unit": "Unit 5",
+  "en": "tend",
+  "ru": "иметь тенденцию (к чему-л.)"
+ },
+ {
+  "id": "m2:Unit 5:direction",
+  "module": 2,
+  "unit": "Unit 5",
+  "en": "direction",
+  "ru": "направление"
+ },
+ {
+  "id": "m2:Unit 5:suspend",
+  "module": 2,
+  "unit": "Unit 5",
+  "en": "suspend",
+  "ru": "подвешивать"
+ },
+ {
+  "id": "m2:Unit 5:reveal",
+  "module": 2,
+  "unit": "Unit 5",
+  "en": "reveal",
+  "ru": "открывать; обнаруживать"
+ },
+ {
+  "id": "m2:Unit 5:denote",
+  "module": 2,
+  "unit": "Unit 5",
+  "en": "denote",
+  "ru": "обозначать"
+ },
+ {
+  "id": "m2:Unit 5:isolate",
+  "module": 2,
+  "unit": "Unit 5",
+  "en": "isolate",
+  "ru": "изолировать"
+ },
+ {
+  "id": "m2:Unit 5:theorize",
+  "module": 2,
+  "unit": "Unit 5",
+  "en": "theorize",
+  "ru": "теоретически предсказывать"
+ },
+ {
+  "id": "m2:Unit 6:relay",
+  "module": 2,
+  "unit": "Unit 6",
+  "en": "relay",
+  "ru": "реле"
+ },
+ {
+  "id": "m2:Unit 6:coil",
+  "module": 2,
+  "unit": "Unit 6",
+  "en": "coil",
+  "ru": "катушка"
+ },
+ {
+  "id": "m2:Unit 6:inductor",
+  "module": 2,
+  "unit": "Unit 6",
+  "en": "inductor",
+  "ru": "катушка индуктивности, индуктор"
+ },
+ {
+  "id": "m2:Unit 6:magnetic core",
+  "module": 2,
+  "unit": "Unit 6",
+  "en": "magnetic core",
+  "ru": "магнитный сердечник"
+ },
+ {
+  "id": "m2:Unit 6:solenoid",
+  "module": 2,
+  "unit": "Unit 6",
+  "en": "solenoid",
+  "ru": "соленоид"
+ },
+ {
+  "id": "m2:Unit 6:armature",
+  "module": 2,
+  "unit": "Unit 6",
+  "en": "armature",
+  "ru": "якорь"
+ },
+ {
+  "id": "m2:Unit 6:direct current (DC)",
+  "module": 2,
+  "unit": "Unit 6",
+  "en": "direct current (DC)",
+  "ru": "постоянный ток"
+ },
+ {
+  "id": "m2:Unit 6:alternating current (AC)",
+  "module": 2,
+  "unit": "Unit 6",
+  "en": "alternating current (AC)",
+  "ru": "переменный ток"
+ },
+ {
+  "id": "m2:Unit 6:load",
+  "module": 2,
+  "unit": "Unit 6",
+  "en": "load",
+  "ru": "нагрузка"
+ },
+ {
+  "id": "m2:Unit 6:spark",
+  "module": 2,
+  "unit": "Unit 6",
+  "en": "spark",
+  "ru": "искра, искрить"
+ },
+ {
+  "id": "m2:Unit 6:orient",
+  "module": 2,
+  "unit": "Unit 6",
+  "en": "orient",
+  "ru": "ориентировать, задавать направление"
+ },
+ {
+  "id": "m2:Unit 6:strength",
+  "module": 2,
+  "unit": "Unit 6",
+  "en": "strength",
+  "ru": "сила, интенсивность, мощность"
+ },
+ {
+  "id": "m2:Unit 6:core",
+  "module": 2,
+  "unit": "Unit 6",
+  "en": "core",
+  "ru": "сердечник"
+ },
+ {
+  "id": "m2:Unit 6:exert",
+  "module": 2,
+  "unit": "Unit 6",
+  "en": "exert",
+  "ru": "прилагать (силу), оказывать действие"
+ },
+ {
+  "id": "m2:Unit 6:switch",
+  "module": 2,
+  "unit": "Unit 6",
+  "en": "switch",
+  "ru": "выключатель, переключатель"
+ },
+ {
+  "id": "m2:Unit 6:energize",
+  "module": 2,
+  "unit": "Unit 6",
+  "en": "energize",
+  "ru": "подать напряжение"
+ },
+ {
+  "id": "m2:Unit 6:valve",
+  "module": 2,
+  "unit": "Unit 6",
+  "en": "valve",
+  "ru": "вентиль; клапан"
+ },
+ {
+  "id": "m2:Unit 6:consume",
+  "module": 2,
+  "unit": "Unit 6",
+  "en": "consume",
+  "ru": "потреблять"
+ },
+ {
+  "id": "m2:Трудные выражения:on the one hand … on the other hand",
+  "module": 2,
+  "unit": "Трудные выражения",
+  "en": "on the one hand … on the other hand",
+  "ru": "с одной стороны…, с другой стороны…",
+  "note": "Вводит сопоставление; буквально слово hand не переводится."
+ },
+ {
+  "id": "m2:Трудные выражения:electromotive force",
+  "module": 2,
+  "unit": "Трудные выражения",
+  "en": "electromotive force",
+  "ru": "электродвижущая сила (ЭДС)",
+  "note": "Несмотря на слово force, ЭДС измеряют в вольтах."
+ },
+ {
+  "id": "m2:Трудные выражения:cross-section of the wire",
+  "module": 2,
+  "unit": "Трудные выражения",
+  "en": "cross-section of the wire",
+  "ru": "поперечное сечение провода",
+  "note": "«Площадь» добавляй, когда имеется в виду area of the cross-section."
+ },
+ {
+  "id": "m2:Трудные выражения:having carried out",
+  "module": 2,
+  "unit": "Трудные выражения",
+  "en": "having carried out",
+  "ru": "выполнив; после того как выполнили",
+  "note": "Перфектное причастие показывает, что действие завершилось раньше другого."
+ },
+ {
+  "id": "m2:Трудные выражения:the very beginning",
+  "module": 2,
+  "unit": "Трудные выражения",
+  "en": "the very beginning",
+  "ru": "самое начало",
+  "note": "Very с определённым артиклем усиливает существительное."
+ },
+ {
+  "id": "m2:Трудные выражения:the example referred to",
+  "module": 2,
+  "unit": "Трудные выражения",
+  "en": "the example referred to",
+  "ru": "пример, на который сослались",
+  "note": "Предлог to обязателен в английской конструкции, но в переводе переносится к «который»."
+ },
+ {
+  "id": "m2:Трудные выражения:magnetic pole",
+  "module": 2,
+  "unit": "Трудные выражения",
+  "en": "magnetic pole",
+  "ru": "магнитный полюс",
+  "note": "Pole не следует заменять словом «полярность»."
+ },
+ {
+  "id": "m2:Трудные выражения:magnetic core",
+  "module": 2,
+  "unit": "Трудные выражения",
+  "en": "magnetic core",
+  "ru": "магнитный сердечник",
+  "note": "В описании катушки core не «ядро»."
+ },
+ {
+  "id": "m2:Трудные выражения:armature",
+  "module": 2,
+  "unit": "Трудные выражения",
+  "en": "armature",
+  "ru": "якорь; подвижная часть реле",
+  "note": "Контекст реле отличает этот термин от арматуры строительной конструкции."
+ },
+ {
+  "id": "m2:Трудные выражения:the construction … completed",
+  "module": 2,
+  "unit": "Трудные выражения",
+  "en": "the construction … completed",
+  "ru": "после того как строительство … завершилось",
+  "note": "Собственное подлежащее construction указывает на независимый оборот."
+ },
+ {
+  "id": "m4:Unit 10:renewable",
+  "module": 4,
+  "unit": "Unit 10",
+  "en": "renewable",
+  "ru": "возобновляемый"
+ },
+ {
+  "id": "m4:Unit 10:exhaustible",
+  "module": 4,
+  "unit": "Unit 10",
+  "en": "exhaustible",
+  "ru": "исчерпаемый"
+ },
+ {
+  "id": "m4:Unit 10:biomass",
+  "module": 4,
+  "unit": "Unit 10",
+  "en": "biomass",
+  "ru": "биомасса"
+ },
+ {
+  "id": "m4:Unit 10:fossil fuel",
+  "module": 4,
+  "unit": "Unit 10",
+  "en": "fossil fuel",
+  "ru": "ископаемое топливо"
+ },
+ {
+  "id": "m4:Unit 10:petroleum",
+  "module": 4,
+  "unit": "Unit 10",
+  "en": "petroleum",
+  "ru": "нефть, не gasoline «бензин»"
+ },
+ {
+  "id": "m4:Unit 10:carbon dioxide",
+  "module": 4,
+  "unit": "Unit 10",
+  "en": "carbon dioxide",
+  "ru": "диоксид углерода"
+ },
+ {
+  "id": "m4:Unit 10:emission",
+  "module": 4,
+  "unit": "Unit 10",
+  "en": "emission",
+  "ru": "выброс, испускание"
+ },
+ {
+  "id": "m4:Unit 10:turbine",
+  "module": 4,
+  "unit": "Unit 10",
+  "en": "turbine",
+  "ru": "турбина"
+ },
+ {
+  "id": "m4:Unit 10:dam",
+  "module": 4,
+  "unit": "Unit 10",
+  "en": "dam",
+  "ru": "плотина"
+ },
+ {
+  "id": "m4:Unit 10:tidal power plant",
+  "module": 4,
+  "unit": "Unit 10",
+  "en": "tidal power plant",
+  "ru": "приливная электростанция"
+ },
+ {
+  "id": "m4:Unit 10:regenerate",
+  "module": 4,
+  "unit": "Unit 10",
+  "en": "regenerate",
+  "ru": "воспроизводить"
+ },
+ {
+  "id": "m4:Unit 10:heating",
+  "module": 4,
+  "unit": "Unit 10",
+  "en": "heating",
+  "ru": "подогрев"
+ },
+ {
+  "id": "m4:Unit 10:cooling",
+  "module": 4,
+  "unit": "Unit 10",
+  "en": "cooling",
+  "ru": "охлаждение"
+ },
+ {
+  "id": "m4:Unit 10:contribution",
+  "module": 4,
+  "unit": "Unit 10",
+  "en": "contribution",
+  "ru": "вклад"
+ },
+ {
+  "id": "m4:Unit 10:access",
+  "module": 4,
+  "unit": "Unit 10",
+  "en": "access",
+  "ru": "доступ"
+ },
+ {
+  "id": "m4:Unit 10:surface",
+  "module": 4,
+  "unit": "Unit 10",
+  "en": "surface",
+  "ru": "поверхность"
+ },
+ {
+  "id": "m4:Unit 10:operate",
+  "module": 4,
+  "unit": "Unit 10",
+  "en": "operate",
+  "ru": "действовать; работать; управлять"
+ },
+ {
+  "id": "m4:Unit 10:Photovoltaic system",
+  "module": 4,
+  "unit": "Unit 10",
+  "en": "Photovoltaic system",
+  "ru": "фотоэлектрическая система"
+ },
+ {
+  "id": "m4:Unit 10:Remote area",
+  "module": 4,
+  "unit": "Unit 10",
+  "en": "Remote area",
+  "ru": "удалённая область"
+ },
+ {
+  "id": "m4:Unit 11:solar cell",
+  "module": 4,
+  "unit": "Unit 11",
+  "en": "solar cell",
+  "ru": "солнечный элемент, фотоэлемент"
+ },
+ {
+  "id": "m4:Unit 11:photovoltaic system",
+  "module": 4,
+  "unit": "Unit 11",
+  "en": "photovoltaic system",
+  "ru": "фотоэлектрическая система"
+ },
+ {
+  "id": "m4:Unit 11:absorption",
+  "module": 4,
+  "unit": "Unit 11",
+  "en": "absorption",
+  "ru": "поглощение"
+ },
+ {
+  "id": "m4:Unit 11:ionization",
+  "module": 4,
+  "unit": "Unit 11",
+  "en": "ionization",
+  "ru": "ионизация"
+ },
+ {
+  "id": "m4:Unit 11:crystal",
+  "module": 4,
+  "unit": "Unit 11",
+  "en": "crystal",
+  "ru": "кристалл"
+ },
+ {
+  "id": "m4:Unit 11:photon",
+  "module": 4,
+  "unit": "Unit 11",
+  "en": "photon",
+  "ru": "фотон"
+ },
+ {
+  "id": "m4:Unit 11:lattice",
+  "module": 4,
+  "unit": "Unit 11",
+  "en": "lattice",
+  "ru": "кристаллическая решётка"
+ },
+ {
+  "id": "m4:Unit 11:external circuit",
+  "module": 4,
+  "unit": "Unit 11",
+  "en": "external circuit",
+  "ru": "внешняя цепь"
+ },
+ {
+  "id": "m4:Unit 11:conductivity",
+  "module": 4,
+  "unit": "Unit 11",
+  "en": "conductivity",
+  "ru": "электропроводность"
+ },
+ {
+  "id": "m4:Unit 11:Solar electric cell",
+  "module": 4,
+  "unit": "Unit 11",
+  "en": "Solar electric cell",
+  "ru": "солнечная электрическая батарея"
+ },
+ {
+  "id": "m4:Unit 11:convert",
+  "module": 4,
+  "unit": "Unit 11",
+  "en": "convert",
+  "ru": "преобразовывать"
+ },
+ {
+  "id": "m4:Unit 11:state",
+  "module": 4,
+  "unit": "Unit 11",
+  "en": "state",
+  "ru": "состояние"
+ },
+ {
+  "id": "m4:Unit 11:pole",
+  "module": 4,
+  "unit": "Unit 11",
+  "en": "pole",
+  "ru": "полюс"
+ },
+ {
+  "id": "m4:Unit 11:Open circuit",
+  "module": 4,
+  "unit": "Unit 11",
+  "en": "Open circuit",
+  "ru": "обрыв в цепи (холостой ход)"
+ },
+ {
+  "id": "m4:Трудные выражения:fossil fuel",
+  "module": 4,
+  "unit": "Трудные выражения",
+  "en": "fossil fuel",
+  "ru": "ископаемое топливо",
+  "note": "Coal, petroleum и natural gas относятся к этой категории."
+ },
+ {
+  "id": "m4:Трудные выражения:petroleum",
+  "module": 4,
+  "unit": "Трудные выражения",
+  "en": "petroleum",
+  "ru": "нефть",
+  "note": "Не «бензин»; бензин обычно gasoline или petrol."
+ },
+ {
+  "id": "m4:Трудные выражения:be due to",
+  "module": 4,
+  "unit": "Трудные выражения",
+  "en": "be due to",
+  "ru": "быть обусловленным; происходить из-за",
+  "note": "Показывает причину. Сравни be due to arrive: «должен прибыть»."
+ },
+ {
+  "id": "m4:Трудные выражения:that of light",
+  "module": 4,
+  "unit": "Трудные выражения",
+  "en": "that of light",
+  "ru": "скорость света",
+  "note": "В выражении velocity approaching that of light слово that заменяет velocity."
+ },
+ {
+  "id": "m4:Трудные выражения:be fed with uranium",
+  "module": 4,
+  "unit": "Трудные выражения",
+  "en": "be fed with uranium",
+  "ru": "загружаться ураном; получать уран в качестве топлива",
+  "note": "Значение глагола feed определяется устройством, о котором идёт речь."
+ },
+ {
+  "id": "m4:Трудные выражения:distinguish between A and B",
+  "module": 4,
+  "unit": "Трудные выражения",
+  "en": "distinguish between A and B",
+  "ru": "различать A и B",
+  "note": "Не копируй предлог between как «между», если используешь глагол «различать»."
+ },
+ {
+  "id": "m4:Трудные выражения:like charges / unlike charges",
+  "module": 4,
+  "unit": "Трудные выражения",
+  "en": "like charges / unlike charges",
+  "ru": "одноимённые / разноимённые заряды",
+  "note": "Like и unlike описывают знак заряда."
+ },
+ {
+  "id": "m4:Трудные выражения:hole",
+  "module": 4,
+  "unit": "Трудные выражения",
+  "en": "hole",
+  "ru": "дырка",
+  "note": "В физике полупроводников это носитель заряда, а не физическое отверстие."
+ },
+ {
+  "id": "m5:Unit 12:electromagnetic radiation",
+  "module": 5,
+  "unit": "Unit 12",
+  "en": "electromagnetic radiation",
+  "ru": "электромагнитное излучение"
+ },
+ {
+  "id": "m5:Unit 12:transmission line",
+  "module": 5,
+  "unit": "Unit 12",
+  "en": "transmission line",
+  "ru": "линия передачи"
+ },
+ {
+  "id": "m5:Unit 12:printed circuit board (PCB)",
+  "module": 5,
+  "unit": "Unit 12",
+  "en": "printed circuit board (PCB)",
+  "ru": "печатная плата"
+ },
+ {
+  "id": "m5:Unit 12:RF communication",
+  "module": 5,
+  "unit": "Unit 12",
+  "en": "RF communication",
+  "ru": "радиочастотная связь"
+ },
+ {
+  "id": "m5:Unit 12:electrical circuitry",
+  "module": 5,
+  "unit": "Unit 12",
+  "en": "electrical circuitry",
+  "ru": "электрические цепи, схемотехника"
+ },
+ {
+  "id": "m5:Unit 12:sound wave",
+  "module": 5,
+  "unit": "Unit 12",
+  "en": "sound wave",
+  "ru": "звуковая волна"
+ },
+ {
+  "id": "m5:Unit 12:impedance",
+  "module": 5,
+  "unit": "Unit 12",
+  "en": "impedance",
+  "ru": "полное сопротивление, импеданс"
+ },
+ {
+  "id": "m5:Unit 12:propagate",
+  "module": 5,
+  "unit": "Unit 12",
+  "en": "propagate",
+  "ru": "распространяться"
+ },
+ {
+  "id": "m5:Unit 12:magnitude",
+  "module": 5,
+  "unit": "Unit 12",
+  "en": "magnitude",
+  "ru": "величина, модуль"
+ },
+ {
+  "id": "m5:Unit 12:radiation",
+  "module": 5,
+  "unit": "Unit 12",
+  "en": "radiation",
+  "ru": "излучение; радиация; облучение"
+ },
+ {
+  "id": "m5:Unit 12:transfer",
+  "module": 5,
+  "unit": "Unit 12",
+  "en": "transfer",
+  "ru": "передавать; перевести; перенести"
+ },
+ {
+  "id": "m5:Unit 12:constraints",
+  "module": 5,
+  "unit": "Unit 12",
+  "en": "constraints",
+  "ru": "ограничения; препятствия"
+ },
+ {
+  "id": "m5:Unit 12:incorporate",
+  "module": 5,
+  "unit": "Unit 12",
+  "en": "incorporate",
+  "ru": "включить (в состав чего-л.); объединять"
+ },
+ {
+  "id": "m5:Unit 12:Sound waves",
+  "module": 5,
+  "unit": "Unit 12",
+  "en": "Sound waves",
+  "ru": "звуковые волны; звуковые колебания"
+ },
+ {
+  "id": "m5:Unit 12:Make sure",
+  "module": 5,
+  "unit": "Unit 12",
+  "en": "Make sure",
+  "ru": "убедиться; удостовериться; обеспечить"
+ },
+ {
+  "id": "m5:Unit 12:standpoint",
+  "module": 5,
+  "unit": "Unit 12",
+  "en": "standpoint",
+  "ru": "точка зрения; позиция; план; аспект"
+ },
+ {
+  "id": "m5:Unit 12:mutual",
+  "module": 5,
+  "unit": "Unit 12",
+  "en": "mutual",
+  "ru": "взаимный; совместный"
+ },
+ {
+  "id": "m5:Unit 13:satellite",
+  "module": 5,
+  "unit": "Unit 13",
+  "en": "satellite",
+  "ru": "спутник"
+ },
+ {
+  "id": "m5:Unit 13:artificial",
+  "module": 5,
+  "unit": "Unit 13",
+  "en": "artificial",
+  "ru": "искусственный"
+ },
+ {
+  "id": "m5:Unit 13:approximately",
+  "module": 5,
+  "unit": "Unit 13",
+  "en": "approximately",
+  "ru": "приблизительно"
+ },
+ {
+  "id": "m5:Unit 13:digital signal",
+  "module": 5,
+  "unit": "Unit 13",
+  "en": "digital signal",
+  "ru": "цифровой сигнал"
+ },
+ {
+  "id": "m5:Unit 13:ancillary equipment",
+  "module": 5,
+  "unit": "Unit 13",
+  "en": "ancillary equipment",
+  "ru": "вспомогательное оборудование"
+ },
+ {
+  "id": "m5:Unit 13:handheld",
+  "module": 5,
+  "unit": "Unit 13",
+  "en": "handheld",
+  "ru": "портативный, ручной"
+ },
+ {
+  "id": "m5:Unit 13:altitude",
+  "module": 5,
+  "unit": "Unit 13",
+  "en": "altitude",
+  "ru": "высота"
+ },
+ {
+  "id": "m5:Unit 13:rotation",
+  "module": 5,
+  "unit": "Unit 13",
+  "en": "rotation",
+  "ru": "вращение"
+ },
+ {
+  "id": "m5:Unit 13:coverage",
+  "module": 5,
+  "unit": "Unit 13",
+  "en": "coverage",
+  "ru": "охват, зона покрытия"
+ },
+ {
+  "id": "m5:Unit 13:orbit",
+  "module": 5,
+  "unit": "Unit 13",
+  "en": "orbit",
+  "ru": "вращаться или двигаться по орбите"
+ },
+ {
+  "id": "m5:Unit 13:relay",
+  "module": 5,
+  "unit": "Unit 13",
+  "en": "relay",
+  "ru": "зд. передавать, транслировать"
+ },
+ {
+  "id": "m5:Unit 13:data",
+  "module": 5,
+  "unit": "Unit 13",
+  "en": "data",
+  "ru": "данные, информация, сведения, факты"
+ },
+ {
+  "id": "m5:Unit 13:launch",
+  "module": 5,
+  "unit": "Unit 13",
+  "en": "launch",
+  "ru": "запускать; начинать"
+ },
+ {
+  "id": "m5:Unit 13:diameter",
+  "module": 5,
+  "unit": "Unit 13",
+  "en": "diameter",
+  "ru": "диаметр"
+ },
+ {
+  "id": "m5:Unit 13:revolution",
+  "module": 5,
+  "unit": "Unit 13",
+  "en": "revolution",
+  "ru": "вращение, оборот (вокруг другого предмета)"
+ },
+ {
+  "id": "m5:Unit 13:traveling wave tube amplifier",
+  "module": 5,
+  "unit": "Unit 13",
+  "en": "traveling wave tube amplifier",
+  "ru": "усилитель трубки для передачи волн"
+ },
+ {
+  "id": "m5:Unit 14:aerial / antenna",
+  "module": 5,
+  "unit": "Unit 14",
+  "en": "aerial / antenna",
+  "ru": "антенна"
+ },
+ {
+  "id": "m5:Unit 14:reflector",
+  "module": 5,
+  "unit": "Unit 14",
+  "en": "reflector",
+  "ru": "отражатель"
+ },
+ {
+  "id": "m5:Unit 14:transmitter",
+  "module": 5,
+  "unit": "Unit 14",
+  "en": "transmitter",
+  "ru": "передатчик"
+ },
+ {
+  "id": "m5:Unit 14:rod",
+  "module": 5,
+  "unit": "Unit 14",
+  "en": "rod",
+  "ru": "стержень"
+ },
+ {
+  "id": "m5:Unit 14:induction coil",
+  "module": 5,
+  "unit": "Unit 14",
+  "en": "induction coil",
+  "ru": "индукционная катушка"
+ },
+ {
+  "id": "m5:Unit 14:oscillating current",
+  "module": 5,
+  "unit": "Unit 14",
+  "en": "oscillating current",
+  "ru": "колебательный ток"
+ },
+ {
+  "id": "m5:Unit 14:waveguide",
+  "module": 5,
+  "unit": "Unit 14",
+  "en": "waveguide",
+  "ru": "волновод"
+ },
+ {
+  "id": "m5:Unit 14:frequency modulation (FM)",
+  "module": 5,
+  "unit": "Unit 14",
+  "en": "frequency modulation (FM)",
+  "ru": "частотная модуляция"
+ },
+ {
+  "id": "m5:Unit 14:wavelength",
+  "module": 5,
+  "unit": "Unit 14",
+  "en": "wavelength",
+  "ru": "длина волны"
+ },
+ {
+  "id": "m5:Unit 14:dipole",
+  "module": 5,
+  "unit": "Unit 14",
+  "en": "dipole",
+  "ru": "диполь, дипольная антенна"
+ },
+ {
+  "id": "m5:Unit 14:Oscillating currents",
+  "module": 5,
+  "unit": "Unit 14",
+  "en": "Oscillating currents",
+  "ru": "колебательные токи"
+ },
+ {
+  "id": "m5:Unit 14:waveguides",
+  "module": 5,
+  "unit": "Unit 14",
+  "en": "waveguides",
+  "ru": "волновод"
+ },
+ {
+  "id": "m5:Unit 14:adjust",
+  "module": 5,
+  "unit": "Unit 14",
+  "en": "adjust",
+  "ru": "регулировать, устанавливать, приспосабливать"
+ },
+ {
+  "id": "m5:Unit 14:linear",
+  "module": 5,
+  "unit": "Unit 14",
+  "en": "linear",
+  "ru": "линейный"
+ },
+ {
+  "id": "m5:Unit 14:planar",
+  "module": 5,
+  "unit": "Unit 14",
+  "en": "planar",
+  "ru": "плоский, плоскостной, планарный"
+ },
+ {
+  "id": "m5:Unit 14:lens antenna",
+  "module": 5,
+  "unit": "Unit 14",
+  "en": "lens antenna",
+  "ru": "линзовая антенна; антенна-линза"
+ },
+ {
+  "id": "m5:Unit 14:loop of wire",
+  "module": 5,
+  "unit": "Unit 14",
+  "en": "loop of wire",
+  "ru": "проволочная петля"
+ },
+ {
+  "id": "m5:Unit 14:horn antenna",
+  "module": 5,
+  "unit": "Unit 14",
+  "en": "horn antenna",
+  "ru": "рупорная антенна"
+ },
+ {
+  "id": "m5:Трудные выражения:printed circuit board",
+  "module": 5,
+  "unit": "Трудные выражения",
+  "en": "printed circuit board",
+  "ru": "печатная плата",
+  "note": "Сокращение: PCB. Не дословно «доска с печатной схемой»."
+ },
+ {
+  "id": "m5:Трудные выражения:transmission line",
+  "module": 5,
+  "unit": "Трудные выражения",
+  "en": "transmission line",
+  "ru": "линия передачи",
+  "note": "В радиотехническом контексте передаёт электромагнитную энергию или сигнал."
+ },
+ {
+  "id": "m5:Трудные выражения:impedance",
+  "module": 5,
+  "unit": "Трудные выражения",
+  "en": "impedance",
+  "ru": "импеданс, полное сопротивление",
+  "note": "Не всегда взаимозаменяемо с resistance, обозначающим активное сопротивление."
+ },
+ {
+  "id": "m5:Трудные выражения:by means of",
+  "module": 5,
+  "unit": "Трудные выражения",
+  "en": "by means of",
+  "ru": "с помощью, посредством",
+  "note": "Инструмент или способ выполнения действия."
+ },
+ {
+  "id": "m5:Трудные выражения:ancillary equipment",
+  "module": 5,
+  "unit": "Трудные выражения",
+  "en": "ancillary equipment",
+  "ru": "вспомогательное оборудование",
+  "note": "Equipment неисчисляемое; в русском не требуется множественное число."
+ },
+ {
+  "id": "m5:Трудные выражения:expect the installations to be used",
+  "module": 5,
+  "unit": "Трудные выражения",
+  "en": "expect the installations to be used",
+  "ru": "ожидать, что установки будут использованы",
+  "note": "Комплекс Object + инфинитив передаётся придаточным с «что»."
+ },
+ {
+  "id": "m5:Трудные выражения:magnetic flux",
+  "module": 5,
+  "unit": "Трудные выражения",
+  "en": "magnetic flux",
+  "ru": "магнитный поток",
+  "note": "Не путай с magnetic flux density: магнитной индукцией."
+ },
+ {
+  "id": "m5:Трудные выражения:be found to change",
+  "module": 5,
+  "unit": "Трудные выражения",
+  "en": "be found to change",
+  "ru": "как выяснилось, изменяться",
+  "note": "В русском безличный оборот часто естественнее буквального пассива."
+ },
+ {
+  "id": "m5:Трудные выражения:waveguide",
+  "module": 5,
+  "unit": "Трудные выражения",
+  "en": "waveguide",
+  "ru": "волновод",
+  "note": "Устройство для направленного распространения волн."
+ },
+ {
+  "id": "m6:Unit 15:light-emitting diode (LED)",
+  "module": 6,
+  "unit": "Unit 15",
+  "en": "light-emitting diode (LED)",
+  "ru": "светодиод"
+ },
+ {
+  "id": "m6:Unit 15:optical signal",
+  "module": 6,
+  "unit": "Unit 15",
+  "en": "optical signal",
+  "ru": "оптический сигнал"
+ },
+ {
+  "id": "m6:Unit 15:transmission",
+  "module": 6,
+  "unit": "Unit 15",
+  "en": "transmission",
+  "ru": "передача"
+ },
+ {
+  "id": "m6:Unit 15:light bulb",
+  "module": 6,
+  "unit": "Unit 15",
+  "en": "light bulb",
+  "ru": "лампочка"
+ },
+ {
+  "id": "m6:Unit 15:emit",
+  "module": 6,
+  "unit": "Unit 15",
+  "en": "emit",
+  "ru": "излучать"
+ },
+ {
+  "id": "m6:Unit 15:heat energy",
+  "module": 6,
+  "unit": "Unit 15",
+  "en": "heat energy",
+  "ru": "тепловая энергия"
+ },
+ {
+  "id": "m6:Unit 15:diode",
+  "module": 6,
+  "unit": "Unit 15",
+  "en": "diode",
+  "ru": "диод"
+ },
+ {
+  "id": "m6:Unit 15:valve (electronics)",
+  "module": 6,
+  "unit": "Unit 15",
+  "en": "valve (electronics)",
+  "ru": "электронный вентиль"
+ },
+ {
+  "id": "m6:Unit 15:electron density",
+  "module": 6,
+  "unit": "Unit 15",
+  "en": "electron density",
+  "ru": "электронная плотность"
+ },
+ {
+  "id": "m6:Unit 15:junction",
+  "module": 6,
+  "unit": "Unit 15",
+  "en": "junction",
+  "ru": "переход, соединение"
+ },
+ {
+  "id": "m6:Unit 15:application",
+  "module": 6,
+  "unit": "Unit 15",
+  "en": "application",
+  "ru": "применение"
+ },
+ {
+  "id": "m6:Unit 15:inventor",
+  "module": 6,
+  "unit": "Unit 15",
+  "en": "inventor",
+  "ru": "изобретатель"
+ },
+ {
+  "id": "m6:Unit 15:Electronic density",
+  "module": 6,
+  "unit": "Unit 15",
+  "en": "Electronic density",
+  "ru": "электронная плотность"
+ },
+ {
+  "id": "m6:Unit 15:semiconductor",
+  "module": 6,
+  "unit": "Unit 15",
+  "en": "semiconductor",
+  "ru": "полупроводник"
+ },
+ {
+  "id": "m6:Unit 15:investigate",
+  "module": 6,
+  "unit": "Unit 15",
+  "en": "investigate",
+  "ru": "исследовать, изучать, выяснять"
+ },
+ {
+  "id": "m6:Unit 15:byproduct",
+  "module": 6,
+  "unit": "Unit 15",
+  "en": "byproduct",
+  "ru": "побочный продукт"
+ },
+ {
+  "id": "m6:Unit 15:water face",
+  "module": 6,
+  "unit": "Unit 15",
+  "en": "water face",
+  "ru": "поверхность воды"
+ },
+ {
+  "id": "m6:Unit 16:laser",
+  "module": 6,
+  "unit": "Unit 16",
+  "en": "laser",
+  "ru": "лазер"
+ },
+ {
+  "id": "m6:Unit 16:amplification",
+  "module": 6,
+  "unit": "Unit 16",
+  "en": "amplification",
+  "ru": "усиление"
+ },
+ {
+  "id": "m6:Unit 16:excited state",
+  "module": 6,
+  "unit": "Unit 16",
+  "en": "excited state",
+  "ru": "возбуждённое состояние"
+ },
+ {
+  "id": "m6:Unit 16:ground state",
+  "module": 6,
+  "unit": "Unit 16",
+  "en": "ground state",
+  "ru": "основное состояние"
+ },
+ {
+  "id": "m6:Unit 16:photon",
+  "module": 6,
+  "unit": "Unit 16",
+  "en": "photon",
+  "ru": "фотон"
+ },
+ {
+  "id": "m6:Unit 16:solid-state",
+  "module": 6,
+  "unit": "Unit 16",
+  "en": "solid-state",
+  "ru": "твердотельный"
+ },
+ {
+  "id": "m6:Unit 16:etch",
+  "module": 6,
+  "unit": "Unit 16",
+  "en": "etch",
+  "ru": "травить, вытравливать"
+ },
+ {
+  "id": "m6:Unit 16:fiber optics",
+  "module": 6,
+  "unit": "Unit 16",
+  "en": "fiber optics",
+  "ru": "волоконная оптика"
+ },
+ {
+  "id": "m6:Unit 16:radiation",
+  "module": 6,
+  "unit": "Unit 16",
+  "en": "radiation",
+  "ru": "излучение"
+ },
+ {
+  "id": "m6:Unit 16:involve",
+  "module": 6,
+  "unit": "Unit 16",
+  "en": "involve",
+  "ru": "охватывать, включать в себя"
+ },
+ {
+  "id": "m6:Unit 16:reflect",
+  "module": 6,
+  "unit": "Unit 16",
+  "en": "reflect",
+  "ru": "отражать"
+ },
+ {
+  "id": "m6:Unit 16:condense",
+  "module": 6,
+  "unit": "Unit 16",
+  "en": "condense",
+  "ru": "сжать, уменьшать объем"
+ },
+ {
+  "id": "m6:Unit 16:outnumber",
+  "module": 6,
+  "unit": "Unit 16",
+  "en": "outnumber",
+  "ru": "превосходить численностью"
+ },
+ {
+  "id": "m6:Unit 16:dye laser",
+  "module": 6,
+  "unit": "Unit 16",
+  "en": "dye laser",
+  "ru": "лазер на красителях, оптический квантовый генератор"
+ },
+ {
+  "id": "m6:Unit 16:optical cavity",
+  "module": 6,
+  "unit": "Unit 16",
+  "en": "optical cavity",
+  "ru": "оптический резонатор"
+ },
+ {
+  "id": "m6:Unit 17:insulator",
+  "module": 6,
+  "unit": "Unit 17",
+  "en": "insulator",
+  "ru": "изолятор, диэлектрик"
+ },
+ {
+  "id": "m6:Unit 17:semiconductor",
+  "module": 6,
+  "unit": "Unit 17",
+  "en": "semiconductor",
+  "ru": "полупроводник"
+ },
+ {
+  "id": "m6:Unit 17:free electron",
+  "module": 6,
+  "unit": "Unit 17",
+  "en": "free electron",
+  "ru": "свободный электрон"
+ },
+ {
+  "id": "m6:Unit 17:electrostatic",
+  "module": 6,
+  "unit": "Unit 17",
+  "en": "electrostatic",
+  "ru": "электростатический"
+ },
+ {
+  "id": "m6:Unit 17:bond",
+  "module": 6,
+  "unit": "Unit 17",
+  "en": "bond",
+  "ru": "связь"
+ },
+ {
+  "id": "m6:Unit 17:electrical conductivity",
+  "module": 6,
+  "unit": "Unit 17",
+  "en": "electrical conductivity",
+  "ru": "электропроводность"
+ },
+ {
+  "id": "m6:Unit 17:valence",
+  "module": 6,
+  "unit": "Unit 17",
+  "en": "valence",
+  "ru": "валентность"
+ },
+ {
+  "id": "m6:Unit 17:shell",
+  "module": 6,
+  "unit": "Unit 17",
+  "en": "shell",
+  "ru": "оболочка"
+ },
+ {
+  "id": "m6:Unit 17:impurity",
+  "module": 6,
+  "unit": "Unit 17",
+  "en": "impurity",
+  "ru": "примесь"
+ },
+ {
+  "id": "m6:Unit 17:proton",
+  "module": 6,
+  "unit": "Unit 17",
+  "en": "proton",
+  "ru": "протон"
+ },
+ {
+  "id": "m6:Unit 17:exhibit",
+  "module": 6,
+  "unit": "Unit 17",
+  "en": "exhibit",
+  "ru": "показывать, выставлять, обладать"
+ },
+ {
+  "id": "m6:Unit 17:wave",
+  "module": 6,
+  "unit": "Unit 17",
+  "en": "wave",
+  "ru": "волна"
+ },
+ {
+  "id": "m6:Unit 17:occupy",
+  "module": 6,
+  "unit": "Unit 17",
+  "en": "occupy",
+  "ru": "занимать, завладевать"
+ },
+ {
+  "id": "m6:Unit 17:attraction",
+  "module": 6,
+  "unit": "Unit 17",
+  "en": "attraction",
+  "ru": "притяжение"
+ },
+ {
+  "id": "m6:Unit 17:distinction",
+  "module": 6,
+  "unit": "Unit 17",
+  "en": "distinction",
+  "ru": "различие"
+ },
+ {
+  "id": "m6:Unit 17:Quantum physics",
+  "module": 6,
+  "unit": "Unit 17",
+  "en": "Quantum physics",
+  "ru": "квантовая физика"
+ },
+ {
+  "id": "m6:Unit 17:limitation",
+  "module": 6,
+  "unit": "Unit 17",
+  "en": "limitation",
+  "ru": "ограничение"
+ },
+ {
+  "id": "m6:Unit 17:comprise",
+  "module": 6,
+  "unit": "Unit 17",
+  "en": "comprise",
+  "ru": "включать в себя, составлять, охватывать"
+ },
+ {
+  "id": "m6:Трудные выражения:light-emitting diode",
+  "module": 6,
+  "unit": "Трудные выражения",
+  "en": "light-emitting diode",
+  "ru": "светодиод",
+  "note": "Сокращение LED; light-emitting описывает функцию диода."
+ },
+ {
+  "id": "m6:Трудные выражения:up to … at a pulse length of …",
+  "module": 6,
+  "unit": "Трудные выражения",
+  "en": "up to … at a pulse length of …",
+  "ru": "до… при длительности импульса…",
+  "note": "Up to задаёт верхний предел, а at — условие измерения."
+ },
+ {
+  "id": "m6:Трудные выражения:stacked diodes",
+  "module": 6,
+  "unit": "Трудные выражения",
+  "en": "stacked diodes",
+  "ru": "диоды, расположенные друг над другом",
+  "note": "Для stacked выбирай «сложенные», «в стопке», «многоярусные» по устройству."
+ },
+ {
+  "id": "m6:Трудные выражения:excited state / ground state",
+  "module": 6,
+  "unit": "Трудные выражения",
+  "en": "excited state / ground state",
+  "ru": "возбуждённое / основное состояние",
+  "note": "Ground в физике здесь не означает землю или электрическое заземление."
+ },
+ {
+  "id": "m6:Трудные выражения:fiber optics",
+  "module": 6,
+  "unit": "Трудные выражения",
+  "en": "fiber optics",
+  "ru": "волоконная оптика",
+  "note": "Fiber или fibre: один термин с американским и британским написанием."
+ },
+ {
+  "id": "m6:Трудные выражения:be quick to realize",
+  "module": 6,
+  "unit": "Трудные выражения",
+  "en": "be quick to realize",
+  "ru": "быстро понять; сразу осознать",
+  "note": "Прилагательное quick удобнее передать наречием."
+ },
+ {
+  "id": "m6:Трудные выражения:free electron",
+  "module": 6,
+  "unit": "Трудные выражения",
+  "en": "free electron",
+  "ru": "свободный электрон",
+  "note": "Free здесь означает «не связанный с конкретным атомом», а не «бесплатный»."
+ },
+ {
+  "id": "m6:Трудные выражения:electrical conductivity",
+  "module": 6,
+  "unit": "Трудные выражения",
+  "en": "electrical conductivity",
+  "ru": "электропроводность",
+  "note": "Отличай свойство материала от conductance: проводимости элемента или участка цепи."
+ },
+ {
+  "id": "m6:Трудные выражения:the results he was looking for",
+  "module": 6,
+  "unit": "Трудные выражения",
+  "en": "the results he was looking for",
+  "ru": "результаты, которые он искал",
+  "note": "Английское относительное местоимение опущено, но в русском обязательно."
+ },
+ {
+  "id": "m7:Unit 18:operating system (OS)",
+  "module": 7,
+  "unit": "Unit 18",
+  "en": "operating system (OS)",
+  "ru": "операционная система"
+ },
+ {
+  "id": "m7:Unit 18:software",
+  "module": 7,
+  "unit": "Unit 18",
+  "en": "software",
+  "ru": "программное обеспечение"
+ },
+ {
+  "id": "m7:Unit 18:hardware",
+  "module": 7,
+  "unit": "Unit 18",
+  "en": "hardware",
+  "ru": "аппаратное обеспечение"
+ },
+ {
+  "id": "m7:Unit 18:network",
+  "module": 7,
+  "unit": "Unit 18",
+  "en": "network",
+  "ru": "сеть"
+ },
+ {
+  "id": "m7:Unit 18:user",
+  "module": 7,
+  "unit": "Unit 18",
+  "en": "user",
+  "ru": "пользователь"
+ },
+ {
+  "id": "m7:Unit 18:compile",
+  "module": 7,
+  "unit": "Unit 18",
+  "en": "compile",
+  "ru": "компилировать"
+ },
+ {
+  "id": "m7:Unit 18:central processing unit (CPU)",
+  "module": 7,
+  "unit": "Unit 18",
+  "en": "central processing unit (CPU)",
+  "ru": "центральный процессор"
+ },
+ {
+  "id": "m7:Unit 18:storage device",
+  "module": 7,
+  "unit": "Unit 18",
+  "en": "storage device",
+  "ru": "накопитель, запоминающее устройство"
+ },
+ {
+  "id": "m7:Unit 18:computation",
+  "module": 7,
+  "unit": "Unit 18",
+  "en": "computation",
+  "ru": "вычисление"
+ },
+ {
+  "id": "m7:Unit 18:buffer",
+  "module": 7,
+  "unit": "Unit 18",
+  "en": "buffer",
+  "ru": "буфер"
+ },
+ {
+  "id": "m7:Unit 18:evolve",
+  "module": 7,
+  "unit": "Unit 18",
+  "en": "evolve",
+  "ru": "выделять, переходить в, претерпевать изменения"
+ },
+ {
+  "id": "m7:Unit 18:assemble",
+  "module": 7,
+  "unit": "Unit 18",
+  "en": "assemble",
+  "ru": "установить"
+ },
+ {
+  "id": "m7:Unit 18:transmit",
+  "module": 7,
+  "unit": "Unit 18",
+  "en": "transmit",
+  "ru": "передавать"
+ },
+ {
+  "id": "m7:Unit 18:memory allocation",
+  "module": 7,
+  "unit": "Unit 18",
+  "en": "memory allocation",
+  "ru": "распределение памяти"
+ },
+ {
+  "id": "m7:Unit 18:punched card",
+  "module": 7,
+  "unit": "Unit 18",
+  "en": "punched card",
+  "ru": "перфокарта"
+ },
+ {
+  "id": "m7:Unit 18:resource allocator",
+  "module": 7,
+  "unit": "Unit 18",
+  "en": "resource allocator",
+  "ru": "распределитель ресурсов"
+ },
+ {
+  "id": "m7:Unit 19:networking",
+  "module": 7,
+  "unit": "Unit 19",
+  "en": "networking",
+  "ru": "объединение в сеть, работа с сетями"
+ },
+ {
+  "id": "m7:Unit 19:communication",
+  "module": 7,
+  "unit": "Unit 19",
+  "en": "communication",
+  "ru": "связь, обмен данными"
+ },
+ {
+  "id": "m7:Unit 19:analysis",
+  "module": 7,
+  "unit": "Unit 19",
+  "en": "analysis",
+  "ru": "анализ"
+ },
+ {
+  "id": "m7:Unit 19:design",
+  "module": 7,
+  "unit": "Unit 19",
+  "en": "design",
+  "ru": "проектирование"
+ },
+ {
+  "id": "m7:Unit 19:implementation",
+  "module": 7,
+  "unit": "Unit 19",
+  "en": "implementation",
+  "ru": "реализация"
+ },
+ {
+  "id": "m7:Unit 19:link",
+  "module": 7,
+  "unit": "Unit 19",
+  "en": "link",
+  "ru": "канал связи, соединение или ссылка"
+ },
+ {
+  "id": "m7:Unit 19:feasible",
+  "module": 7,
+  "unit": "Unit 19",
+  "en": "feasible",
+  "ru": "осуществимый"
+ },
+ {
+  "id": "m7:Unit 19:transmit",
+  "module": 7,
+  "unit": "Unit 19",
+  "en": "transmit",
+  "ru": "передавать"
+ },
+ {
+  "id": "m7:Unit 19:receiver",
+  "module": 7,
+  "unit": "Unit 19",
+  "en": "receiver",
+  "ru": "приёмник"
+ },
+ {
+  "id": "m7:Unit 19:include",
+  "module": 7,
+  "unit": "Unit 19",
+  "en": "include",
+  "ru": "включать в себя"
+ },
+ {
+  "id": "m7:Unit 19:combination",
+  "module": 7,
+  "unit": "Unit 19",
+  "en": "combination",
+  "ru": "комбинация, объединение"
+ },
+ {
+  "id": "m7:Unit 19:allow",
+  "module": 7,
+  "unit": "Unit 19",
+  "en": "allow",
+  "ru": "позволять"
+ },
+ {
+  "id": "m7:Unit 19:involve",
+  "module": 7,
+  "unit": "Unit 19",
+  "en": "involve",
+  "ru": "включать в себя, вовлекать"
+ },
+ {
+  "id": "m7:Unit 19:provide",
+  "module": 7,
+  "unit": "Unit 19",
+  "en": "provide",
+  "ru": "обеспечивать"
+ },
+ {
+  "id": "m7:Unit 19:failure",
+  "module": 7,
+  "unit": "Unit 19",
+  "en": "failure",
+  "ru": "неисправность, отказ"
+ },
+ {
+  "id": "m7:Unit 19:encode",
+  "module": 7,
+  "unit": "Unit 19",
+  "en": "encode",
+  "ru": "шифровать, кодировать"
+ },
+ {
+  "id": "m7:Unit 19:heterogeneous systems",
+  "module": 7,
+  "unit": "Unit 19",
+  "en": "heterogeneous systems",
+  "ru": "разнородные системы"
+ },
+ {
+  "id": "m7:Unit 19:file transfer protocol",
+  "module": 7,
+  "unit": "Unit 19",
+  "en": "file transfer protocol",
+  "ru": "протокол переноса файлов"
+ },
+ {
+  "id": "m7:Unit 20:satisfy a requirement",
+  "module": 7,
+  "unit": "Unit 20",
+  "en": "satisfy a requirement",
+  "ru": "удовлетворять требованию"
+ },
+ {
+  "id": "m7:Unit 20:customer",
+  "module": 7,
+  "unit": "Unit 20",
+  "en": "customer",
+  "ru": "заказчик"
+ },
+ {
+  "id": "m7:Unit 20:measurement",
+  "module": 7,
+  "unit": "Unit 20",
+  "en": "measurement",
+  "ru": "измерение"
+ },
+ {
+  "id": "m7:Unit 20:tool",
+  "module": 7,
+  "unit": "Unit 20",
+  "en": "tool",
+  "ru": "инструмент"
+ },
+ {
+  "id": "m7:Unit 20:reliability",
+  "module": 7,
+  "unit": "Unit 20",
+  "en": "reliability",
+  "ru": "надёжность"
+ },
+ {
+  "id": "m7:Unit 20:specification",
+  "module": 7,
+  "unit": "Unit 20",
+  "en": "specification",
+  "ru": "спецификация"
+ },
+ {
+  "id": "m7:Unit 20:validation",
+  "module": 7,
+  "unit": "Unit 20",
+  "en": "validation",
+  "ru": "проверка соответствия потребностям и требованиям"
+ },
+ {
+  "id": "m7:Unit 20:maintenance",
+  "module": 7,
+  "unit": "Unit 20",
+  "en": "maintenance",
+  "ru": "сопровождение и обслуживание"
+ },
+ {
+  "id": "m7:Unit 20:automate",
+  "module": 7,
+  "unit": "Unit 20",
+  "en": "automate",
+  "ru": "автоматизировать"
+ },
+ {
+  "id": "m7:Unit 20:complexity",
+  "module": 7,
+  "unit": "Unit 20",
+  "en": "complexity",
+  "ru": "сложность"
+ },
+ {
+  "id": "m7:Unit 20:satisfy",
+  "module": 7,
+  "unit": "Unit 20",
+  "en": "satisfy",
+  "ru": "выполнять, исполнять, удовлетворять"
+ },
+ {
+  "id": "m7:Unit 20:requirement",
+  "module": 7,
+  "unit": "Unit 20",
+  "en": "requirement",
+  "ru": "требование, необходимое условие"
+ },
+ {
+  "id": "m7:Unit 20:complicated",
+  "module": 7,
+  "unit": "Unit 20",
+  "en": "complicated",
+  "ru": "сложный, осложненный"
+ },
+ {
+  "id": "m7:Unit 20:construction",
+  "module": 7,
+  "unit": "Unit 20",
+  "en": "construction",
+  "ru": "конструкция, построение"
+ },
+ {
+  "id": "m7:Unit 20:incorporate",
+  "module": 7,
+  "unit": "Unit 20",
+  "en": "incorporate",
+  "ru": "применять, охватывать, внедрять"
+ },
+ {
+  "id": "m7:Unit 20:enforce",
+  "module": 7,
+  "unit": "Unit 20",
+  "en": "enforce",
+  "ru": "усиливать, принуждать, настаивать"
+ },
+ {
+  "id": "m7:Unit 20:eliminate",
+  "module": 7,
+  "unit": "Unit 20",
+  "en": "eliminate",
+  "ru": "уничтожать, ликвидировать"
+ },
+ {
+  "id": "m7:Unit 20:extensive",
+  "module": 7,
+  "unit": "Unit 20",
+  "en": "extensive",
+  "ru": "обширный, широкий"
+ },
+ {
+  "id": "m7:Трудные выражения:switch on Caps Lock",
+  "module": 7,
+  "unit": "Трудные выражения",
+  "en": "switch on Caps Lock",
+  "ru": "включить Caps Lock",
+  "note": "В результате буквы набираются в верхнем регистре."
+ },
+ {
+  "id": "m7:Трудные выражения:with lightning speed",
+  "module": 7,
+  "unit": "Трудные выражения",
+  "en": "with lightning speed",
+  "ru": "с молниеносной скоростью",
+  "note": "Lightning определяет скорость и не обозначает электрический разряд в данном контексте."
+ },
+ {
+  "id": "m7:Трудные выражения:be due to a lack of",
+  "module": 7,
+  "unit": "Трудные выражения",
+  "en": "be due to a lack of",
+  "ru": "быть вызванным нехваткой",
+  "note": "A lack of можно перевести как «отсутствие», если чего- то не было вообще."
+ },
+ {
+  "id": "m7:Трудные выражения:feasible",
+  "module": 7,
+  "unit": "Трудные выражения",
+  "en": "feasible",
+  "ru": "осуществимый; реализуемый",
+  "note": "Подчёркивает практическую возможность, а не только теоретическое допущение."
+ },
+ {
+  "id": "m7:Трудные выражения:communication link",
+  "module": 7,
+  "unit": "Трудные выражения",
+  "en": "communication link",
+  "ru": "канал связи; линия связи",
+  "note": "Link в сетевом контексте не обязательно «ссылка»."
+ },
+ {
+  "id": "m7:Трудные выражения:because of",
+  "module": 7,
+  "unit": "Трудные выражения",
+  "en": "because of",
+  "ru": "вследствие; из-за",
+  "note": "После because of идёт именная группа, после because — предложение."
+ },
+ {
+  "id": "m7:Трудные выражения:should … be processed",
+  "module": 7,
+  "unit": "Трудные выражения",
+  "en": "should … be processed",
+  "ru": "если потребуется обработать…",
+  "note": "В условной инверсии should не означает «следует»."
+ },
+ {
+  "id": "m7:Трудные выражения:satisfy a requirement",
+  "module": 7,
+  "unit": "Трудные выражения",
+  "en": "satisfy a requirement",
+  "ru": "соответствовать требованию; удовлетворять требованию",
+  "note": "Satisfy не переводится здесь как «радовать»."
+ },
+ {
+  "id": "m7:Трудные выражения:unless",
+  "module": 7,
+  "unit": "Трудные выражения",
+  "en": "unless",
+  "ru": "если не; за исключением случая, когда",
+  "note": "Не добавляй в русский перевод лишнее отрицание."
+ },
+ {
+  "id": "m8:Unit 21:determine",
+  "module": 8,
+  "unit": "Unit 21",
+  "en": "determine",
+  "ru": "определять"
+ },
+ {
+  "id": "m8:Unit 21:discover",
+  "module": 8,
+  "unit": "Unit 21",
+  "en": "discover",
+  "ru": "открывать, обнаруживать"
+ },
+ {
+  "id": "m8:Unit 21:interaction",
+  "module": 8,
+  "unit": "Unit 21",
+  "en": "interaction",
+  "ru": "взаимодействие"
+ },
+ {
+  "id": "m8:Unit 21:resultant",
+  "module": 8,
+  "unit": "Unit 21",
+  "en": "resultant",
+  "ru": "результирующий"
+ },
+ {
+  "id": "m8:Unit 21:coil",
+  "module": 8,
+  "unit": "Unit 21",
+  "en": "coil",
+  "ru": "катушка, сворачивать в спираль"
+ },
+ {
+  "id": "m8:Unit 21:helix",
+  "module": 8,
+  "unit": "Unit 21",
+  "en": "helix",
+  "ru": "винтовая спираль"
+ },
+ {
+  "id": "m8:Unit 21:repulsion",
+  "module": 8,
+  "unit": "Unit 21",
+  "en": "repulsion",
+  "ru": "отталкивание"
+ },
+ {
+  "id": "m8:Unit 21:evidence",
+  "module": 8,
+  "unit": "Unit 21",
+  "en": "evidence",
+  "ru": "свидетельство, данные"
+ },
+ {
+  "id": "m8:Unit 21:bar magnet",
+  "module": 8,
+  "unit": "Unit 21",
+  "en": "bar magnet",
+  "ru": "стержневой магнит"
+ },
+ {
+  "id": "m8:Unit 21:assumption",
+  "module": 8,
+  "unit": "Unit 21",
+  "en": "assumption",
+  "ru": "предположение"
+ },
+ {
+  "id": "m8:Unit 21:visualize",
+  "module": 8,
+  "unit": "Unit 21",
+  "en": "visualize",
+  "ru": "отчетливо представлять себе"
+ },
+ {
+  "id": "m8:Unit 21:spin",
+  "module": 8,
+  "unit": "Unit 21",
+  "en": "spin",
+  "ru": "вращаться"
+ },
+ {
+  "id": "m8:Unit 21:molecule",
+  "module": 8,
+  "unit": "Unit 21",
+  "en": "molecule",
+  "ru": "молекула"
+ },
+ {
+  "id": "m8:Unit 22:field",
+  "module": 8,
+  "unit": "Unit 22",
+  "en": "field",
+  "ru": "поле, область"
+ },
+ {
+  "id": "m8:Unit 22:alternating-current motor",
+  "module": 8,
+  "unit": "Unit 22",
+  "en": "alternating-current motor",
+  "ru": "электродвигатель переменного тока"
+ },
+ {
+  "id": "m8:Unit 22:rely on",
+  "module": 8,
+  "unit": "Unit 22",
+  "en": "rely on",
+  "ru": "полагаться на"
+ },
+ {
+  "id": "m8:Unit 22:powerhouse",
+  "module": 8,
+  "unit": "Unit 22",
+  "en": "powerhouse",
+  "ru": "электростанция"
+ },
+ {
+  "id": "m8:Unit 22:apparatus",
+  "module": 8,
+  "unit": "Unit 22",
+  "en": "apparatus",
+  "ru": "аппарат, прибор"
+ },
+ {
+  "id": "m8:Unit 22:principle",
+  "module": 8,
+  "unit": "Unit 22",
+  "en": "principle",
+  "ru": "принцип"
+ },
+ {
+  "id": "m8:Unit 22:innovation",
+  "module": 8,
+  "unit": "Unit 22",
+  "en": "innovation",
+  "ru": "новшество"
+ },
+ {
+  "id": "m8:Unit 22:distribution",
+  "module": 8,
+  "unit": "Unit 22",
+  "en": "distribution",
+  "ru": "распределение"
+ },
+ {
+  "id": "m8:Unit 22:discharger",
+  "module": 8,
+  "unit": "Unit 22",
+  "en": "discharger",
+  "ru": "разрядник"
+ },
+ {
+  "id": "m8:Unit 22:harness",
+  "module": 8,
+  "unit": "Unit 22",
+  "en": "harness",
+  "ru": "использовать энергию, поставить на службу"
+ },
+ {
+  "id": "m8:Unit 22:flash",
+  "module": 8,
+  "unit": "Unit 22",
+  "en": "flash",
+  "ru": "вспышка"
+ },
+ {
+  "id": "m8:Unit 22:concept",
+  "module": 8,
+  "unit": "Unit 22",
+  "en": "concept",
+  "ru": "концепция, понятие, идея"
+ },
+ {
+  "id": "m8:Unit 22:achievement",
+  "module": 8,
+  "unit": "Unit 22",
+  "en": "achievement",
+  "ru": "достижение"
+ },
+ {
+  "id": "m8:Unit 22:radium",
+  "module": 8,
+  "unit": "Unit 22",
+  "en": "radium",
+  "ru": "радий"
+ },
+ {
+  "id": "m8:Unit 22:thorium",
+  "module": 8,
+  "unit": "Unit 22",
+  "en": "thorium",
+  "ru": "торий"
+ },
+ {
+  "id": "m8:Unit 22:predict",
+  "module": 8,
+  "unit": "Unit 22",
+  "en": "predict",
+  "ru": "предсказывать"
+ },
+ {
+  "id": "m8:Unit 22:Electron microscope",
+  "module": 8,
+  "unit": "Unit 22",
+  "en": "Electron microscope",
+  "ru": "электронный микроскоп"
+ },
+ {
+  "id": "m8:Трудные выражения:fit in with all experiments",
+  "module": 8,
+  "unit": "Трудные выражения",
+  "en": "fit in with all experiments",
+  "ru": "согласовываться с результатами всех экспериментов",
+  "note": "Подразумеваются данные экспериментов, а не только факт их проведения."
+ },
+ {
+  "id": "m8:Трудные выражения:be credited with developing",
+  "module": 8,
+  "unit": "Трудные выражения",
+  "en": "be credited with developing",
+  "ru": "считаться создателем; кому-либо приписывают разработку",
+  "note": "Форма на -ing стоит после предлога with."
+ },
+ {
+  "id": "m8:Трудные выражения:exert a force on",
+  "module": 8,
+  "unit": "Трудные выражения",
+  "en": "exert a force on",
+  "ru": "действовать с силой на; оказывать силовое воздействие на",
+  "note": "В русском переводе конструкция зависит от объекта."
+ },
+ {
+  "id": "m8:Трудные выражения:hence / therefore / indeed",
+  "module": 8,
+  "unit": "Трудные выражения",
+  "en": "hence / therefore / indeed",
+  "ru": "отсюда; следовательно / поэтому / действительно",
+  "note": "Первые два связывают причину с выводом, третье подтверждает или усиливает."
+ },
+ {
+  "id": "m8:Трудные выражения:powerhouse",
+  "module": 8,
+  "unit": "Трудные выражения",
+  "en": "powerhouse",
+  "ru": "электростанция",
+  "note": "В историческом тексте о Тесле перевод технический, не переносный «мощный игрок»."
+ },
+ {
+  "id": "m8:Трудные выражения:in question / under consideration",
+  "module": 8,
+  "unit": "Трудные выражения",
+  "en": "in question / under consideration",
+  "ru": "о котором идёт речь / рассматриваемый",
+  "note": "Оба выражения стоят после существительного и уточняют, о каком объекте речь."
+ },
+ {
+  "id": "m8:Трудные выражения:with the naked eye",
+  "module": 8,
+  "unit": "Трудные выражения",
+  "en": "with the naked eye",
+  "ru": "невооружённым глазом",
+  "note": "Устойчивое выражение, в котором naked не переводится дословно."
+ },
+ {
+  "id": "m8:Трудные выражения:annealed copper",
+  "module": 8,
+  "unit": "Трудные выражения",
+  "en": "annealed copper",
+  "ru": "отожжённая медь",
+  "note": "Annealed указывает на термическую обработку материала."
+ },
+ {
+  "id": "m8:Трудные выражения:harness",
+  "module": 8,
+  "unit": "Трудные выражения",
+  "en": "harness",
+  "ru": "использовать; осваивать энергию",
+  "note": "Например, harness water power: использовать энергию воды."
+ }
+]

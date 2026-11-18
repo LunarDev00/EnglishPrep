@@ -21,7 +21,7 @@ struct HomeView: View {
     }
 }
 
-/// Переключатель между модулями («Модуль 1», «Модуль 3» и т. д.).
+/// Переключатель между модулями («Модуль 1 · Энергетика» и т. д.).
 struct ModulePicker: View {
     let modules: [Int]
     @Binding var selection: Int
@@ -29,9 +29,11 @@ struct ModulePicker: View {
     var body: some View {
         if modules.count > 1 {
             Picker("Модуль", selection: $selection) {
-                ForEach(modules, id: \.self) { Text("Модуль \($0)").tag($0) }
+                ForEach(modules, id: \.self) { m in
+                    Text("Модуль \(m) · \(Modules.names[m] ?? "")").tag(m)
+                }
             }
-            .pickerStyle(.segmented)
+            .accessibilityIdentifier("modulePicker")
         }
     }
 }
@@ -102,6 +104,9 @@ struct WordsHome: View {
                             VStack(alignment: .leading) {
                                 Text(w.en).font(.body.weight(.medium))
                                 Text(w.ru).font(.subheadline).foregroundStyle(.secondary)
+                                if let note = w.note, !note.isEmpty {
+                                    Text(note).font(.caption2).foregroundStyle(.tertiary)
+                                }
                             }
                             Spacer()
                             if store.isLearned(w.id) {
@@ -124,7 +129,8 @@ struct SentencesHome: View {
     @State private var topic: String?
 
     private var sentences: [Sentence] { store.sentences.filter { $0.module == module && (topic == nil || $0.topic == topic) } }
-    private var isModule1: Bool { module == 1 }
+    private var hasFormKeys: Bool { sentences.contains { $0.formKey != nil } }
+    private var hasFunctionKeys: Bool { sentences.contains { $0.functionKey != nil } }
 
     var body: some View {
         NavigationStack {
@@ -138,17 +144,15 @@ struct SentencesHome: View {
                     NavigationLink { SentenceCardsView(sentences: sentences) } label: {
                         Label("Перевод предложений", systemImage: "text.bubble")
                     }
-                    NavigationLink {
-                        isModule1
-                            ? GrammarQuizView(sentences: sentences, kind: .form,
-                                              prompt: "Какие время и залог у сказуемого?",
-                                              navTitle: "Время и залог")
-                            : GrammarQuizView(sentences: sentences, kind: .form)
-                    } label: {
-                        Label(isModule1 ? "Определи время и залог" : "Определи форму герундия",
-                              systemImage: "puzzlepiece")
+                    if hasFormKeys, let quiz = Modules.quizzes[module] {
+                        NavigationLink {
+                            GrammarQuizView(sentences: sentences, kind: .form,
+                                            prompt: quiz.prompt, navTitle: quiz.title)
+                        } label: {
+                            Label(quiz.label, systemImage: "puzzlepiece")
+                        }
                     }
-                    if !isModule1 {
+                    if hasFunctionKeys {
                         NavigationLink { GrammarQuizView(sentences: sentences, kind: .function) } label: {
                             Label("Определи функцию", systemImage: "arrow.triangle.branch")
                         }
@@ -185,7 +189,7 @@ struct SentenceDetail: View {
             Section("Перевод") { Text(sentence.translation) }
             if !sentence.form.isEmpty { Section("Форма") { Text(sentence.form) } }
             if !sentence.function.isEmpty { Section("Функция") { Text(sentence.function) } }
-            if let note = sentence.note { Section("Пометка") { Text(note) } }
+            if let note = sentence.note { Section("Разбор") { Text(note) } }
         }
         .navigationTitle(sentence.topic)
         .navigationBarTitleDisplayMode(.inline)
